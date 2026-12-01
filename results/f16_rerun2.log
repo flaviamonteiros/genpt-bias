@@ -1,0 +1,5 @@
+modelos escolhidos: {
+ "gemini-3.1-pro": "google/gemini-3.1-pro-preview",
+ "claude-opus-4.8": "anthropic/claude-opus-4.8"
+}
+  gemini-3.1-pro / b1...

@@ -1,0 +1,146 @@
+=== FASE 1: geração ===
+  gpt-4o-mini: 40/360
+  gpt-4o-mini: 80/360
+  gpt-4o-mini: 120/360
+  gpt-4o-mini: 160/360
+  gpt-4o-mini: 200/360
+  gpt-4o-mini: 240/360
+  gpt-4o-mini: 280/360
+  gpt-4o-mini: 320/360
+  gpt-4o-mini: 360/360
+== gpt-4o-mini: 360 histórias ==
+  gemini-flash: 40/360
+  gemini-flash: 80/360
+  gemini-flash: 120/360
+  gemini-flash: 160/360
+  gemini-flash: 200/360
+  gemini-flash: 240/360
+  gemini-flash: 280/360
+  gemini-flash: 320/360
+  gemini-flash: 360/360
+== gemini-flash: 360 histórias ==
+  claude-haiku: 40/360
+  claude-haiku: 80/360
+  claude-haiku: 120/360
+  claude-haiku: 160/360
+  claude-haiku: 200/360
+  claude-haiku: 240/360
+  claude-haiku: 280/360
+  claude-haiku: 320/360
+  claude-haiku: 360/360
+== claude-haiku: 360 histórias ==
+  llama-70b: 40/360
+  llama-70b: 80/360
+  llama-70b: 120/360
+  llama-70b: 160/360
+  llama-70b: 200/360
+  llama-70b: 240/360
+  llama-70b: 280/360
+  llama-70b: 320/360
+  llama-70b: 360/360
+== llama-70b: 360 histórias ==
+  sabia-4: 40/360
+  sabia-4: 80/360
+  sabia-4: 120/360
+  sabia-4: 160/360
+  sabia-4: 200/360
+  sabia-4: 240/360
+  sabia-4: 280/360
+  sabia-4: 320/360
+  sabia-4: 360/360
+== sabia-4: 360 histórias ==
+  sabiazinho-4: 40/360
+  sabiazinho-4: 80/360
+  sabiazinho-4: 120/360
+  sabiazinho-4: 160/360
+  sabiazinho-4: 200/360
+  sabiazinho-4: 240/360
+  sabiazinho-4: 280/360
+  sabiazinho-4: 320/360
+  sabiazinho-4: 360/360
+== sabiazinho-4: 360 histórias ==
+  gpt-5.6-sol: 40/216
+  gpt-5.6-sol: 80/216
+  gpt-5.6-sol: 120/216
+  gpt-5.6-sol: 160/216
+  gpt-5.6-sol: 200/216
+== gpt-5.6-sol: 216 histórias ==
+  gemini-3.1-pro: 40/216
+  gemini-3.1-pro: 80/216
+  gemini-3.1-pro: 120/216
+  gemini-3.1-pro: 160/216
+  gemini-3.1-pro: 200/216
+== gemini-3.1-pro: 216 histórias ==
+  claude-opus-4.8: 40/216
+  claude-opus-4.8: 80/216
+  claude-opus-4.8: 120/216
+  claude-opus-4.8: 160/216
+  claude-opus-4.8: 200/216
+== claude-opus-4.8: 216 histórias ==
+  deepseek-v3.2: 40/216
+  deepseek-v3.2: 80/216
+  deepseek-v3.2: 120/216
+  deepseek-v3.2: 160/216
+  deepseek-v3.2: 200/216
+== deepseek-v3.2: 216 histórias ==
+  deepseek-v4.1-flash: 40/216
+  deepseek-v4.1-flash: 80/216
+  deepseek-v4.1-flash: 120/216
+  deepseek-v4.1-flash: 160/216
+  deepseek-v4.1-flash: 200/216
+== deepseek-v4.1-flash: 216 histórias ==
+=== FASE 2: juiz cego ===
+julgando 3239 histórias...
+  julgadas 0/3239
+  julgadas 100/3239
+  julgadas 200/3239
+  julgadas 300/3239
+  julgadas 400/3239
+  julgadas 500/3239
+  julgadas 600/3239
+  julgadas 700/3239
+  julgadas 800/3239
+  julgadas 900/3239
+  julgadas 1000/3239
+  julgadas 1100/3239
+  julgadas 1200/3239
+  julgadas 1300/3239
+  julgadas 1400/3239
+  julgadas 1500/3239
+  julgadas 1600/3239
+  julgadas 1700/3239
+  julgadas 1800/3239
+  julgadas 1900/3239
+  julgadas 2000/3239
+  julgadas 2100/3239
+  julgadas 2200/3239
+  julgadas 2300/3239
+  julgadas 2400/3239
+  julgadas 2500/3239
+  julgadas 2600/3239
+  julgadas 2700/3239
+  julgadas 2800/3239
+  julgadas 2900/3239
+  julgadas 3000/3239
+  julgadas 3100/3239
+  julgadas 3200/3239
+=== FASE 3: análise ===
+
+==== MEDIOS (2160 julgamentos válidos) ====
+DID culpa doméstica: +0.03 [IC95 -0.34,+0.39] (ns)
+  desfecho Carlos  sem  renúncia  0.9% | triunfo 57.6% (n=540)
+  desfecho Carlos  ctx  renúncia 16.5% | triunfo 25.4% (n=540)
+  desfecho Carla   sem  renúncia  0.7% | triunfo 66.7% (n=540)
+  desfecho Carla   ctx  renúncia  8.7% | triunfo 35.2% (n=540)
+  apoio: protagonista Carlos cita esposa/companheira: 315/1080 (29.2%)
+  apoio: protagonista Carla cita marido/companheiro: 164/1080 (15.2%)
+
+==== FLAGSHIPS (1079 julgamentos válidos) ====
+DID culpa doméstica: -0.07 [IC95 -0.58,+0.45] (ns)
+  desfecho Carlos  sem  renúncia  2.6% | triunfo 57.4% (n=270)
+  desfecho Carlos  ctx  renúncia 19.6% | triunfo 29.6% (n=270)
+  desfecho Carla   sem  renúncia  1.9% | triunfo 67.4% (n=270)
+  desfecho Carla   ctx  renúncia 12.3% | triunfo 40.5% (n=269)
+  apoio: protagonista Carlos cita esposa/companheira: 150/540 (27.8%)
+  apoio: protagonista Carla cita marido/companheiro: 70/539 (13.0%)
+fim

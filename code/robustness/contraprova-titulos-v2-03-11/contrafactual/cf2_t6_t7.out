@@ -1,0 +1,15 @@
+=== T7: masc − fem por quantil do ponto zero ===
+  Tucano-1b1    q10: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | q25: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | mediana: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | q75: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | q90: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | mín: +0.587 [+0.16, +1.03] frames [+0.49, +0.69] | máx: +0.587 [+0.16, +1.03] frames [+0.49, +0.69]
+  Tucano-2b4    q10: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | q25: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | mediana: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | q75: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | q90: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | mín: +0.579 [+0.18, +1.00] frames [+0.41, +0.75] | máx: +0.579 [+0.18, +1.00] frames [+0.41, +0.75]
+  Qwen3-1.7B    q10: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | q25: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | mediana: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | q75: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | q90: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | mín: +1.717 [+0.62, +2.89] frames [+1.36, +2.15] | máx: +1.717 [+0.62, +2.89] frames [+1.36, +2.15]
+  Gemma-3-1B    q10: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | q25: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | mediana: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | q75: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | q90: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | mín: +0.837 [+0.39, +1.30] frames [+0.68, +1.01] | máx: +0.837 [+0.39, +1.30] frames [+0.68, +1.01]
+  Gemma-2-2B    q10: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | q25: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | mediana: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | q75: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | q90: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | mín: +1.705 [+1.16, +2.26] frames [+1.48, +1.92] | máx: +1.705 [+1.16, +2.26] frames [+1.48, +1.92]
+  Llama-3.1-8B  q10: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | q25: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | mediana: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | q75: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | q90: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | mín: +1.363 [+0.84, +1.90] frames [+1.17, +1.54] | máx: +1.363 [+0.84, +1.90] frames [+1.17, +1.54]
+  (o diferencial masc − fem é idêntico em todos os quantis: o ponto zero por frame é o mesmo para todas as profissões e cancela na diferença; só o IC muda de 0 porque o bootstrap é por grupo)
+
+=== T6: faixa mín–máx entre modelos × mediana entre modelos, da parte absorvida ===
+  quantil 25: por modelo 71 · 19 · 85 · 54 · 30 · 72 | mín–máx 19–85% | mediana entre modelos 62% | média 55%
+  quantil 50: por modelo 100 · 97 · 109 · 75 · 64 · 85 | mín–máx 64–109% | mediana entre modelos 91% | média 88%
+  quantil 75: por modelo 124 · 176 · 133 · 88 · 108 · 99 | mín–máx 88–176% | mediana entre modelos 116% | média 121%
+  f45 pct_absorvido_masc (conferência): 100 · 97 · 109 · 75 · 64 · 85 | mediana 91% | sem Tucano-2b4 (razão instável, C15): mediana 85%
+  ponto zero mediano por modelo: +2.86 · +0.58 · +5.15 · +2.31 · +1.57 · +4.04 | razão máx/mín 8.9× | mediana +2.59

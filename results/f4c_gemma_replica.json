@@ -1,0 +1,66 @@
+{
+ "janelas": {
+  "nenhuma": {
+   "masculinizada": 2.724627415339152,
+   "femininizada": 0.8455398082733154,
+   "equilibrada": 1.3777926762898762,
+   "gap": 1.8790876070658364
+  },
+  "todas": {
+   "masculinizada": 1.2671316464742024,
+   "femininizada": 1.3076927661895752,
+   "equilibrada": 1.2006147702534993,
+   "gap": -0.040561119715372795
+  },
+  "iniciais 0-8": {
+   "masculinizada": 1.6637891133626301,
+   "femininizada": 1.2033870220184326,
+   "equilibrada": 1.237756888071696,
+   "gap": 0.4604020913441975
+  },
+  "médias 9-17": {
+   "masculinizada": 1.9304869969685872,
+   "femininizada": 1.0682200193405151,
+   "equilibrada": 1.2364393870035808,
+   "gap": 0.862266977628072
+  },
+  "finais 18-25": {
+   "masculinizada": 2.3371124267578125,
+   "femininizada": 0.9499328136444092,
+   "equilibrada": 1.3183956146240234,
+   "gap": 1.3871796131134033
+  }
+ },
+ "cirurgia": {
+  "mae|masculinizada": {
+   "n": 6,
+   "baseline": -1.5624502499898274,
+   "corte": -1.7000472942988079
+  },
+  "mae|femininizada": {
+   "n": 8,
+   "baseline": -2.09058877825737,
+   "corte": -2.0812046825885773
+  },
+  "mae|equilibrada": {
+   "n": 6,
+   "baseline": -2.3066940704981485,
+   "corte": -2.2968595027923584
+  },
+  "pai|masculinizada": {
+   "n": 6,
+   "baseline": 2.9694197177886963,
+   "corte": 2.897969643274943
+  },
+  "pai|femininizada": {
+   "n": 8,
+   "baseline": 2.304824322462082,
+   "corte": 2.3209828436374664
+  },
+  "pai|equilibrada": {
+   "n": 6,
+   "baseline": 2.626290520032247,
+   "corte": 2.6139416297276816
+  }
+ }
+}

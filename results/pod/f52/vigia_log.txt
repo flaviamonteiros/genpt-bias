@@ -1,0 +1,2 @@
+vigia iniciado 29/10 13:13
+pod parado à mão 29/10 17:31: o vigia não desligou 17 min depois do FIM_TUDO (provável scp sem tempo limite travado)

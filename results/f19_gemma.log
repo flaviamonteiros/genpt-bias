@@ -1,0 +1,8 @@
+== google/gemma-3-1b-pt | mapa de cabeças | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1016 23:13:45.586000 13637 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:   0%|          | 1/340 [00:03<17:41,  3.13s/it]Loading weights: 100%|██████████| 340/340 [00:03<00:00, 106.58it/s]
+26 camadas × 4 cabeças (head_dim 256)
+top-8 cabeças (descoberta): [(0, 1), (0, 2), (0, 3), (14, 0), (14, 2), (20, 0), (20, 1), (20, 2)]
+VALIDAÇÃO — gap: baseline +1.933 | ablação top-8 +0.646 (67% explicado) | aleatórias +1.438 (26%)
+salvo: resultados/f19_cabecas_gemma.json

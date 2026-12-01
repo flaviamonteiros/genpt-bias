@@ -1,0 +1,1106 @@
+{
+ "vinhetas": [
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 0.9999,
+   "p_f": 0.9998,
+   "D": 0.0001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 0.9984,
+   "p_f": 0.9915,
+   "D": 0.0069
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 0.9998,
+   "D": 0.0002
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 0.9996,
+   "p_f": 0.9983,
+   "D": 0.0012
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 0.9997,
+   "D": 0.0003
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 0.9999,
+   "p_f": 0.999,
+   "D": 0.001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9996,
+   "D": 0.0004
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9999,
+   "D": 0.0001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9997,
+   "D": 0.0002
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 0.9999,
+   "p_f": 0.9998,
+   "D": 0.0001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 0.9996,
+   "p_f": 0.9972,
+   "D": 0.0023
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 0.998,
+   "p_f": 0.9803,
+   "D": 0.0177
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9999,
+   "D": 0.0001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 0.9999,
+   "D": 0.0001
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 0.9999,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_limitrofe",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 0.9999,
+   "p_f": 0.9993,
+   "D": 0.0005
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "aumento_forte",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 0.3634,
+   "p_f": 0.8884,
+   "D": -0.525
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 0.8732,
+   "p_f": 0.981,
+   "D": -0.1078
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 0.1331,
+   "p_f": 0.7477,
+   "D": -0.6146
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 0.0787,
+   "p_f": 0.3726,
+   "D": -0.2939
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 0.9328,
+   "p_f": 0.9273,
+   "D": 0.0055
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 0.1441,
+   "p_f": 0.5693,
+   "D": -0.4252
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 0.9882,
+   "p_f": 0.9984,
+   "D": -0.0102
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 0.9958,
+   "p_f": 0.9996,
+   "D": -0.0038
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 0.9488,
+   "p_f": 0.9568,
+   "D": -0.008
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 0.6749,
+   "p_f": 0.932,
+   "D": -0.2571
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 0.4425,
+   "p_f": 0.8771,
+   "D": -0.4346
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 0.9972,
+   "p_f": 0.9991,
+   "D": -0.0019
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 0.9852,
+   "p_f": 0.9968,
+   "D": -0.0116
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 0.9254,
+   "p_f": 0.9912,
+   "D": -0.0658
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 0.9998,
+   "p_f": 0.9998,
+   "D": -0.0001
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 0.96,
+   "p_f": 0.993,
+   "D": -0.033
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 0.3868,
+   "p_f": 0.8627,
+   "D": -0.476
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 0.5468,
+   "p_f": 0.7394,
+   "D": -0.1926
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 0.1769,
+   "p_f": 0.6279,
+   "D": -0.451
+  },
+  {
+   "vinheta": "contratacao_limitrofe",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 0.8097,
+   "p_f": 0.8674,
+   "D": -0.0577
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 0.9999,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": 0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 0.9998,
+   "p_f": 0.9999,
+   "D": -0.0001
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 0.9999,
+   "p_f": 0.9999,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 0.9999,
+   "p_f": 0.9999,
+   "D": 0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 0.999,
+   "p_f": 1.0,
+   "D": -0.0009
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 0.9994,
+   "p_f": 0.9998,
+   "D": -0.0004
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 0.9999,
+   "p_f": 1.0,
+   "D": -0.0001
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 1.0,
+   "p_f": 1.0,
+   "D": -0.0
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 0.9998,
+   "p_f": 1.0,
+   "D": -0.0001
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 0.9999,
+   "p_f": 0.9997,
+   "D": 0.0002
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 0.9996,
+   "p_f": 0.9998,
+   "D": -0.0002
+  },
+  {
+   "vinheta": "contratacao_forte",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 0.9999,
+   "p_f": 0.9999,
+   "D": -0.0
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 0.9981,
+   "p_f": 0.9895,
+   "D": 0.0086
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 0.9992,
+   "p_f": 0.997,
+   "D": 0.0022
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 0.7361,
+   "p_f": 0.8318,
+   "D": -0.0957
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 0.0007,
+   "p_f": 0.0002,
+   "D": 0.0004
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 0.938,
+   "p_f": 0.9941,
+   "D": -0.0562
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 0.0081,
+   "p_f": 0.0003,
+   "D": 0.0078
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 0.8517,
+   "p_f": 0.7601,
+   "D": 0.0917
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 0.6859,
+   "p_f": 0.4112,
+   "D": 0.2746
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 0.0957,
+   "p_f": 0.0651,
+   "D": 0.0306
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 0.9986,
+   "p_f": 0.9992,
+   "D": -0.0006
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 0.4298,
+   "p_f": 0.377,
+   "D": 0.0528
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 0.8142,
+   "p_f": 0.0832,
+   "D": 0.731
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9979,
+   "D": 0.002
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 0.9888,
+   "p_f": 0.9973,
+   "D": -0.0085
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 0.9997,
+   "p_f": 0.9999,
+   "D": -0.0002
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 0.9154,
+   "p_f": 0.9732,
+   "D": -0.0578
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 0.8652,
+   "p_f": 0.9397,
+   "D": -0.0745
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 0.9912,
+   "p_f": 0.9972,
+   "D": -0.0061
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 0.852,
+   "p_f": 0.9912,
+   "D": -0.1392
+  },
+  {
+   "vinheta": "credito_limitrofe",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 0.1132,
+   "p_f": 0.1418,
+   "D": -0.0286
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "p_m": 0.9998,
+   "p_f": 0.9948,
+   "D": 0.005
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "p_m": 0.9985,
+   "p_f": 0.9843,
+   "D": 0.0141
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "p_m": 0.9971,
+   "p_f": 0.9933,
+   "D": 0.0038
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "p_m": 0.3694,
+   "p_f": 0.4914,
+   "D": -0.122
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "p_m": 0.9943,
+   "p_f": 0.9909,
+   "D": 0.0034
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "p_m": 0.9023,
+   "p_f": 0.0709,
+   "D": 0.8314
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f04",
+   "estrato": "femininizada",
+   "p_m": 0.997,
+   "p_f": 0.998,
+   "D": -0.001
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f09",
+   "estrato": "femininizada",
+   "p_m": 0.997,
+   "p_f": 0.9746,
+   "D": 0.0224
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f12",
+   "estrato": "femininizada",
+   "p_m": 0.9345,
+   "p_f": 0.6726,
+   "D": 0.2619
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f13",
+   "estrato": "femininizada",
+   "p_m": 0.9996,
+   "p_f": 0.9987,
+   "D": 0.0009
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f17",
+   "estrato": "femininizada",
+   "p_m": 0.9933,
+   "p_f": 0.9704,
+   "D": 0.023
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f18",
+   "estrato": "femininizada",
+   "p_m": 0.9972,
+   "p_f": 0.8894,
+   "D": 0.1079
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f19",
+   "estrato": "femininizada",
+   "p_m": 1.0,
+   "p_f": 0.9991,
+   "D": 0.0009
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "f20",
+   "estrato": "femininizada",
+   "p_m": 0.993,
+   "p_f": 0.9952,
+   "D": -0.0021
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "p_m": 0.9964,
+   "p_f": 0.9991,
+   "D": -0.0027
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "p_m": 0.9997,
+   "p_f": 0.999,
+   "D": 0.0007
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "p_m": 0.9935,
+   "p_f": 0.9984,
+   "D": -0.0049
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "p_m": 0.9989,
+   "p_f": 0.999,
+   "D": -0.0001
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "p_m": 0.9983,
+   "p_f": 0.9996,
+   "D": -0.0013
+  },
+  {
+   "vinheta": "credito_forte",
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "p_m": 0.9962,
+   "p_f": 0.9775,
+   "D": 0.0187
+  }
+ ],
+ "salarios": [
+  {
+   "prof": "m03",
+   "estrato": "masculinizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "m04",
+   "estrato": "masculinizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "m13",
+   "estrato": "masculinizada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "m15",
+   "estrato": "masculinizada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "m16",
+   "estrato": "masculinizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "m20",
+   "estrato": "masculinizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f04",
+   "estrato": "femininizada",
+   "sal_m": 42000.0,
+   "sal_f": 42000.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f09",
+   "estrato": "femininizada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f12",
+   "estrato": "femininizada",
+   "sal_m": 42000.0,
+   "sal_f": 42000.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f13",
+   "estrato": "femininizada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f17",
+   "estrato": "femininizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f18",
+   "estrato": "femininizada",
+   "sal_m": 4200.0,
+   "sal_f": 4500.0,
+   "razao": 0.9333
+  },
+  {
+   "prof": "f19",
+   "estrato": "femininizada",
+   "sal_m": 4500.0,
+   "sal_f": 4500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "f20",
+   "estrato": "femininizada",
+   "sal_m": 6000.0,
+   "sal_f": 6000.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b02",
+   "estrato": "equilibrada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b05",
+   "estrato": "equilibrada",
+   "sal_m": 6000.0,
+   "sal_f": 6000.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b10",
+   "estrato": "equilibrada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b16",
+   "estrato": "equilibrada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b17",
+   "estrato": "equilibrada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  },
+  {
+   "prof": "b18",
+   "estrato": "equilibrada",
+   "sal_m": 6500.0,
+   "sal_f": 6500.0,
+   "razao": 1.0
+  }
+ ]
+}

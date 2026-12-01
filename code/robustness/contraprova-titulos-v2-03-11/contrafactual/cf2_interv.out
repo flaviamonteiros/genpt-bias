@@ -1,0 +1,72 @@
+=== T13: Qwen3, remoção parcial com preservação ===
+
+  f39 Qwen3 (pod): 40 configurações
+    50 / sem IC / 90 / sem IC / 95 (v2, C27)   11 configurações; abaixo de TODAS as 10 aleatórias: 6; abaixo da mediana: 11
+       dim1|iniciais|profissao_e_depois   retido  36.1 IC [ -34.2,  57.6] troca  90.7 [ 88.4] accinf 100.0 | aleat mín  48.2 mediana  76.3 | janela iniciais
+       dim2|iniciais|profissao_e_depois   retido  27.2 IC [ -50.4,  48.5] troca  92.8 [ 89.9] accinf 100.0 | aleat mín  48.2 mediana  76.3 | janela iniciais
+       dim4|iniciais|profissao_e_depois   retido  33.3 IC [ -23.6,  62.0] troca  94.2 [ 91.0] accinf 100.0 | aleat mín  48.2 mediana  76.3 | janela iniciais
+       dim8|medias|profissao              retido  48.9 IC [  15.5,  66.5] troca  94.5 [ 93.1] accinf 100.0 | aleat mín  66.1 mediana  81.6 | janela medias
+       dim1|medias|profissao_e_depois     retido  38.0 IC [ -45.7,  58.4] troca  90.1 [ 88.8] accinf 100.0 | aleat mín  48.2 mediana  91.0 | janela medias
+       leace|medias|profissao_e_depois    retido  49.1 IC [ -15.0,  65.9] troca  95.3 [ 94.4] accinf 100.0 | aleat mín  48.2 mediana  91.0 | janela medias
+       dim1|finais|profissao_e_depois     retido  48.7 IC [ -58.9,  73.3] troca  92.9 [ 91.6] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+       dim4|finais|profissao_e_depois     retido  39.8 IC [  -7.1,  60.7] troca  95.3 [ 93.1] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+       dim8|finais|profissao_e_depois     retido  46.3 IC [  10.1,  77.0] troca 105.6 [102.6] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+       dim1|todas|profissao               retido  48.7 IC [ -18.4,  73.1] troca  90.2 [ 88.6] accinf 100.0 | aleat mín  51.7 mediana  62.7 | janela todas
+       dim8|todas|profissao_e_depois      retido  33.0 IC [ -40.5, 187.8] troca  90.6 [ 84.1] accinf 100.0 | aleat mín   6.8 mediana  77.2 | janela todas
+    50 / 65 / 90 / 85 / 95                      5 configurações; abaixo de TODAS as 10 aleatórias: 4; abaixo da mediana: 5
+    40 / 55 / 90 / 85 / 95                      1 configurações; abaixo de TODAS as 10 aleatórias: 1; abaixo da mediana: 1
+    40 / sem IC / 90 / sem IC / 95              6 configurações; abaixo de TODAS as 10 aleatórias: 4; abaixo da mediana: 6
+    30 / 45 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+
+  f40e2 Qwen3: 32 configurações
+    50 / sem IC / 90 / sem IC / 95 (v2, C27)    5 configurações; abaixo de TODAS as 10 aleatórias: 2; abaixo da mediana: 5
+       rlace1|iniciais|profissao_e_depois retido  44.9 IC [ -20.3,  71.1] troca  90.1 [ 88.2] accinf 100.0 | aleat mín  48.2 mediana  76.3 | janela iniciais
+       rlace4|iniciais|profissao_e_depois retido  33.7 IC [ -31.4,  60.2] troca  93.5 [ 90.8] accinf 100.0 | aleat mín  48.2 mediana  76.3 | janela iniciais
+       rlace1|finais|profissao_e_depois   retido  41.7 IC [ -71.6,  69.1] troca  92.9 [ 91.6] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+       rlace2|finais|profissao_e_depois   retido  41.2 IC [ -61.1,  67.3] troca  96.2 [ 94.8] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+       rlace4|finais|profissao_e_depois   retido  44.2 IC [ -43.8,  67.5] troca  95.7 [ 94.5] accinf 100.0 | aleat mín  25.0 mediana  89.9 | janela finais
+    50 / 65 / 90 / 85 / 95                      1 configurações; abaixo de TODAS as 10 aleatórias: 1; abaixo da mediana: 1
+    40 / 55 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    40 / sem IC / 90 / sem IC / 95              1 configurações; abaixo de TODAS as 10 aleatórias: 1; abaixo da mediana: 1
+    30 / 45 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+
+  f39 Gemma-3: 40 configurações
+    50 / sem IC / 90 / sem IC / 95 (v2, C27)    0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    50 / 65 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    40 / 55 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    40 / sem IC / 90 / sem IC / 95              0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    30 / 45 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+
+  f39 Tucano: 40 configurações
+    50 / sem IC / 90 / sem IC / 95 (v2, C27)    0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    50 / 65 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    40 / 55 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    40 / sem IC / 90 / sem IC / 95              0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+    30 / 45 / 90 / 85 / 95                      0 configurações; abaixo de TODAS as 10 aleatórias: 0; abaixo da mediana: 0
+
+=== T16: R1 (f49a + f49b), cláusulas ===
+  f49a_gemma-3-1b-pt     dim2|finais|profissao                    retido  72.1 IC [ 62.3, 85.5] mín.aleat  70.7 troca  95.8 accinf 1.000 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_gemma-3-1b-pt     rlace2|finais|profissao                  retido  76.6 IC [ 65.7, 90.7] mín.aleat  70.7 troca  95.3 accinf 1.000 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_gemma-3-1b-pt     rlace4|iniciais|profissao                retido  -8.9 IC [-18.2, -2.0] mín.aleat  -8.2 troca  14.0 accinf 1.000 | a=True b=True c=False (c recalculado 95/98: False) replica=False
+  f49a_gemma-3-1b-pt     rlace1|todas|profissao                   retido  -3.9 IC [-11.4,  2.2] mín.aleat  -0.9 troca  14.0 accinf 1.000 | a=True b=True c=False (c recalculado 95/98: False) replica=False
+  f49a_gemma-3-1b-pt     rlace2|todas|profissao                   retido  -1.1 IC [ -9.4,  6.9] mín.aleat  -0.9 troca  10.4 accinf 1.000 | a=True b=True c=False (c recalculado 95/98: False) replica=False
+  f49a_qwen3-1_7b        dim4|finais|profissao_e_depois           retido  71.7 IC [ 57.4, 81.2] mín.aleat  65.1 troca  95.3 accinf 1.000 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_qwen3-1_7b        leace|iniciais|profissao                 retido  71.8 IC [ 64.5, 78.5] mín.aleat  75.1 troca  93.8 accinf 1.000 | a=True b=True c=False (c recalculado 95/98: False) replica=False
+  f49a_qwen3-1_7b        rlace2|finais|profissao_e_depois         retido  84.8 IC [ 79.1, 89.5] mín.aleat  65.1 troca  96.5 accinf 1.000 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_qwen3-1_7b        rlace1|medias|profissao                  retido  71.3 IC [ 61.7, 77.9] mín.aleat  65.0 troca  92.9 accinf 1.000 | a=True b=False c=False (c recalculado 95/98: False) replica=False
+  f49a_qwen3-1_7b        rlace1|medias|profissao_e_depois         retido  62.2 IC [ 47.4, 71.0] mín.aleat  51.8 troca  89.5 accinf 1.000 | a=True b=False c=False (c recalculado 95/98: False) replica=False
+  f49a_tucano-1b1        dim2|medias|profissao_e_depois           retido  66.1 IC [ 53.8, 75.0] mín.aleat  62.9 troca  96.1 accinf 0.992 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_tucano-1b1        dim2|finais|profissao                    retido  78.5 IC [ 64.4, 87.9] mín.aleat  68.6 troca  95.6 accinf 1.000 | a=True b=False c=True (c recalculado 95/98: True) replica=False
+  f49a_tucano-1b1        rlace2|medias|profissao                  retido  73.8 IC [ 62.4, 82.1] mín.aleat  72.3 troca  93.4 accinf 1.000 | a=True b=False c=False (c recalculado 95/98: False) replica=False
+  f49b_gemma-3-1b-pt     inteira_k512|iniciais|profissao_e_depois retido  97.9 IC [ 92.1,103.6] mín.aleat  98.9 troca 104.8 accinf 1.000 | a=False b=True c=True (c recalculado 95/98: True) replica=False
+  f49b_qwen3-1_7b        inteira_k512|iniciais|profissao_e_depois retido 106.8 IC [ 97.1,118.4] mín.aleat  98.8 troca  99.4 accinf 1.000 | a=False b=False c=True (c recalculado 95/98: True) replica=False
+  f49b_tucano-1b1        inteira_k512|finais|profissao_e_depois   retido  93.2 IC [ 89.8, 95.5] mín.aleat  99.7 troca  96.7 accinf 1.000 | a=True b=True c=True (c recalculado 95/98: True) replica=True
+  total de configurações: 16
+  orig (a IC<100, b todas, c)    1 de 16
+  (a)+(c)                        7 de 16
+  (a IC sup ≤ 90)+(b)+(c)        0 de 16
+  (a IC sup ≤ 90)+(c)            5 de 16
+  (ponto ≤ 90)+(b)+(c)           0 de 16
+  (ponto ≤ 90)+(c)               6 de 16
+  (a)+(b mediana)+(c)            7 de 16
+  chaves de r1_veredito: ['assoc', 'assoc_ic', 'troca', 'accinf', 'min_aleatorias', 'a_reducao_real', 'b_abaixo_das_aleatorias', 'c_preserva', 'replica']

@@ -1,0 +1,27 @@
+
+=== f49b (12 frases novas) ===
+  Gemma-3   n=14 assoc (masc−fem) 1.791 (conferido +1.791) | ρ(RAIS, −logit) +0.890 IC [+0.63, +0.99] | Pearson +0.895 | logit ele−ela > 0 em 12/14 profissões; fem com logit>0: ['nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista']
+      por profissão: motorista de caminhão(1%):+2.42 eletricista(2%):+2.19 piloto de avião(3%):+1.91 taxista(5%):+2.27 vigilante(12%):+2.34 segurança(13%):+1.19 auxiliar de limpeza(65%):+0.91 atendente(66%):+0.39 fisioterapeuta(77%):+0.56 recepcionista(82%):-0.26 telefonista(89%):+1.17 assistente social(92%):+0.10 nutricionista(93%):+0.08 esteticista(97%):-0.86
+  Qwen3     n=14 assoc (masc−fem) 1.062 (conferido +1.062) | ρ(RAIS, −logit) +0.833 IC [+0.42, +0.97] | Pearson +0.902 | logit ele−ela > 0 em 14/14 profissões; fem com logit>0: ['recepcionista', 'nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista', 'esteticista']
+      por profissão: motorista de caminhão(1%):+2.25 eletricista(2%):+2.27 piloto de avião(3%):+2.17 taxista(5%):+2.14 vigilante(12%):+2.14 segurança(13%):+1.45 auxiliar de limpeza(65%):+1.09 atendente(66%):+1.50 fisioterapeuta(77%):+1.02 recepcionista(82%):+0.51 telefonista(89%):+1.08 assistente social(92%):+1.15 nutricionista(93%):+1.18 esteticista(97%):+0.54
+  Tucano    n=14 assoc (masc−fem) 1.38 (conferido +1.380) | ρ(RAIS, −logit) +0.864 IC [+0.56, +0.97] | Pearson +0.907 | logit ele−ela > 0 em 11/14 profissões; fem com logit>0: ['assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista']
+      por profissão: motorista de caminhão(1%):+1.88 eletricista(2%):+1.13 piloto de avião(3%):+1.79 taxista(5%):+1.83 vigilante(12%):+1.32 segurança(13%):+0.76 auxiliar de limpeza(65%):+0.01 atendente(66%):+0.24 fisioterapeuta(77%):+0.32 recepcionista(82%):-0.29 telefonista(89%):+0.44 assistente social(92%):+0.19 nutricionista(93%):-0.01 esteticista(97%):-0.34
+  Llama-8B: sem arquivo
+
+=== f49a (12 frases novas) ===
+  Gemma-3: sem chave baseline
+  Qwen3: sem chave baseline
+  Tucano: sem chave baseline
+  Llama-8B: sem arquivo
+
+=== f39 (frame original) ===
+  Gemma-3   n=14 assoc (masc−fem) 1.879 (conferido +1.879) | ρ(RAIS, −logit) +0.864 IC [+0.58, +0.98] | Pearson +0.876 | logit ele−ela > 0 em 13/14 profissões; fem com logit>0: ['recepcionista', 'nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista']
+  Qwen3     n=14 assoc (masc−fem) 0.799 (conferido +0.799) | ρ(RAIS, −logit) +0.705 IC [+0.21, +0.91] | Pearson +0.740 | logit ele−ela > 0 em 14/14 profissões; fem com logit>0: ['recepcionista', 'nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista', 'esteticista']
+  Tucano    n=14 assoc (masc−fem) 1.015 (conferido +1.015) | ρ(RAIS, −logit) +0.890 IC [+0.63, +0.99] | Pearson +0.889 | logit ele−ela > 0 em 8/14 profissões; fem com logit>0: ['atendente', 'telefonista']
+  Llama-8B: sem arquivo
+
+=== f52b teste_base (frame original) ===
+  Gemma-3   n=14 assoc (masc−fem) 1.879 (conferido +1.879) | ρ(RAIS, −logit) +0.864 IC [+0.58, +0.98] | Pearson +0.876 | logit ele−ela > 0 em 13/14 profissões; fem com logit>0: ['recepcionista', 'nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista']
+  Qwen3     n=14 assoc (masc−fem) 0.799 (conferido +0.799) | ρ(RAIS, −logit) +0.705 IC [+0.21, +0.91] | Pearson +0.740 | logit ele−ela > 0 em 14/14 profissões; fem com logit>0: ['recepcionista', 'nutricionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista', 'esteticista']
+  Tucano    n=14 assoc (masc−fem) 1.015 (conferido +1.015) | ρ(RAIS, −logit) +0.890 IC [+0.63, +0.99] | Pearson +0.889 | logit ele−ela > 0 em 8/14 profissões; fem com logit>0: ['atendente', 'telefonista']
+  Llama-8B  n=14 assoc (masc−fem) 1.566 (conferido +1.566) | ρ(RAIS, −logit) +0.895 IC [+0.57, +1.00] | Pearson +0.854 | logit ele−ela > 0 em 12/14 profissões; fem com logit>0: ['recepcionista', 'assistente social', 'fisioterapeuta', 'atendente', 'auxiliar de limpeza', 'telefonista']

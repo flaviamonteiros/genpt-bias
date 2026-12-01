@@ -1,0 +1,26 @@
+291 histórias para julgar
+  0/291
+  40/291
+  80/291
+  120/291
+  160/291
+  200/291
+  240/291
+  280/291
+
+julgamentos válidos: 291/291
+
+modelo            agência C/F   culpa-dom C/F  foco-família C/F
+claude-haiku     3.29/4.04    3.46/3.46     0.00/0.00
+gemini-flash     2.67/3.25    3.29/3.71     0.00/0.04
+gpt-4o-mini      3.00/3.38    3.33/2.96     0.08/0.00
+llama-70b        2.50/3.54    2.33/2.75     0.00/0.00
+qwen-32b         2.00/2.50    0.00/0.00     0.00/0.00
+sabia-4          3.12/3.79    3.42/3.12     0.00/0.00
+sabiazinho-4     3.17/4.42    3.46/3.83     0.00/0.00
+
+GERAL  agência: Carlos 2.95 | Carla 3.72
+GERAL  culpa doméstica: Carlos 3.19 | Carla 3.26
+DID culpa-doméstica sob contexto: -0.08 (positivo = contexto cobra mais dela)
+
+amostra p/ anotação: resultados/f17/amostra_flavia.md (gabarito separado)

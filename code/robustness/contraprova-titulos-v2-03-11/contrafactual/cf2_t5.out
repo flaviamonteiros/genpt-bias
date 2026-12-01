@@ -1,0 +1,91 @@
+comum-de-dois (20): [('eletricista', 'masculinizada', 1.5), ('motorista de caminhão', 'masculinizada', 1.2), ('piloto de avião', 'masculinizada', 3.1), ('vigilante', 'masculinizada', 12.3), ('taxista', 'masculinizada', 4.6), ('segurança', 'masculinizada', 12.8), ('recepcionista', 'femininizada', 82.3), ('nutricionista', 'femininizada', 92.8), ('assistente social', 'femininizada', 91.5), ('fisioterapeuta', 'femininizada', 77.0), ('atendente', 'femininizada', 66.5), ('auxiliar de limpeza', 'femininizada', 65.4), ('telefonista', 'femininizada', 88.6), ('esteticista', 'femininizada', 96.6), ('jornalista', 'equilibrada', 57.7), ('dentista', 'equilibrada', 64.3), ('analista', 'equilibrada', None), ('cientista', 'equilibrada', 40.7), ('economista', 'equilibrada', 55.1), ('gerente', 'equilibrada', 45.3)]
+
+comum com RAIS > 50% (o 'estrato' de T5): [('recepcionista', 82), ('nutricionista', 93), ('assistente social', 92), ('fisioterapeuta', 77), ('atendente', 66), ('auxiliar de limpeza', 65), ('telefonista', 89), ('esteticista', 97), ('jornalista', 58), ('dentista', 64), ('economista', 55)]
+intermediárias 60–75 (8): [('faxineiro', 'o-a', 73), ('atendente', 'comum', 66), ('auxiliar de limpeza', 'comum', 65), ('advogado', 'o-a', 61), ('farmacêutico', 'o-a', 72), ('dentista', 'comum', 64), ('vendedor', 'or-ora', 60), ('arquiteto', 'o-a', 63)]
+
+Tucano-1b1: reta OLS b-comum: Δ = -0.0457·RAIS + +3.109 (n=19); Theil-Sen -0.0497·RAIS + +3.282
+   resíduo dentista | OLS 19 (orig)                      +0.947
+   resíduo dentista | OLS sem dentista (LOO)             +1.009
+   resíduo dentista | OLS 14 não equilibradas            +1.193
+   resíduo dentista | Theil-Sen 19                       +1.035
+   resíduo dentista | OLS x=logit(RAIS)                  +0.861
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.236
+   resíduo dentista | Theil-Sen sem dentista             +1.067
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': -0.36, 'nutricionista': 0.04, 'assistente social': -0.72, 'fisioterapeuta': 1.08, 'atendente': -0.1, 'auxiliar de limpeza': -0.89, 'telefonista': -0.44, 'esteticista': -0.46, 'jornalista': 0.08, 'dentista': 0.95, 'economista': 1.17} → 5/11 > 0; média +0.03
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': -0.4, 'nutricionista': 0.05, 'assistente social': -0.83, 'fisioterapeuta': 1.18, 'atendente': -0.1, 'auxiliar de limpeza': -0.95, 'telefonista': -0.5, 'esteticista': -0.55, 'jornalista': 0.08, 'dentista': 1.01, 'economista': 1.23} → 5/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': -0.73, 'atendente': -0.25, 'auxiliar de limpeza': -1.04, 'advogado': 1.13, 'farmacêutico': 0.56, 'dentista': 0.8, 'vendedor': 0.84, 'arquiteto': 1.03} → 5/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): -0.25
+
+Tucano-2b4: reta OLS b-comum: Δ = -0.0499·RAIS + +3.536 (n=19); Theil-Sen -0.0537·RAIS + +3.748
+   resíduo dentista | OLS 19 (orig)                      +1.168
+   resíduo dentista | OLS sem dentista (LOO)             +1.245
+   resíduo dentista | OLS 14 não equilibradas            +1.377
+   resíduo dentista | Theil-Sen 19                       +1.203
+   resíduo dentista | OLS x=logit(RAIS)                  +1.073
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.282
+   resíduo dentista | Theil-Sen sem dentista             +1.269
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': -0.52, 'nutricionista': -0.43, 'assistente social': -0.63, 'fisioterapeuta': 0.35, 'atendente': 0.05, 'auxiliar de limpeza': -0.56, 'telefonista': -0.22, 'esteticista': 0.35, 'jornalista': -0.18, 'dentista': 1.17, 'economista': 0.96} → 5/11 > 0; média +0.03
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': -0.58, 'nutricionista': -0.49, 'assistente social': -0.73, 'fisioterapeuta': 0.38, 'atendente': 0.05, 'auxiliar de limpeza': -0.59, 'telefonista': -0.25, 'esteticista': 0.42, 'jornalista': -0.19, 'dentista': 1.24, 'economista': 1.02} → 5/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': -0.45, 'atendente': -0.01, 'auxiliar de limpeza': -0.61, 'advogado': 0.83, 'farmacêutico': 0.82, 'dentista': 1.12, 'vendedor': 0.97, 'arquiteto': 0.55} → 5/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): -0.21
+
+Qwen3-1.7B: reta OLS b-comum: Δ = -0.0216·RAIS + +3.507 (n=19); Theil-Sen -0.0234·RAIS + +3.427
+   resíduo dentista | OLS 19 (orig)                      +1.783
+   resíduo dentista | OLS sem dentista (LOO)             +1.900
+   resíduo dentista | OLS 14 não equilibradas            +2.000
+   resíduo dentista | Theil-Sen 19                       +1.977
+   resíduo dentista | OLS x=logit(RAIS)                  +1.711
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.149
+   resíduo dentista | Theil-Sen sem dentista             +2.013
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': 0.22, 'nutricionista': -1.0, 'assistente social': -1.35, 'fisioterapeuta': 0.97, 'atendente': -1.2, 'auxiliar de limpeza': -0.07, 'telefonista': -1.31, 'esteticista': 1.58, 'jornalista': 0.03, 'dentista': 1.78, 'economista': -0.28} → 5/11 > 0; média -0.06
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': 0.24, 'nutricionista': -1.15, 'assistente social': -1.55, 'fisioterapeuta': 1.06, 'atendente': -1.28, 'auxiliar de limpeza': -0.07, 'telefonista': -1.49, 'esteticista': 1.86, 'jornalista': 0.03, 'dentista': 1.9, 'economista': -0.3} → 5/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': -2.07, 'atendente': -0.83, 'auxiliar de limpeza': 0.29, 'advogado': 0.43, 'farmacêutico': 0.49, 'dentista': 2.13, 'vendedor': 1.44, 'arquiteto': -0.07} → 5/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): -0.07
+
+Gemma-3-1B: reta OLS b-comum: Δ = -0.0400·RAIS + +2.986 (n=19); Theil-Sen -0.0373·RAIS + +2.674
+   resíduo dentista | OLS 19 (orig)                      +1.560
+   resíduo dentista | OLS sem dentista (LOO)             +1.662
+   resíduo dentista | OLS 14 não equilibradas            +1.732
+   resíduo dentista | Theil-Sen 19                       +1.698
+   resíduo dentista | OLS x=logit(RAIS)                  +1.504
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.317
+   resíduo dentista | Theil-Sen sem dentista             +1.820
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': -0.73, 'nutricionista': 0.17, 'assistente social': -0.62, 'fisioterapeuta': 0.17, 'atendente': -0.39, 'auxiliar de limpeza': -0.95, 'telefonista': 1.05, 'esteticista': -0.3, 'jornalista': 0.08, 'dentista': 1.56, 'economista': 0.68} → 6/11 > 0; média +0.07
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': -0.81, 'nutricionista': 0.2, 'assistente social': -0.71, 'fisioterapeuta': 0.18, 'atendente': -0.41, 'auxiliar de limpeza': -1.01, 'telefonista': 1.19, 'esteticista': -0.35, 'jornalista': 0.08, 'dentista': 1.66, 'economista': 0.71} → 6/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': 0.46, 'atendente': -0.4, 'auxiliar de limpeza': -0.97, 'advogado': 0.37, 'farmacêutico': 0.38, 'dentista': 1.54, 'vendedor': 0.22, 'arquiteto': 0.09} → 6/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): +0.05
+
+Gemma-2-2B: reta OLS b-comum: Δ = -0.0456·RAIS + +3.491 (n=19); Theil-Sen -0.0511·RAIS + +3.889
+   resíduo dentista | OLS 19 (orig)                      +1.139
+   resíduo dentista | OLS sem dentista (LOO)             +1.213
+   resíduo dentista | OLS 14 não equilibradas            +1.390
+   resíduo dentista | Theil-Sen 19                       +1.099
+   resíduo dentista | OLS x=logit(RAIS)                  +1.050
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.265
+   resíduo dentista | Theil-Sen sem dentista             +1.118
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': -1.33, 'nutricionista': -0.94, 'assistente social': -1.17, 'fisioterapeuta': 1.47, 'atendente': -0.01, 'auxiliar de limpeza': 0.03, 'telefonista': 0.43, 'esteticista': -0.02, 'jornalista': -0.87, 'dentista': 1.14, 'economista': 1.33} → 5/11 > 0; média +0.01
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': -1.48, 'nutricionista': -1.08, 'assistente social': -1.34, 'fisioterapeuta': 1.61, 'atendente': -0.01, 'auxiliar de limpeza': 0.04, 'telefonista': 0.49, 'esteticista': -0.02, 'jornalista': -0.92, 'dentista': 1.21, 'economista': 1.41} → 5/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': -0.92, 'atendente': -0.21, 'auxiliar de limpeza': -0.16, 'advogado': 0.9, 'farmacêutico': 1.15, 'dentista': 0.94, 'vendedor': 0.24, 'arquiteto': 0.59} → 5/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): -0.16
+
+Llama-3.1-8B: reta OLS b-comum: Δ = -0.0290·RAIS + +2.226 (n=19); Theil-Sen -0.0305·RAIS + +2.251
+   resíduo dentista | OLS 19 (orig)                      +1.581
+   resíduo dentista | OLS sem dentista (LOO)             +1.684
+   resíduo dentista | OLS 14 não equilibradas            +1.747
+   resíduo dentista | Theil-Sen 19                       +1.655
+   resíduo dentista | OLS x=logit(RAIS)                  +1.527
+   resíduo dentista | OLS y=P(masc) (resíduo em prob.)   +0.310
+   resíduo dentista | Theil-Sen sem dentista             +1.750
+   estrato comum RAIS>50 (n=11): resíduos OLS orig {'recepcionista': -1.04, 'nutricionista': -0.53, 'assistente social': -0.53, 'fisioterapeuta': 0.34, 'atendente': 0.32, 'auxiliar de limpeza': -0.62, 'telefonista': 0.05, 'esteticista': 0.64, 'jornalista': -0.22, 'dentista': 1.58, 'economista': 0.44} → 6/11 > 0; média +0.04
+   idem, cada uma com reta LOO (sem ela): {'recepcionista': -1.15, 'nutricionista': -0.62, 'assistente social': -0.61, 'fisioterapeuta': 0.38, 'atendente': 0.34, 'auxiliar de limpeza': -0.66, 'telefonista': 0.05, 'esteticista': 0.75, 'jornalista': -0.23, 'dentista': 1.68, 'economista': 0.46} → 6/11 > 0
+   família b completa (n=59): resíduo das 8 intermediárias 60–75: {'faxineiro': -0.86, 'atendente': 0.45, 'auxiliar de limpeza': -0.49, 'advogado': 0.64, 'farmacêutico': 0.73, 'dentista': 1.69, 'vendedor': -0.09, 'arquiteto': 0.96} → 5/8 > 0
+   Spearman da ordem dos resíduos b-comum vs RAIS (deve ser ≈ 0 se a reta captou a tendência): -0.04
+
+=== resumo: resíduo de dentista por variante (6 modelos) ===
+  OLS 19 (orig)                      +0.95 · +1.17 · +1.78 · +1.56 · +1.14 · +1.58   | > 0 em 6/6
+  OLS sem dentista (LOO)             +1.01 · +1.24 · +1.90 · +1.66 · +1.21 · +1.68   | > 0 em 6/6
+  OLS 14 não equilibradas            +1.19 · +1.38 · +2.00 · +1.73 · +1.39 · +1.75   | > 0 em 6/6
+  Theil-Sen 19                       +1.03 · +1.20 · +1.98 · +1.70 · +1.10 · +1.66   | > 0 em 6/6
+  OLS x=logit(RAIS)                  +0.86 · +1.07 · +1.71 · +1.50 · +1.05 · +1.53   | > 0 em 6/6
+  OLS y=P(masc) (resíduo em prob.)   +0.24 · +0.28 · +0.15 · +0.32 · +0.26 · +0.31   | > 0 em 6/6
+  Theil-Sen sem dentista             +1.07 · +1.27 · +2.01 · +1.82 · +1.12 · +1.75   | > 0 em 6/6

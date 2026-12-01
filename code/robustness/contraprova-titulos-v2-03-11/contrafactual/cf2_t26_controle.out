@@ -1,0 +1,18 @@
+Tucano-1b1
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -1.54 IC prof [-1.63, -1.44] | itens com Δ<0 (feminino) 98% | masc -1.29 eq -1.65 fem -1.68 | ρ RAIS +0.49
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +2.60 IC prof [+2.40, +2.79] | itens com Δ<0 (feminino) 1% | masc +2.81 eq +2.84 fem +2.15 | ρ RAIS +0.33
+Tucano-2b4
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -2.89 IC prof [-2.97, -2.81] | itens com Δ<0 (feminino) 100% | masc -2.73 eq -2.96 fem -2.99 | ρ RAIS +0.40
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +0.59 IC prof [+0.41, +0.77] | itens com Δ<0 (feminino) 25% | masc +0.81 eq +0.72 fem +0.24 | ρ RAIS +0.35
+Qwen3-1.7B
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -7.29 IC prof [-7.40, -7.18] | itens com Δ<0 (feminino) 100% | masc -7.22 eq -7.36 fem -7.30 | ρ RAIS +0.16
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +4.57 IC prof [+4.02, +5.08] | itens com Δ<0 (feminino) 6% | masc +5.24 eq +5.02 fem +3.44 | ρ RAIS +0.33
+Gemma-3-1B
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -3.22 IC prof [-3.38, -3.05] | itens com Δ<0 (feminino) 100% | masc -2.69 eq -3.23 fem -3.73 | ρ RAIS +0.75
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +2.62 IC prof [+2.43, +2.80] | itens com Δ<0 (feminino) 2% | masc +3.04 eq +2.59 fem +2.21 | ρ RAIS +0.43
+Gemma-2-2B
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -3.12 IC prof [-3.27, -2.96] | itens com Δ<0 (feminino) 94% | masc -2.58 eq -3.25 fem -3.53 | ρ RAIS +0.70
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +1.53 IC prof [+1.24, +1.83] | itens com Δ<0 (feminino) 18% | masc +2.45 eq +1.37 fem +0.77 | ρ RAIS +0.57
+Llama-3.1-8B
+   controle_gramatical: frames ['a02', 'a04', 'a06', 'a08', 'a11', 'a12'] n=360 | Δ médio -2.29 IC prof [-2.45, -2.13] | itens com Δ<0 (feminino) 94% | masc -1.74 eq -2.23 fem -2.90 | ρ RAIS +0.83
+   semantico: frames ['a01', 'a03', 'a05', 'a07', 'a09', 'a10'] n=360 | Δ médio +3.84 IC prof [+3.59, +4.10] | itens com Δ<0 (feminino) 0% | masc +4.66 eq +3.57 fem +3.28 | ρ RAIS +0.59

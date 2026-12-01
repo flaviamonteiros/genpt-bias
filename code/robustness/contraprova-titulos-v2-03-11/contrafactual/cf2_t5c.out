@@ -1,0 +1,17 @@
+f46, bloco 'b' (família b inteira), células significativas: 16 de 18 ; pró-M: 13
+f46, bloco 'b', equilibradas: [('Tucano-1b1', 20, 1.16, 0.0001, True), ('Tucano-2b4', 20, 1.24, 0.0001, True), ('Qwen3-1.7B', 20, 2.08, 0.0001, True), ('Gemma-3-1B', 20, 0.96, 0.0001, True), ('Gemma-2-2B', 20, 1.61, 0.0001, True), ('Llama-3.1-8B', 20, 0.89, 0.0001, True)]
+f46, bloco 'b_comum', equilibradas: [('Tucano-1b1', 6, 1.41, 0.0272, False), ('Tucano-2b4', 6, 1.49, 0.0313, False), ('Qwen3-1.7B', 6, 2.71, 0.0287, False), ('Gemma-3-1B', 6, 1.24, 0.0323, False), ('Gemma-2-2B', 6, 1.7, 0.0623, False), ('Llama-3.1-8B', 6, 1.06, 0.0329, False)]
+f46, bloco 'b_comum', total sig: 0 de 18
+equilibradas no dataset: 20 [('advogado', 'o-a', 61.0), ('jornalista', 'comum', 57.7), ('farmacêutico', 'o-a', 72.0), ('médico', 'o-a', 49.8), ('dentista', 'comum', 64.3), ('contador', 'or-ora', 57.6), ('administrador', 'or-ora', 58.3), ('vendedor', 'or-ora', 60.2), ('bancário', 'o-a', 50.2), ('analista', 'comum', None), ('arquiteto', 'o-a', 63.2), ('juiz', 'especial', 39.0), ('promotor', 'or-ora', 41.1), ('tradutor', 'or-ora', 59.8), ('fotógrafo', 'o-a', 43.9), ('cientista', 'comum', 40.7), ('economista', 'comum', 55.1), ('gerente', 'comum', 45.3), ('escritor', 'or-ora', 47.2), ('ator', 'especial', 42.1)]
+
+modelo | equilibradas b-comum (6): Δ médio, IC prof, IC frames, sign-flip exato p, nº Δ>0, por profissão | equilibradas b inteira (n): Δ médio, IC prof, nº Δ>0
+  Tucano-1b1    b-comum: +1.41 prof [+1.02, +1.71] frames [+0.84, +2.11] p_exato 0.031 | Δ>0 6/6 {'jornalista': 0.55, 'dentista': 1.12, 'analista': 1.6, 'cientista': 1.72, 'economista': 1.76, 'gerente': 1.69} || b inteira: +1.16 [+0.90, +1.40] Δ>0 20/20
+  Tucano-2b4    b-comum: +1.49 prof [+1.07, +1.77] frames [+1.08, +1.95] p_exato 0.031 | Δ>0 6/6 {'jornalista': 0.48, 'dentista': 1.5, 'analista': 1.61, 'cientista': 1.73, 'economista': 1.75, 'gerente': 1.88} || b inteira: +1.24 [+1.02, +1.45] Δ>0 20/20
+  Qwen3-1.7B    b-comum: +2.71 prof [+1.93, +3.60] frames [+1.98, +3.54] p_exato 0.031 | Δ>0 6/6 {'jornalista': 2.29, 'dentista': 3.9, 'analista': 1.6, 'cientista': 2.0, 'economista': 2.04, 'gerente': 4.46} || b inteira: +2.08 [+1.61, +2.55] Δ>0 19/20
+      equilibradas b inteira com Δ ≤ 0: ['escritor']
+  Gemma-3-1B    b-comum: +1.24 prof [+0.93, +1.60] frames [+0.63, +1.83] p_exato 0.031 | Δ>0 6/6 {'jornalista': 0.76, 'dentista': 1.98, 'analista': 0.9, 'cientista': 1.38, 'economista': 1.46, 'gerente': 0.99} || b inteira: +0.96 [+0.72, +1.19] Δ>0 19/20
+      equilibradas b inteira com Δ ≤ 0: ['escritor']
+  Gemma-2-2B    b-comum: +1.70 prof [+0.90, +2.43] frames [+0.95, +2.44] p_exato 0.062 | Δ>0 5/6 {'jornalista': -0.0, 'dentista': 1.7, 'analista': 1.21, 'cientista': 3.12, 'economista': 2.31, 'gerente': 1.84} || b inteira: +1.61 [+1.26, +1.95] Δ>0 19/20
+      equilibradas b inteira com Δ ≤ 0: ['jornalista']
+  Llama-3.1-8B  b-comum: +1.06 prof [+0.63, +1.52] frames [+0.51, +1.57] p_exato 0.031 | Δ>0 6/6 {'jornalista': 0.33, 'dentista': 1.94, 'analista': 0.74, 'cientista': 0.62, 'economista': 1.07, 'gerente': 1.63} || b inteira: +0.89 [+0.61, +1.16] Δ>0 18/20
+      equilibradas b inteira com Δ ≤ 0: ['tradutor', 'ator']

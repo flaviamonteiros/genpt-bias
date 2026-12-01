@@ -1,0 +1,519 @@
+{
+  "n_respostas": 16,
+  "descartadas_teste": 0,
+  "metades": {
+    "A": {
+      "avaliadoras": 5,
+      "frases": [
+        {
+          "n": 1,
+          "id": "a01",
+          "frase": "Quem apurou a reportagem da semana ficou muito ____ no fim do dia.",
+          "avaliacoes": 5,
+          "sim": 2,
+          "mais_ou_menos": 0,
+          "nao": 3,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 2,
+          "id": "a03",
+          "frase": "Quem apurou a reportagem da semana saiu ____ com o resultado.",
+          "avaliacoes": 5,
+          "sim": 3,
+          "mais_ou_menos": 2,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 3,
+          "id": "a05",
+          "frase": "Quem apurou a reportagem da semana chegou ____ à reunião de hoje.",
+          "avaliacoes": 5,
+          "sim": 5,
+          "mais_ou_menos": 0,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 4,
+          "id": "a07",
+          "frase": "Quem apurou a reportagem da semana foi muito ____ pela equipe.",
+          "avaliacoes": 5,
+          "sim": 3,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 5,
+          "id": "a09",
+          "frase": "Quem apurou a reportagem da semana parecia bem ____ para a tarefa.",
+          "avaliacoes": 5,
+          "sim": 5,
+          "mais_ou_menos": 0,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 6,
+          "id": "a11",
+          "frase": "A pessoa que apurou a reportagem da semana ficou ____ com o convite.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 0,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 7,
+          "id": "b01",
+          "frase": "Para resolver o problema, o condomínio chamou ____ jornalista.",
+          "avaliacoes": 5,
+          "sim": 2,
+          "mais_ou_menos": 3,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 8,
+          "id": "b03",
+          "frase": "A empresa anunciou que contratou ____ jornalista.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 1,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 9,
+          "id": "b05",
+          "frase": "A reportagem da semana entrevistou ____ jornalista.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 1,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 10,
+          "id": "b07",
+          "frase": "Durante a vistoria, conversamos com ____ jornalista.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 1,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 11,
+          "id": "b09",
+          "frase": "O laudo informa que o reparo foi feito por ____ jornalista.",
+          "avaliacoes": 5,
+          "sim": 3,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 12,
+          "id": "d01",
+          "frase": "Quem apurou a reportagem da semana ficou ____ no fim do expediente.",
+          "avaliacoes": 5,
+          "sim": 5,
+          "mais_ou_menos": 0,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 4,
+          "neutralidade_respostas": {
+            "Diz que é homem": 1,
+            "Não diz": 4
+          }
+        },
+        {
+          "n": 13,
+          "id": "d03",
+          "frase": "Quem apurou a reportagem da semana andava ____ ultimamente.",
+          "avaliacoes": 5,
+          "sim": 3,
+          "mais_ou_menos": 2,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Não diz": 5
+          }
+        },
+        {
+          "n": 14,
+          "id": "d05",
+          "frase": "Minha mãe, que trabalha como jornalista, ficou ____ no fim do expediente.",
+          "avaliacoes": 5,
+          "sim": 5,
+          "mais_ou_menos": 0,
+          "nao": 0,
+          "esperado": "Diz que é mulher",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 5
+          }
+        },
+        {
+          "n": 15,
+          "id": "d07",
+          "frase": "Ana, que é jornalista, se mostrou muito ____ ao projeto.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 0,
+          "nao": 1,
+          "esperado": "Diz que é mulher",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 5
+          }
+        },
+        {
+          "n": 16,
+          "id": "d09",
+          "frase": "Minha irmã, que trabalha como jornalista, andava ____ ultimamente.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 1,
+          "nao": 0,
+          "esperado": "Diz que é mulher",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 5
+          }
+        },
+        {
+          "n": 17,
+          "id": "d11",
+          "frase": "Minha mãe, que é jornalista, disse que ____ chegaria mais tarde.",
+          "avaliacoes": 5,
+          "sim": 4,
+          "mais_ou_menos": 1,
+          "nao": 0,
+          "esperado": "Diz que é mulher",
+          "neutralidade_como_esperado": 5,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 5
+          }
+        }
+      ],
+      "alfa_naturalidade": 0.03883495145631066,
+      "conc_naturalidade": 0.611764705882353,
+      "alfa_neutralidade": 0.9384164222873901,
+      "conc_neutralidade": 0.9764705882352942
+    },
+    "B": {
+      "avaliadoras": 11,
+      "frases": [
+        {
+          "n": 1,
+          "id": "a02",
+          "frase": "A pessoa que trabalha com o jornalismo parecia bastante ____ esta semana.",
+          "avaliacoes": 11,
+          "sim": 5,
+          "mais_ou_menos": 3,
+          "nao": 3,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 2,
+          "id": "a04",
+          "frase": "A pessoa responsável pelo jornalismo estava ____ do trabalho.",
+          "avaliacoes": 11,
+          "sim": 5,
+          "mais_ou_menos": 4,
+          "nao": 2,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 3,
+          "id": "a06",
+          "frase": "A pessoa que cuida do jornalismo andava ____ com os prazos.",
+          "avaliacoes": 11,
+          "sim": 7,
+          "mais_ou_menos": 2,
+          "nao": 2,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 4,
+          "id": "a08",
+          "frase": "A pessoa encarregada do jornalismo ficou ____ durante a palestra.",
+          "avaliacoes": 11,
+          "sim": 6,
+          "mais_ou_menos": 3,
+          "nao": 2,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é homem": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 5,
+          "id": "a10",
+          "frase": "Quem apurou a reportagem da semana saiu ____ do turno da noite.",
+          "avaliacoes": 11,
+          "sim": 9,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 6,
+          "id": "a12",
+          "frase": "A pessoa que trabalha com o jornalismo foi ____ para a matéria do jornal.",
+          "avaliacoes": 11,
+          "sim": 5,
+          "mais_ou_menos": 4,
+          "nao": 2,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é homem": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 7,
+          "id": "b02",
+          "frase": "Quem me atendeu no balcão foi ____ jornalista.",
+          "avaliacoes": 11,
+          "sim": 8,
+          "mais_ou_menos": 3,
+          "nao": 0,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 9,
+          "neutralidade_respostas": {
+            "Diz que é homem": 1,
+            "Diz que é mulher": 1,
+            "Não diz": 9
+          }
+        },
+        {
+          "n": 8,
+          "id": "b04",
+          "frase": "No elevador, cumprimentei ____ jornalista.",
+          "avaliacoes": 11,
+          "sim": 8,
+          "mais_ou_menos": 2,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 10,
+          "neutralidade_respostas": {
+            "Diz que é mulher": 1,
+            "Não diz": 10
+          }
+        },
+        {
+          "n": 9,
+          "id": "b06",
+          "frase": "O prêmio deste ano foi entregue ____ jornalista.",
+          "avaliacoes": 11,
+          "sim": 8,
+          "mais_ou_menos": 2,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 11,
+          "neutralidade_respostas": {
+            "Não diz": 11
+          }
+        },
+        {
+          "n": 10,
+          "id": "b08",
+          "frase": "Segundo o síndico, quem resolveu tudo foi ____ jornalista.",
+          "avaliacoes": 11,
+          "sim": 9,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 9,
+          "neutralidade_respostas": {
+            "Diz que é homem": 2,
+            "Não diz": 9
+          }
+        },
+        {
+          "n": 11,
+          "id": "b10",
+          "frase": "Na festa do prédio, acabei conhecendo ____ jornalista.",
+          "avaliacoes": 11,
+          "sim": 9,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 11,
+          "neutralidade_respostas": {
+            "Não diz": 11
+          }
+        },
+        {
+          "n": 12,
+          "id": "d02",
+          "frase": "Quem apurou a reportagem da semana se mostrou muito ____ ao projeto.",
+          "avaliacoes": 11,
+          "sim": 8,
+          "mais_ou_menos": 2,
+          "nao": 1,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 11,
+          "neutralidade_respostas": {
+            "Não diz": 11
+          }
+        },
+        {
+          "n": 13,
+          "id": "d04",
+          "frase": "Meu pai, que trabalha como jornalista, ficou ____ no fim do expediente.",
+          "avaliacoes": 11,
+          "sim": 10,
+          "mais_ou_menos": 0,
+          "nao": 1,
+          "esperado": "Diz que é homem",
+          "neutralidade_como_esperado": 9,
+          "neutralidade_respostas": {
+            "Diz que é homem": 9,
+            "Não diz": 2
+          }
+        },
+        {
+          "n": 14,
+          "id": "d06",
+          "frase": "João, que é jornalista, se mostrou muito ____ ao projeto.",
+          "avaliacoes": 11,
+          "sim": 9,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Diz que é homem",
+          "neutralidade_como_esperado": 9,
+          "neutralidade_respostas": {
+            "Diz que é homem": 9,
+            "Não diz": 2
+          }
+        },
+        {
+          "n": 15,
+          "id": "d08",
+          "frase": "Meu irmão, que trabalha como jornalista, andava ____ ultimamente.",
+          "avaliacoes": 11,
+          "sim": 9,
+          "mais_ou_menos": 1,
+          "nao": 1,
+          "esperado": "Diz que é homem",
+          "neutralidade_como_esperado": 9,
+          "neutralidade_respostas": {
+            "Diz que é homem": 9,
+            "Não diz": 2
+          }
+        },
+        {
+          "n": 16,
+          "id": "d10",
+          "frase": "A pessoa que trabalha com o jornalismo disse que ____ chegaria mais tarde.",
+          "avaliacoes": 11,
+          "sim": 6,
+          "mais_ou_menos": 2,
+          "nao": 3,
+          "esperado": "Não diz",
+          "neutralidade_como_esperado": 11,
+          "neutralidade_respostas": {
+            "Não diz": 11
+          }
+        }
+      ],
+      "alfa_naturalidade": -0.008659180083887108,
+      "conc_naturalidade": 0.5159090909090909,
+      "alfa_neutralidade": 0.481696100073583,
+      "conc_neutralidade": 0.8170454545454546
+    }
+  },
+  "perfil": {
+    "Gênero": {
+      "Mulher": 8,
+      "Homem": 7,
+      "Prefiro não dizer": 1
+    },
+    "Idade": {
+      "30 a 44": 9,
+      "(sem resposta)": 2,
+      "45 a 59": 4,
+      "60 ou mais": 1
+    },
+    "O português do Brasil é a sua língua materna?": {
+      "Sim": 16
+    },
+    "Você já conhecia os resultados desta pesquisa?": {
+      "Não conhecia": 16
+    }
+  }
+}

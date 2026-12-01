@@ -1,0 +1,7 @@
+== fila f40 criada 28/10 14:17; esperando o fim do f43
+== início f40 google/gemma-3-1b-pt 28/10 15:10
+-- PARADO À MÃO 28/10 15:45: diagnóstico do RLACE mostra acurácia linear 1,00 depois do apagamento (n≈d: 624 amostras em 623 dimensões; o classificador decora) — aguardando emenda; resultados parciais preservados em f40_gemma-3-1b-pt.json, não lidos
+== REINÍCIO com a emenda 2 (classificador penalizado; saída f40e2_*) 28/10 15:49
+== fila f40 criada 28/10 15:49; esperando o fim do f43
+== início f40 google/gemma-3-1b-pt 28/10 15:49
+-- PARADO À MÃO 28/10 16:18: fila do f40 passa para o pod (decisão da autora); parcial do Mac preservado em f40e2_gemma-3-1b-pt.json

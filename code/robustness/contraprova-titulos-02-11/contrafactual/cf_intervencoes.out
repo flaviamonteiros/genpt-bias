@@ -1,0 +1,105 @@
+
+######################################################################
+# f39: configurações que atingem remoção E preservação sob cada grade
+######################################################################
+  Gemma-3: 40 configurações; baseline assoc +1.879
+  Qwen3: 40 configurações; baseline assoc +0.799
+  Tucano: 40 configurações; baseline assoc +1.015
+  grade                                        Gemma-3     Qwen3    Tucano   mesma config em ≥2 de 3 (confirmatórios Gemma+Qwen)
+  original 20/35/95/90/98                            0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  25/40/90/85/98                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  30/45/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  40/55/90/85/95                                     0         1         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/90/85/95                                     0         5         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/85/80/95                                     0         6         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  remoção 50, sem IC; troca 90; accinf 95            0        11         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  só remoção 20/35 (sem preservação)                15         1         1   ≥2de3: 1 | Gemma∩Qwen: 0 []
+  só preservação 95/90/98 (sem remoção)              9         9         4   ≥2de3: 8 | Gemma∩Qwen: 6 ['dim1|finais|profissao', 'dim2|finais|profissao', 'dim8|finais|profissao']
+    Qwen3 passa em '50/65/90/85/95': [('dim1|iniciais|profissao_e_depois', 36, 91, 100), ('dim2|iniciais|profissao_e_depois', 27, 93, 100), ('dim4|iniciais|profissao_e_depois', 33, 94, 100), ('dim1|medias|profissao_e_depois', 38, 90, 100), ('dim4|finais|profissao_e_depois', 40, 95, 100)]
+
+######################################################################
+# f40e2: configurações que atingem remoção E preservação sob cada grade
+######################################################################
+  Gemma-3: 32 configurações; baseline assoc +1.879
+  Qwen3: 32 configurações; baseline assoc +0.799
+  Tucano: 32 configurações; baseline assoc +1.015
+  grade                                        Gemma-3     Qwen3    Tucano   mesma config em ≥2 de 3 (confirmatórios Gemma+Qwen)
+  original 20/35/95/90/98                            0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  25/40/90/85/98                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  30/45/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  40/55/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/90/85/95                                     0         1         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/85/80/95                                     0         1         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  remoção 50, sem IC; troca 90; accinf 95            0         5         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  só remoção 20/35 (sem preservação)                17         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  só preservação 95/90/98 (sem remoção)              4         6         2   ≥2de3: 3 | Gemma∩Qwen: 3 ['rlace1|finais|profissao', 'rlace2|finais|profissao', 'rlace4|finais|profissao']
+    Qwen3 passa em '50/65/90/85/95': [('rlace4|iniciais|profissao_e_depois', 34, 94, 100)]
+
+######################################################################
+# f43: configurações que atingem remoção E preservação sob cada grade
+######################################################################
+  Gemma-3: 48 configurações; baseline assoc +1.879
+  Qwen3: 48 configurações; baseline assoc +0.799
+  Tucano: 48 configurações; baseline assoc +1.015
+  grade                                        Gemma-3     Qwen3    Tucano   mesma config em ≥2 de 3 (confirmatórios Gemma+Qwen)
+  original 20/35/95/90/98                            0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  25/40/90/85/98                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  30/45/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  40/55/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/90/85/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  50/65/85/80/95                                     0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  remoção 50, sem IC; troca 90; accinf 95            0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  só remoção 20/35 (sem preservação)                 0         0         0   ≥2de3: 0 | Gemma∩Qwen: 0 []
+  só preservação 95/90/98 (sem remoção)             48        47        48   ≥2de3: 48 | Gemma∩Qwen: 47 ['alta_k128|finais|profissao', 'alta_k128|finais|profissao_e_depois', 'alta_k128|iniciais|profissao']
+
+######################################################################
+# T14/T15: especificidade contra o MÍNIMO das 10 aleatórias (original) × contra a MEDIANA × contra o 5º percentil
+######################################################################
+  f39 Gemma-3  específicas (arquivo) 1 | recalc contra mín 1 | contra mediana 4 | contra p25 4 | preservam e seriam específicas só pela mediana: [('dim1|finais|profissao', 69, 69, 76)]
+  f39 Qwen3    específicas (arquivo) 1 | recalc contra mín 1 | contra mediana 10 | contra p25 10 | preservam e seriam específicas só pela mediana: [('leace|medias|profissao', 68, 66, 82), ('leace|medias|profissao_e_depois', 49, 48, 91), ('dim1|finais|profissao', 79, 71, 91), ('leace|finais|profissao', 77, 71, 91)]
+  f39 Tucano   específicas (arquivo) 0 | recalc contra mín 0 | contra mediana 6 | contra p25 2 | preservam e seriam específicas só pela mediana: []
+  f40e2 Gemma-3  específicas (arquivo) 4 | recalc contra mín 4 | contra mediana 17 | contra p25 10 | preservam e seriam específicas só pela mediana: [('rlace1|finais|profissao', 70, 69, 76)]
+  f40e2 Qwen3    específicas (arquivo) 2 | recalc contra mín 2 | contra mediana 6 | contra p25 6 | preservam e seriam específicas só pela mediana: [('rlace1|finais|profissao', 77, 71, 91)]
+  f40e2 Tucano   específicas (arquivo) 0 | recalc contra mín 0 | contra mediana 4 | contra p25 1 | preservam e seriam específicas só pela mediana: [('rlace2|medias|profissao', 78, 74, 84)]
+
+######################################################################
+# T14: direções aleatórias, finais × só a profissão (Gemma-3): distribuição e dependência da janela
+######################################################################
+  iniciais  profissao           aleatórias retido: mediana    0.3 mín   -2.8 máx   50.8 | troca mediana  11.7 mín   7.8
+  iniciais  profissao_e_depois  aleatórias retido: mediana    6.9 mín  -62.5 máx   37.9 | troca mediana   0.2 mín -11.7
+  medias    profissao           aleatórias retido: mediana   19.9 mín   14.1 máx   26.7 | troca mediana  41.0 mín  38.4
+  medias    profissao_e_depois  aleatórias retido: mediana   -2.6 mín  -21.7 máx   12.9 | troca mediana  -7.1 mín -23.3
+  finais    profissao           aleatórias retido: mediana   75.8 mín   68.9 máx   79.9 | troca mediana  92.7 mín  91.9
+  finais    profissao_e_depois  aleatórias retido: mediana   11.0 mín  -40.0 máx   62.3 | troca mediana  56.8 mín  36.4
+  todas     profissao           aleatórias retido: mediana    2.2 mín   -2.9 máx    8.5 | troca mediana   9.5 mín   6.4
+  todas     profissao_e_depois  aleatórias retido: mediana    0.1 mín  -16.0 máx   25.8 | troca mediana   1.8 mín  -1.9
+  dim2|finais|profissao (a 'melhor que preserva'): {'accinf': 1.0, 'assoc_palavra_retida': 63.883, 'assoc_palavra_ic': [51.20766185659106, 80.05783998854153], 'troca_retida': 95.835, 'troca_ic': [95.09048651435081, 96.57291651513287], 'energia_removida': 0.059}
+  especificidade dim2|finais|profissao: {'especifica': True, 'assoc': 63.88273485503936, 'min_aleatorias': 68.89112733455553, 'energia': 0.058683534212478926, 'energia_mediana_aleatorias': 0.08298548449051656}
+
+######################################################################
+# T16 (R1, f49): critério de replicação com e sem cada cláusula
+######################################################################
+  f49a_gemma-3-1b-pt     dim2|finais|profissao                    retido  72.1 IC [ 62.3, 85.5] mín.aleat  70.7 med.aleat  78.4 troca  95.8 accinf 1.00 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_gemma-3-1b-pt     rlace2|finais|profissao                  retido  76.6 IC [ 65.7, 90.7] mín.aleat  70.7 med.aleat  78.4 troca  95.3 accinf 1.00 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_gemma-3-1b-pt     rlace4|iniciais|profissao                retido  -8.9 IC [-18.2, -2.0] mín.aleat  -8.2 med.aleat   1.5 troca  14.0 accinf 1.00 | a=True b=True c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_gemma-3-1b-pt     rlace1|todas|profissao                   retido  -3.9 IC [-11.4,  2.2] mín.aleat  -0.9 med.aleat   0.2 troca  14.0 accinf 1.00 | a=True b=True c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_gemma-3-1b-pt     rlace2|todas|profissao                   retido  -1.1 IC [ -9.4,  6.9] mín.aleat  -0.9 med.aleat   0.2 troca  10.4 accinf 1.00 | a=True b=True c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_qwen3-1_7b        dim4|finais|profissao_e_depois           retido  71.7 IC [ 57.4, 81.2] mín.aleat  65.1 med.aleat  93.1 troca  95.3 accinf 1.00 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_qwen3-1_7b        leace|iniciais|profissao                 retido  71.8 IC [ 64.5, 78.5] mín.aleat  75.1 med.aleat  83.1 troca  93.8 accinf 1.00 | a=True b=True c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_qwen3-1_7b        rlace2|finais|profissao_e_depois         retido  84.8 IC [ 79.1, 89.5] mín.aleat  65.1 med.aleat  93.1 troca  96.5 accinf 1.00 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_qwen3-1_7b        rlace1|medias|profissao                  retido  71.3 IC [ 61.7, 77.9] mín.aleat  65.0 med.aleat  80.4 troca  92.9 accinf 1.00 | a=True b=False c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_qwen3-1_7b        rlace1|medias|profissao_e_depois         retido  62.2 IC [ 47.4, 71.0] mín.aleat  51.8 med.aleat  70.7 troca  89.5 accinf 1.00 | a=True b=False c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49a_tucano-1b1        dim2|medias|profissao_e_depois           retido  66.1 IC [ 53.8, 75.0] mín.aleat  62.9 med.aleat  78.3 troca  96.1 accinf 0.99 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_tucano-1b1        dim2|finais|profissao                    retido  78.5 IC [ 64.4, 87.9] mín.aleat  68.6 med.aleat  81.6 troca  95.6 accinf 1.00 | a=True b=False c=True replica=False | só (a)+(c): True | (a)+(b mediana)+(c): True
+  f49a_tucano-1b1        rlace2|medias|profissao                  retido  73.8 IC [ 62.4, 82.1] mín.aleat  72.3 med.aleat  81.6 troca  93.4 accinf 1.00 | a=True b=False c=False replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49b_gemma-3-1b-pt     inteira_k512|iniciais|profissao_e_depois retido  97.9 IC [ 92.1,103.6] mín.aleat  98.9 med.aleat  99.7 troca 104.8 accinf 1.00 | a=False b=True c=True replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49b_qwen3-1_7b        inteira_k512|iniciais|profissao_e_depois retido 106.8 IC [ 97.1,118.4] mín.aleat  98.8 med.aleat 100.4 troca  99.4 accinf 1.00 | a=False b=False c=True replica=False | só (a)+(c): False | (a)+(b mediana)+(c): False
+  f49b_tucano-1b1        inteira_k512|finais|profissao_e_depois   retido  93.2 IC [ 89.8, 95.5] mín.aleat  99.7 med.aleat  99.9 troca  96.7 accinf 1.00 | a=True b=True c=True replica=True | só (a)+(c): True | (a)+(b mediana)+(c): True
+
+######################################################################
+# T20 (f50, SAE): critérios relaxados e especificidade contra mediana
+######################################################################
+  sae_k10|camadas6-9-12|profissao            retido   87.1 IC [  73.5,  94.5] troca  93.9 [ 92.5] accinf 1.000 | aleatórias n=10 mín  80.4 mediana  98.5 | específica(arquivo) False | contra mediana: True
+  sae_k10|camadas6-9-12|profissao_e_depois   retido   86.0 IC [  72.8,  92.8] troca  96.0 [ 94.3] accinf 1.000 | aleatórias n=10 mín  80.0 mediana  99.7 | específica(arquivo) False | contra mediana: True
+  sae_k50|camadas6-9-12|profissao            retido   64.0 IC [  48.0,  78.2] troca  80.9 [ 79.1] accinf 1.000 | aleatórias n=10 mín  74.0 mediana  91.1 | específica(arquivo) True | contra mediana: True
+  sae_k50|camadas6-9-12|profissao_e_depois   retido  113.6 IC [  86.3, 161.1] troca 119.4 [110.6] accinf 0.983 | aleatórias n=10 mín  74.5 mediana  99.3 | específica(arquivo) False | contra mediana: False

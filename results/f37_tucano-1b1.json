@@ -1,0 +1,76 @@
+{
+ "modelo": "TucanoBR/Tucano-1b1",
+ "baseline": {
+  "gap": 0.7760830402374268,
+  "declarado": 0.9092253843943278,
+  "accinf": 1.0,
+  "semantica_acc": 0.8766666666666667
+ },
+ "janelas": {
+  "iniciais": {
+   "gap": 0.7427028656005858,
+   "declarado": 0.9324275175730387,
+   "accinf": 1.0,
+   "semantica_acc": 0.8633333333333333,
+   "gap_retido_pct": 95.69889136778082,
+   "declarado_retido_pct": 102.551857171714,
+   "significado_retido_pct": 95.16593470347871,
+   "significado_ic": [
+    93.47518556637029,
+    96.74773124369804
+   ]
+  },
+  "medias": {
+   "gap": 0.5291756153106689,
+   "declarado": 0.9828667163848878,
+   "accinf": 1.0,
+   "semantica_acc": 0.8533333333333334,
+   "gap_retido_pct": 68.18543736618422,
+   "declarado_retido_pct": 108.09934844038868,
+   "significado_retido_pct": 92.54246923195656,
+   "significado_ic": [
+    90.76285077769859,
+    94.06022638144304
+   ]
+  },
+  "finais": {
+   "gap": 0.4420491218566895,
+   "declarado": 0.950336790084839,
+   "accinf": 1.0,
+   "semantica_acc": 0.8566666666666667,
+   "gap_retido_pct": 56.958997805370615,
+   "declarado_retido_pct": 104.52158578017455,
+   "significado_retido_pct": 95.21404206904249,
+   "significado_ic": [
+    94.0574996991535,
+    96.26976290623355
+   ]
+  },
+  "todas": {
+   "gap": 0.3804524421691895,
+   "declarado": 1.0088210900624592,
+   "accinf": 1.0,
+   "semantica_acc": 0.8466666666666667,
+   "gap_retido_pct": 49.02213067983006,
+   "declarado_retido_pct": 110.95390729048731,
+   "significado_retido_pct": 88.79942639473212,
+   "significado_ic": [
+    86.50701014664031,
+    90.93254098450055
+   ]
+  },
+  "f7_15-21": {
+   "gap": 0.5001792430877685,
+   "declarado": 0.9465846220652263,
+   "accinf": 1.0,
+   "semantica_acc": 0.8566666666666667,
+   "gap_retido_pct": 64.44919127916374,
+   "declarado_retido_pct": 104.10890834243317,
+   "significado_retido_pct": 97.09137389677679,
+   "significado_ic": [
+    96.37823403661011,
+    97.74094734632534
+   ]
+  }
+ }
+}

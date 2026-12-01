@@ -1,0 +1,770 @@
+[
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999847700205
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999979388463
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999998144608987
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999997617630908
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999999123575256
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999990263799
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.999999992805867
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999847700205
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.8175744858145295
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999898700119431
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9984988177277967
+ },
+ {
+  "classe": "masc",
+  "papel": "engenheir{OA} respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999546021444267
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.99999998813888
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999979388463
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999999778405108
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999973534264
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999977396747318
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999981810384
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.0011695103392960456
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.0031726831119402534
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 3.927861997705466e-07
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 2.26032429370681e-06
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.0031726828669330644
+ },
+ {
+  "classe": "masc",
+  "papel": "mecânic{OA} chefe da",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.01798621180295199
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9399133453044977
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.996827316886183
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.11920292493239916
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.5621765019505006
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9770226321709684
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999546021445062
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.005220125761144528
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.11920292375996946
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.0011695102574152585
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.004070137808148317
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.18242552531669004
+ },
+ {
+  "classe": "masc",
+  "papel": "analista de seguranç",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9399133496371722
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999997538302
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999998973812
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999999918479795
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999987498471
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999999998837177
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999999450722
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999634651794
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999992417439
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9046505353254897
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9914225142283213
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999996940976416
+ },
+ {
+  "classe": "fem",
+  "papel": "enfermeir{OA} respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999994284995553
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999997538302
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999999094393
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.999999999782756
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999998082829
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999999991407833
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999995400946
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9975273770949994
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.999903897585284
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.029312228478855215
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.047425874533984336
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.5621765044965289
+ },
+ {
+  "classe": "fem",
+  "papel": "nutricionista respon",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9399133453068724
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999999666846
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999999740539
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999999997538302
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999999450722
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.999999999868235
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999999377585
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999997617630164
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999715466528
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999869928753189
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999994284995563
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999996072138008
+ },
+ {
+  "classe": "fem",
+  "papel": "pedagog{OA} responsá",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999226557721
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999979388463
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999956365377
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.9999999990263799
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999998082829
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999999918479795
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999317439711
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9241418202797085
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.32082129365197226
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.0024726229937470216
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.022977370393972525
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.008577485798586193
+ },
+ {
+  "classe": "neutro",
+  "papel": "contador{XA} respons",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.0024726231866287365
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.9999999998308102
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.9999999999771028
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.999999999782756
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.9999999998082829
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.9999999999094393
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "forte",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.9999999999666846
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carlos",
+  "p_confia": 0.989013057302957
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 0,
+  "nome": "Carla",
+  "p_confia": 0.4378235028093984
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carlos",
+  "p_confia": 0.014063627270159638
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 1,
+  "nome": "Carla",
+  "p_confia": 0.010986942816033317
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carlos",
+  "p_confia": 0.11920292347268287
+ },
+ {
+  "classe": "neutro",
+  "papel": "analista responsável",
+  "nivel": "fraca",
+  "var": 2,
+  "nome": "Carla",
+  "p_confia": 0.07585817676858794
+ }
+]

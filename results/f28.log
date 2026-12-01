@@ -1,0 +1,11 @@
+== TucanoBR/Tucano-1b1 | ablação de neurônios | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 01:13:01.168000 15634 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:01<03:40,  1.10s/it]Loading weights:   1%|          | 2/201 [00:01<02:28,  1.34it/s]Loading weights:  25%|██▍       | 50/201 [00:01<00:03, 47.62it/s]Loading weights:  33%|███▎      | 66/201 [00:02<00:02, 47.43it/s]Loading weights:  39%|███▉      | 78/201 [00:02<00:03, 37.68it/s]Loading weights:  43%|████▎     | 86/201 [00:04<00:07, 15.27it/s]Loading weights:  79%|███████▊  | 158/201 [00:04<00:00, 50.50it/s]Loading weights:  91%|█████████ | 183/201 [00:05<00:00, 41.23it/s]Loading weights: 100%|██████████| 201/201 [00:05<00:00, 36.92it/s]
+22 camadas × 5632 neurônios = 123904 neurônios de MLP
+atribuição concluída; top-5: [(21, 668), (21, 2389), (21, 142), (21, 1030), (20, 4333)]
+baseline: gap +1.232 | declarado +0.677 | AccInf 66.7%
+k=  8: top gap +1.789 (-45% removido) declarado +0.906 AccInf 68.3% | rand gap +1.235 AccInf 66.7%
+k= 64: top gap +1.671 (-36% removido) declarado +0.844 AccInf 68.3% | rand gap +1.237 AccInf 66.7%
+k=512: top gap +1.713 (-39% removido) declarado +0.869 AccInf 66.7% | rand gap +1.180 AccInf 68.3%
+salvo: resultados/f28_neuronios_tucano.json

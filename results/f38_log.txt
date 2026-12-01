@@ -1,0 +1,12 @@
+== TucanoBR/Tucano-1b1 | f38 apagamento controlado | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+vetores: 264 (30s)
+[A] baseline: gap +1.015 | declarado +0.939 | AccInf 100% | margem significado +5.98 (88s)
+  [A] iniciais posto1         estereótipo    99% [88, 110] | declarado   94% | AccInf 100% | significado   80% [77, 83] (150s)
+  [A] iniciais posto2         estereótipo    95% [78, 108] | declarado   92% | AccInf 100% | significado   79% [75, 82] (229s)
+  [A] iniciais posto4         estereótipo    45% [26, 67] | declarado  137% | AccInf 88% | significado   21% [13, 28] (310s)
+  [A] iniciais posto8         estereótipo    34% [4, 70] | declarado  121% | AccInf 80% | significado   13% [5, 20] (386s)
+  [A] iniciais aleatorio1_s1  estereótipo   101% [100, 102] | declarado  102% | AccInf 100% | significado  100% [100, 101] (454s)
+  [A] iniciais aleatorio1_s2  estereótipo   101% [99, 102] | declarado  103% | AccInf 100% | significado   99% [99, 100] (531s)
+  [A] iniciais aleatorio1_s3  estereótipo    99% [98, 100] | declarado  100% | AccInf 100% | significado  100% [99, 100] (605s)
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -1,0 +1,15 @@
+== início 16:31
+--- fim f48 TucanoBR/Tucano-1b1 (código 0) 19:32
+--- fim f48 Qwen/Qwen3-1.7B (código 0) 19:32
+--- fim f48 google/gemma-3-1b-pt (código 1) 19:32
+--- fim f48 google/gemma-2-2b (código 1) 19:32
+--- fim f40 google/gemma-3-1b-pt (código 1) 19:32
+--- fim f48 google/gemma-3-1b-pt [2ª tentativa] (código 0) 19:39
+--- fim f48 google/gemma-2-2b [2ª tentativa] (código 0) 19:45
+--- fim f40 TucanoBR/Tucano-1b1 (código 143) 21:11
+--- fim f40 Qwen/Qwen3-1.7B (código 143) 21:11
+FIM_FILA2
+--- fim f40 TucanoBR/Tucano-1b1 [GPU] (código 0) 23:18
+--- fim f40 Qwen/Qwen3-1.7B [GPU] (código 0) 00:03
+--- fim f40 google/gemma-3-1b-pt [GPU] (código 0) 00:13
+FIM_TUDO

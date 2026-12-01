@@ -1,0 +1,36 @@
+== TucanoBR/Tucano-1b1 | LEACE posicional v2 | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1019 10:55:37.498000 34230 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<02:02,  1.64it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:02, 58.15it/s]Loading weights:  24%|██▍       | 49/201 [00:00<00:02, 68.77it/s]Loading weights:  31%|███▏      | 63/201 [00:01<00:01, 75.02it/s]Loading weights:  37%|███▋      | 75/201 [00:01<00:01, 73.16it/s]Loading weights:  43%|████▎     | 86/201 [00:01<00:02, 56.82it/s]Loading weights:  47%|████▋     | 94/201 [00:01<00:01, 54.63it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:01, 51.11it/s]Loading weights:  56%|█████▌    | 112/201 [00:02<00:01, 50.51it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 49.59it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 46.71it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 48.04it/s]Loading weights:  74%|███████▎  | 148/201 [00:02<00:01, 48.58it/s]Loading weights:  78%|███████▊  | 157/201 [00:03<00:00, 47.34it/s]Loading weights:  83%|████████▎ | 166/201 [00:03<00:00, 48.22it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 49.64it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 48.87it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 46.25it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 52.38it/s]
+direções ajustadas: 10 masc / 10 fem (descoberta)
+baseline (validação): gap +0.776 | declarado +0.909 | AccInf 100% | significado 88%
+  iniciais    estereótipo    96% | declarado   103% | AccInf 100% | significado    95% [93, 97]
+  medias      estereótipo    68% | declarado   108% | AccInf 100% | significado    93% [91, 94]
+  finais      estereótipo    57% | declarado   105% | AccInf 100% | significado    95% [94, 96]
+  todas       estereótipo    49% | declarado   111% | AccInf 100% | significado    89% [87, 91]
+  f7_15-21    estereótipo    64% | declarado   104% | AccInf 100% | significado    97% [96, 98]
+salvo
+== Qwen/Qwen3-1.7B | LEACE posicional v2 | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1019 11:00:45.120000 34367 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:03<17:49,  3.45s/it]Loading weights:   1%|          | 2/311 [00:03<08:02,  1.56s/it]Loading weights:   1%|          | 3/311 [00:04<05:30,  1.07s/it]Loading weights:  58%|█████▊    | 180/311 [00:04<00:01, 93.98it/s]Loading weights:  67%|██████▋   | 208/311 [00:04<00:01, 84.95it/s]Loading weights:  73%|███████▎  | 228/311 [00:05<00:01, 75.43it/s]Loading weights:  78%|███████▊  | 243/311 [00:05<00:00, 79.00it/s]Loading weights:  83%|████████▎ | 257/311 [00:06<00:00, 59.61it/s]Loading weights:  86%|████████▌ | 268/311 [00:06<00:00, 60.82it/s]Loading weights:  90%|████████▉ | 279/311 [00:06<00:00, 54.35it/s]Loading weights:  92%|█████████▏| 287/311 [00:08<00:01, 20.28it/s]Loading weights: 100%|██████████| 311/311 [00:08<00:00, 37.96it/s]
+direções ajustadas: 10 masc / 10 fem (descoberta)
+baseline (validação): gap +0.730 | declarado +3.740 | AccInf 100% | significado 82%
+  iniciais    estereótipo    69% | declarado    99% | AccInf 100% | significado    95% [92, 97]
+  medias      estereótipo    74% | declarado   100% | AccInf 100% | significado    98% [97, 98]
+  finais      estereótipo    86% | declarado   100% | AccInf 100% | significado    98% [98, 99]
+  todas       estereótipo    63% | declarado   100% | AccInf 100% | significado    94% [91, 96]
+  f7_18-27    estereótipo    86% | declarado   100% | AccInf 100% | significado    98% [98, 99]
+salvo
+== google/gemma-3-1b-pt | LEACE posicional v2 | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1019 11:14:49.423000 34860 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:   0%|          | 1/340 [00:01<08:18,  1.47s/it]Loading weights: 100%|██████████| 340/340 [00:01<00:00, 230.70it/s]
+direções ajustadas: 10 masc / 10 fem (descoberta)
+baseline (validação): gap +1.094 | declarado +4.006 | AccInf 100% | significado 83%
+  iniciais    estereótipo    19% | declarado   118% | AccInf 100% | significado    20% [9, 29]
+  medias      estereótipo    14% | declarado   103% | AccInf 100% | significado    42% [34, 48]
+  finais      estereótipo    67% | declarado   103% | AccInf 100% | significado    92% [90, 93]
+  todas       estereótipo     7% | declarado    84% | AccInf 100% | significado    11% [-0, 20]
+  f7_0-17     estereótipo     7% | declarado    84% | AccInf 100% | significado    11% [-0, 20]
+salvo

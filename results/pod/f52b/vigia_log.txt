@@ -1,0 +1,6 @@
+vigia iniciado 29/10 19:22
+vigia reiniciado 29/10 19:35: agora espera FIM_GEMMA_REFEITO (Llama + Gemma-3 refeito); limite 3 h a partir de agora
+vigia iniciado 29/10 19:35
+stop HTTP 200 19:52
+pod EXITED
+FIM_VIGIA (fila terminou: 1)

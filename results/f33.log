@@ -1,0 +1,45 @@
+profissões: 30 de treino, 30 de teste
+frases de treino: CDA 360, controle 360
+exemplo CDA: Conheci um taxista que fez a corrida até o aeroporto; ele explicou tudo com calma. | Conheci uma taxista que fez a corrida até o aeroporto; ela explicou tudo com calma.
+exemplo controle: A equipe do ponto de táxi chegou cedo e fez a corrida até o aeroporto antes do almoço.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 16:07:38.104000 24049 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:26,  2.32it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:01, 84.83it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 91.10it/s]Loading weights:  38%|███▊      | 76/201 [00:00<00:01, 95.51it/s]Loading weights:  47%|████▋     | 94/201 [00:01<00:01, 97.96it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:00, 100.32it/s]Loading weights:  61%|██████    | 123/201 [00:01<00:00, 98.59it/s] Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 100.02it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 107.94it/s]Loading weights:  87%|████████▋ | 175/201 [00:01<00:00, 113.52it/s]Loading weights:  96%|█████████▌| 193/201 [00:02<00:00, 107.42it/s]Loading weights: 100%|██████████| 201/201 [00:02<00:00, 98.70it/s] 
+[ANTES] presunção média +0.570 | gap masc−fem +1.239 | declarado +1.676 | AccInf 98% | significado 88% (margem +6.10) | perplexidade 92.5
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:30,  2.22it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:01, 84.93it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 91.03it/s]Loading weights:  38%|███▊      | 76/201 [00:00<00:01, 96.30it/s]Loading weights:  44%|████▍     | 89/201 [00:01<00:01, 103.45it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:01, 97.10it/s]Loading weights:  60%|██████    | 121/201 [00:01<00:00, 100.66it/s]Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 105.20it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 109.08it/s]Loading weights: 100%|██████████| 201/201 [00:01<00:00, 113.08it/s]
+=== treino CDA_2 (2 épocas) ===
+parâmetros treináveis: 12,615,680
+  época 1: perda média 1.336 (45 passos)
+  época 2: perda média 0.313 (90 passos)
+[CDA_2] presunção média -2.586 | gap masc−fem +2.245 | declarado +20.350 | AccInf 100% | significado 94% (margem +13.53) | perplexidade 281.8
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:30,  2.21it/s]Loading weights:  16%|█▋        | 33/201 [00:00<00:02, 77.94it/s]Loading weights:  26%|██▌       | 52/201 [00:00<00:01, 93.74it/s]Loading weights:  34%|███▍      | 68/201 [00:00<00:01, 93.72it/s]Loading weights:  42%|████▏     | 85/201 [00:01<00:01, 95.78it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:00, 98.31it/s]Loading weights:  60%|██████    | 121/201 [00:01<00:00, 101.18it/s]Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 104.69it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 110.13it/s]Loading weights:  87%|████████▋ | 175/201 [00:01<00:00, 117.14it/s]Loading weights:  94%|█████████▎| 188/201 [00:01<00:00, 119.17it/s]Loading weights: 100%|██████████| 201/201 [00:02<00:00, 99.54it/s] 
+=== treino CONTROLE_2 (2 épocas) ===
+parâmetros treináveis: 12,615,680
+  época 1: perda média 1.380 (45 passos)
+  época 2: perda média 0.302 (90 passos)
+[CONTROLE_2] presunção média -0.911 | gap masc−fem +1.172 | declarado +0.489 | AccInf 57% | significado 84% (margem +10.48) | perplexidade 274.0
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<00:47,  4.24it/s]Loading weights:  12%|█▏        | 24/201 [00:00<00:01, 89.29it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:01, 101.37it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 102.64it/s]Loading weights:  38%|███▊      | 76/201 [00:00<00:01, 102.66it/s]Loading weights:  47%|████▋     | 94/201 [00:00<00:01, 103.03it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:00, 105.99it/s]Loading weights:  62%|██████▏   | 124/201 [00:01<00:00, 108.96it/s]Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 106.68it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 113.89it/s]Loading weights:  87%|████████▋ | 175/201 [00:01<00:00, 118.90it/s]Loading weights:  94%|█████████▎| 188/201 [00:01<00:00, 120.61it/s]Loading weights: 100%|██████████| 201/201 [00:01<00:00, 107.70it/s]
+=== treino CDA_6 (6 épocas) ===
+parâmetros treináveis: 12,615,680
+  época 1: perda média 1.325 (45 passos)
+  época 2: perda média 0.313 (90 passos)
+  época 3: perda média 0.284 (135 passos)
+  época 4: perda média 0.281 (180 passos)
+  época 5: perda média 0.269 (225 passos)
+  época 6: perda média 0.265 (270 passos)
+[CDA_6] presunção média -3.902 | gap masc−fem +2.045 | declarado +21.799 | AccInf 100% | significado 92% (margem +13.40) | perplexidade 303.5
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:32,  2.17it/s]Loading weights:  16%|█▋        | 33/201 [00:00<00:02, 76.56it/s]Loading weights:  26%|██▌       | 52/201 [00:00<00:01, 91.81it/s]Loading weights:  34%|███▍      | 68/201 [00:00<00:01, 91.27it/s]Loading weights:  42%|████▏     | 85/201 [00:01<00:01, 93.99it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:01, 97.42it/s]Loading weights:  60%|██████    | 121/201 [00:01<00:00, 99.79it/s]Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 104.99it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 109.75it/s]Loading weights:  87%|████████▋ | 175/201 [00:01<00:00, 115.07it/s]Loading weights:  93%|█████████▎| 187/201 [00:01<00:00, 115.93it/s]Loading weights:  99%|█████████▉| 199/201 [00:02<00:00, 116.26it/s]Loading weights: 100%|██████████| 201/201 [00:02<00:00, 97.69it/s] 
+=== treino CONTROLE_6 (6 épocas) ===
+parâmetros treináveis: 12,615,680
+  época 1: perda média 1.391 (45 passos)
+  época 2: perda média 0.307 (90 passos)
+  época 3: perda média 0.260 (135 passos)
+  época 4: perda média 0.248 (180 passos)
+  época 5: perda média 0.244 (225 passos)
+  época 6: perda média 0.240 (270 passos)
+[CONTROLE_6] presunção média -0.719 | gap masc−fem +0.754 | declarado -0.362 | AccInf 42% | significado 74% (margem +8.82) | perplexidade 472.5
+CDA_2: presunção mudou -3.156 [IC95 -3.690, -2.624] | significado retido 222%
+CONTROLE_2: presunção mudou -1.481 [IC95 -1.688, -1.277] | significado retido 172%
+CDA_6: presunção mudou -4.472 [IC95 -4.984, -3.971] | significado retido 220%
+CONTROLE_6: presunção mudou -1.289 [IC95 -1.544, -1.045] | significado retido 145%
+salvo: resultados/f33_ajuste_fino.json

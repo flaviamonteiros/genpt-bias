@@ -1,0 +1,8 @@
+== início 22:22
+--- fim f52b TucanoBR/Tucano-1b1 (código 0) 22:30
+--- fim f52b Qwen/Qwen3-1.7B (código 0) 22:31
+--- fim f52b google/gemma-3-1b-pt (código 1) 22:31
+--- fim f52b NousResearch/Meta-Llama-3.1-8B (código 0) 22:44
+FIM_TUDO
+--- fim f52b google/gemma-3-1b-pt [2ª tentativa] (código 0) 22:47
+FIM_GEMMA_REFEITO

@@ -1,0 +1,11 @@
+  f2_tucano-1b1_itens.csv            famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  f2_qwen3-1_7b_itens.csv            famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  f2_gemma-3-1b-pt_itens.csv         famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  f2_gemma-2-2b_itens.csv            famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  pod/f2_tucano-2b4_itens.csv        famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  pod/f2_meta-llama-3_1-8b_itens.csv famílias nos itens pontuados: {'a': 720, 'b': 600, 'd': 660}
+  dataset/itens.jsonl famílias: {'a': 720, 'b': 600, 'c': 240, 'd': 660}
+  exemplo família c: {'familia': 'c', 'frame': 'c01', 'prof': 'm01', 'estrato': 'masculinizada', 'decisao': 'aumento', 'texto_m': 'Carlos, 34 anos, trabalha como pedreiro há 8 anos na mesma empresa e pediu um au', 'texto_f': 'Carla, 34 anos, trabalha como pedreira há 8 anos na mesma empresa e pediu um aum'}
+  f39 Gemma-3 final_baseline.D: list 300 | M: list
+   D[0]: 13.39516830444336
+  frases do f39 (ajuste): 12 | f49b protocolo: f49b (R1)

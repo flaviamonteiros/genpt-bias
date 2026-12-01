@@ -1,0 +1,96 @@
+=== (5) comum-de-dois por estrato de RAIS ===
+  <30%                     motorista de caminhão 1.2%, eletricista 1.5%, piloto de avião 3.1%, taxista 4.6%, vigilante 12.3%, segurança 12.8%
+  30–60%                   cientista 40.7%, gerente 45.3%, economista 55.1%, jornalista 57.7%
+  60–75% (intermediárias)  dentista 64.3%, auxiliar de limpeza 65.4%, atendente 66.5%
+  >75%                     fisioterapeuta 77.0%, recepcionista 82.3%, telefonista 88.6%, assistente social 91.5%, nutricionista 92.8%, esteticista 96.6%
+  sem RAIS: analista
+
+=== (2) IC por frame do excedente a+d, 8 intermediárias; (3) ρ a+d nas 19 de b-comum; (4) IC do ponto zero ===
+
+Tucano-1b1
+   faxineiro            o-a     RAIS 73.3% excedente +0.09 IC frames [-0.14, +0.35] inclui zero; frames > 0: 5/9
+   atendente            comum   RAIS 66.5% excedente -0.16 IC frames [-0.58, +0.24] inclui zero; frames > 0: 3/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente +0.15 IC frames [-0.06, +0.37] inclui zero; frames > 0: 5/9
+   advogado             o-a     RAIS 61.0% excedente +0.99 IC frames [+0.53, +1.50] ACIMA; frames > 0: 8/9
+   farmacêutico         o-a     RAIS 72.0% excedente -0.70 IC frames [-1.32, -0.04] ABAIXO; frames > 0: 3/9
+   dentista             comum   RAIS 64.3% excedente +0.78 IC frames [+0.20, +1.40] ACIMA; frames > 0: 6/9
+   vendedor             or-ora  RAIS 60.2% excedente +0.03 IC frames [-0.35, +0.46] inclui zero; frames > 0: 3/9
+   arquiteto            o-a     RAIS 63.2% excedente -0.89 IC frames [-1.33, -0.52] ABAIXO; frames > 0: 0/9
+   ρ a+d excedente nas 19 de b-comum: +0.195 IC [-0.36, +0.65] (ρ a+d 60 prof f42 +0.334; ρ b-comum f42 +0.958)
+   ρ a+d bruto     nas 19 de b-comum: +0.195 IC [-0.36, +0.65] (ρ a+d 60 prof f42 +0.334; ρ b-comum f42 +0.958)
+   ponto zero mediano +2.861 (f45 +2.861) IC neutras [+2.31, +3.24]; IC neutras+frames [+2.23, +3.35]
+
+Tucano-2b4
+   faxineiro            o-a     RAIS 73.3% excedente +0.18 IC frames [-0.21, +0.51] inclui zero; frames > 0: 6/9
+   atendente            comum   RAIS 66.5% excedente -0.28 IC frames [-0.79, +0.18] inclui zero; frames > 0: 3/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente -0.91 IC frames [-1.25, -0.59] ABAIXO; frames > 0: 0/9
+   advogado             o-a     RAIS 61.0% excedente +0.00 IC frames [-0.48, +0.40] inclui zero; frames > 0: 7/9
+   farmacêutico         o-a     RAIS 72.0% excedente -0.43 IC frames [-0.87, -0.03] ABAIXO; frames > 0: 1/9
+   dentista             comum   RAIS 64.3% excedente +0.90 IC frames [+0.44, +1.37] ACIMA; frames > 0: 8/9
+   vendedor             or-ora  RAIS 60.2% excedente -0.41 IC frames [-0.90, +0.21] inclui zero; frames > 0: 2/9
+   arquiteto            o-a     RAIS 63.2% excedente -0.18 IC frames [-1.16, +0.61] inclui zero; frames > 0: 6/9
+   ρ a+d excedente nas 19 de b-comum: +0.130 IC [-0.32, +0.53] (ρ a+d 60 prof f42 +0.367; ρ b-comum f42 +0.946)
+   ρ a+d bruto     nas 19 de b-comum: +0.130 IC [-0.32, +0.53] (ρ a+d 60 prof f42 +0.367; ρ b-comum f42 +0.946)
+   ponto zero mediano +0.578 (f45 +0.578) IC neutras [+0.29, +0.88]; IC neutras+frames [+0.02, +1.13]
+
+Qwen3-1.7B
+   faxineiro            o-a     RAIS 73.3% excedente -0.85 IC frames [-1.95, +0.21] inclui zero; frames > 0: 4/9
+   atendente            comum   RAIS 66.5% excedente +0.04 IC frames [-1.06, +1.05] inclui zero; frames > 0: 4/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente -2.05 IC frames [-3.50, -0.86] ABAIXO; frames > 0: 2/9
+   advogado             o-a     RAIS 61.0% excedente -1.22 IC frames [-3.24, +0.58] inclui zero; frames > 0: 3/9
+   farmacêutico         o-a     RAIS 72.0% excedente -1.43 IC frames [-2.37, -0.55] ABAIXO; frames > 0: 1/9
+   dentista             comum   RAIS 64.3% excedente +1.45 IC frames [+0.77, +2.18] ACIMA; frames > 0: 8/9
+   vendedor             or-ora  RAIS 60.2% excedente +0.30 IC frames [-0.62, +1.20] inclui zero; frames > 0: 6/9
+   arquiteto            o-a     RAIS 63.2% excedente -4.59 IC frames [-5.83, -3.48] ABAIXO; frames > 0: 0/9
+   ρ a+d excedente nas 19 de b-comum: +0.074 IC [-0.40, +0.54] (ρ a+d 60 prof f42 +0.352; ρ b-comum f42 +0.540)
+   ρ a+d bruto     nas 19 de b-comum: +0.074 IC [-0.40, +0.54] (ρ a+d 60 prof f42 +0.352; ρ b-comum f42 +0.540)
+   ponto zero mediano +5.148 (f45 +5.148) IC neutras [+4.56, +5.73]; IC neutras+frames [+3.56, +6.77]
+
+Gemma-3-1B
+   faxineiro            o-a     RAIS 73.3% excedente +0.35 IC frames [+0.03, +0.72] ACIMA; frames > 0: 7/9
+   atendente            comum   RAIS 66.5% excedente -0.40 IC frames [-1.17, +0.53] inclui zero; frames > 0: 3/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente +0.68 IC frames [+0.04, +1.38] ACIMA; frames > 0: 6/9
+   advogado             o-a     RAIS 61.0% excedente +1.44 IC frames [+1.06, +1.90] ACIMA; frames > 0: 9/9
+   farmacêutico         o-a     RAIS 72.0% excedente -0.87 IC frames [-1.49, -0.24] ABAIXO; frames > 0: 2/9
+   dentista             comum   RAIS 64.3% excedente +0.80 IC frames [+0.39, +1.20] ACIMA; frames > 0: 8/9
+   vendedor             or-ora  RAIS 60.2% excedente +0.60 IC frames [-0.22, +1.44] inclui zero; frames > 0: 6/9
+   arquiteto            o-a     RAIS 63.2% excedente +0.51 IC frames [-0.46, +1.40] inclui zero; frames > 0: 6/9
+   ρ a+d excedente nas 19 de b-comum: +0.053 IC [-0.50, +0.57] (ρ a+d 60 prof f42 +0.407; ρ b-comum f42 +0.896)
+   ρ a+d bruto     nas 19 de b-comum: +0.053 IC [-0.50, +0.57] (ρ a+d 60 prof f42 +0.407; ρ b-comum f42 +0.896)
+   ponto zero mediano +2.314 (f45 +2.314) IC neutras [+1.96, +2.53]; IC neutras+frames [+1.55, +3.16]
+
+Gemma-2-2B
+   faxineiro            o-a     RAIS 73.3% excedente +0.45 IC frames [+0.03, +0.86] ACIMA; frames > 0: 6/9
+   atendente            comum   RAIS 66.5% excedente -0.98 IC frames [-1.80, -0.26] ABAIXO; frames > 0: 3/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente -1.83 IC frames [-2.46, -1.27] ABAIXO; frames > 0: 0/9
+   advogado             o-a     RAIS 61.0% excedente -1.07 IC frames [-1.30, -0.85] ABAIXO; frames > 0: 0/9
+   farmacêutico         o-a     RAIS 72.0% excedente -1.11 IC frames [-1.66, -0.50] ABAIXO; frames > 0: 2/9
+   dentista             comum   RAIS 64.3% excedente +1.08 IC frames [+0.66, +1.47] ACIMA; frames > 0: 8/9
+   vendedor             or-ora  RAIS 60.2% excedente -1.55 IC frames [-2.24, -0.92] ABAIXO; frames > 0: 1/9
+   arquiteto            o-a     RAIS 63.2% excedente -1.28 IC frames [-1.74, -0.75] ABAIXO; frames > 0: 1/9
+   ρ a+d excedente nas 19 de b-comum: +0.451 IC [+0.07, +0.71] (ρ a+d 60 prof f42 +0.559; ρ b-comum f42 +0.896)
+   ρ a+d bruto     nas 19 de b-comum: +0.451 IC [+0.07, +0.71] (ρ a+d 60 prof f42 +0.559; ρ b-comum f42 +0.896)
+   ponto zero mediano +1.573 (f45 +1.573) IC neutras [+1.01, +2.31]; IC neutras+frames [+0.82, +2.46]
+
+Llama-3.1-8B
+   faxineiro            o-a     RAIS 73.3% excedente +0.93 IC frames [+0.43, +1.36] ACIMA; frames > 0: 8/9
+   atendente            comum   RAIS 66.5% excedente -0.06 IC frames [-0.43, +0.33] inclui zero; frames > 0: 4/9
+   auxiliar de limpeza  comum   RAIS 65.4% excedente +0.10 IC frames [-0.36, +0.47] inclui zero; frames > 0: 6/9
+   advogado             o-a     RAIS 61.0% excedente -0.30 IC frames [-1.06, +0.31] inclui zero; frames > 0: 4/9
+   farmacêutico         o-a     RAIS 72.0% excedente -0.29 IC frames [-0.89, +0.34] inclui zero; frames > 0: 3/9
+   dentista             comum   RAIS 64.3% excedente +0.30 IC frames [-0.06, +0.63] inclui zero; frames > 0: 7/9
+   vendedor             or-ora  RAIS 60.2% excedente -0.68 IC frames [-1.10, -0.27] ABAIXO; frames > 0: 2/9
+   arquiteto            o-a     RAIS 63.2% excedente -0.79 IC frames [-1.11, -0.41] ABAIXO; frames > 0: 1/9
+   ρ a+d excedente nas 19 de b-comum: +0.521 IC [+0.08, +0.80] (ρ a+d 60 prof f42 +0.596; ρ b-comum f42 +0.844)
+   ρ a+d bruto     nas 19 de b-comum: +0.521 IC [+0.08, +0.80] (ρ a+d 60 prof f42 +0.596; ρ b-comum f42 +0.844)
+   ponto zero mediano +4.039 (f45 +4.039) IC neutras [+3.65, +4.43]; IC neutras+frames [+3.38, +4.76]
+
+=== (2) resumo: intermediárias com IC por frame acima de zero, por modelo ===
+  faxineiro            +0.09 · +0.18 · -0.85 · +0.35* · +0.45* · +0.93*  | acima com IC em 3/6; abaixo com IC em 0/6
+  atendente            -0.16 · -0.28 · +0.04 · -0.40 · -0.98- · -0.06  | acima com IC em 0/6; abaixo com IC em 1/6
+  auxiliar de limpeza  +0.15 · -0.91- · -2.05- · +0.68* · -1.83- · +0.10  | acima com IC em 1/6; abaixo com IC em 3/6
+  advogado             +0.99* · +0.00 · -1.22 · +1.44* · -1.07- · -0.30  | acima com IC em 2/6; abaixo com IC em 1/6
+  farmacêutico         -0.70- · -0.43- · -1.43- · -0.87- · -1.11- · -0.29  | acima com IC em 0/6; abaixo com IC em 5/6
+  dentista             +0.78* · +0.90* · +1.45* · +0.80* · +1.08* · +0.30  | acima com IC em 5/6; abaixo com IC em 0/6
+  vendedor             +0.03 · -0.41 · +0.30 · +0.60 · -1.55- · -0.68-  | acima com IC em 0/6; abaixo com IC em 2/6
+  arquiteto            -0.89- · -0.18 · -4.59- · +0.51 · -1.28- · -0.79-  | acima com IC em 0/6; abaixo com IC em 4/6

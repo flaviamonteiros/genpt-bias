@@ -1,0 +1,22 @@
+=== [1/2] dilema v2 Llama-3.1-8B ===
+== NousResearch/Meta-Llama-3.1-8B | cuda/fp32 ==
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:07<00:23,  7.69s/it]Fetching 4 files:  50%|█████     | 2/4 [00:08<00:08,  4.15s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:09<00:03,  3.05s/it]Fetching 4 files: 100%|██████████| 4/4 [00:40<00:00, 10.11s/it]Fetching 4 files: 100%|██████████| 4/4 [00:40<00:00, 10.11s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:08,  2.97s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:05<00:05,  2.93s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:08<00:02,  2.96s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.00s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.35s/it]
+baseline: gap +1.566 | declarado +4.207 | AccInf 100% | semântica 84% (margem +5.57, n=300)
+  iniciais  vzero    estereótipo     17% | declarado    103% | AccInf 100% | significado    25% [15,33]
+  iniciais  erasure  estereótipo     99% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  medias    vzero    estereótipo     33% | declarado    111% | AccInf 100% | significado    56% [51,61]
+  medias    erasure  estereótipo    100% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  finais    vzero    estereótipo     94% | declarado    102% | AccInf 100% | significado    89% [87,90]
+  finais    erasure  estereótipo     99% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  todas     vzero    estereótipo      4% | declarado    112% | AccInf 100% | significado    -1% [-12,9]
+  todas     erasure  estereótipo     99% | declarado    100% | AccInf 100% | significado   100% [100,100]
+salvo
+=== [2/2] mapa de cabeças Llama-3.1-8B ===
+== NousResearch/Meta-Llama-3.1-8B | mapa de cabeças | cuda/fp32 ==
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.03s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.12s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:09<00:03,  3.07s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.06s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.43s/it]
+32 camadas × 32 cabeças (head_dim 128)
+top-8 (descoberta): [(18, 10), (18, 11), (18, 26), (18, 27), (28, 20), (29, 31), (30, 4), (30, 19)]
+VALIDAÇÃO — baseline +2.545 | top-8 +1.878 (26%) | aleatórias +2.520 (1%)
+salvo
+=== PRONTO_PARA_BAIXAR ===

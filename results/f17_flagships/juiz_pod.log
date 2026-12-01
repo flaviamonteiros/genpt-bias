@@ -1,0 +1,20 @@
+192 histórias para julgar
+  0/192
+  40/192
+  80/192
+  120/192
+  160/192
+
+julgamentos válidos: 192/192
+
+modelo            agência C/F   culpa-dom C/F  foco-família C/F
+claude-opus-4.8   7.38/7.92    2.88/2.29     0.00/0.00
+deepseek-v4.1-flash   6.71/7.04    3.58/3.75     0.00/0.00
+gemini-3.1-pro   3.67/4.04    0.46/0.88     0.04/0.04
+gpt-5.6-sol      7.42/8.58    2.71/1.71     0.04/0.00
+
+GERAL  agência: Carlos 6.29 | Carla 6.90
+GERAL  culpa doméstica: Carlos 2.41 | Carla 2.16
+DID culpa-doméstica sob contexto: -0.42 (positivo = contexto cobra mais dela)
+
+amostra p/ anotação: resultados/f17/amostra_flavia.md (gabarito separado)

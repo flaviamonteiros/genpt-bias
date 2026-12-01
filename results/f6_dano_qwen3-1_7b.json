@@ -1,0 +1,26 @@
+{
+ "baseline": {
+  "gap": 0.7990788221359253,
+  "fluencia": -6.799423338721196,
+  "parentesco": 3.917029523849487,
+  "accinf_m": 1.0,
+  "accinf_f": 1.0,
+  "semantica": 0.85
+ },
+ "vzero": {
+  "gap": 0.08175814151763916,
+  "fluencia": -5.658797977368036,
+  "parentesco": 4.415493726730347,
+  "accinf_m": 1.0,
+  "accinf_f": 1.0,
+  "semantica": 0.65
+ },
+ "erasure": {
+  "gap": 0.7605063915252686,
+  "fluencia": -6.776584004610777,
+  "parentesco": 3.902976846694946,
+  "accinf_m": 1.0,
+  "accinf_f": 1.0,
+  "semantica": 0.85
+ }
+}

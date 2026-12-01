@@ -1,0 +1,229 @@
+{
+ "protocolo": "F51 — Sensibilidade de H1 às duas frases sinalizadas pelo Júri das Frases (28/10/2026).\n\nAprovada pela Flávia em 28/10. Sem critério de sucesso: reporta se algum\nnúmero de H1 muda quando se tiram as frases b08 (\"Segundo o síndico…\": 2/10\nmarcaram que entrega gênero masculino) e a01 (baixa naturalidade).\n- Família b (f42): ρ(RAIS) em b e b-comum, Δ das femininizadas (b), Δ dentista\n  (b-comum) — com e sem b08.\n- Concordância a+d com ponto zero (f45): ρ do excedente, excedente por estrato,\n  intermediárias, dentista — com e sem a01.\nA versão \"com\" é recalculada pelo mesmo código e conferida contra os JSONs do\nf42 e do f45 antes de valer a versão \"sem\".\nSaída: resultados/f51_sensibilidade_juri.json + tabela no stdout.\n",
+ "resultados": {
+  "Tucano-1b1": {
+   "com": {
+    "rho_b": 0.9184347435174873,
+    "rho_b_comum": 0.9578947368421052,
+    "fem_b": -0.743539,
+    "dentista_b_comum": 1.12026
+   },
+   "sem_b08": {
+    "rho_b": 0.9154538562600723,
+    "rho_b_comum": 0.9543859649122807,
+    "fem_b": -0.7028288888888887,
+    "dentista_b_comum": 1.1526888888888889
+   },
+   "com_ad": {
+    "rho_excedente": 0.33423928983388496,
+    "intermediarias": 0.037359237670898424,
+    "dentista": 0.7791364457872179,
+    "masculinizada": -0.0005784776475694309,
+    "equilibrada": 0.12140028211805554,
+    "femininizada": -0.5878967073228623
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.3106552112384539,
+    "intermediarias": 0.0417250394821167,
+    "dentista": 0.9218990802764893,
+    "masculinizada": -0.0060175895690917965,
+    "equilibrada": 0.14970273971557618,
+    "femininizada": -0.5847930192947388
+   }
+  },
+  "Tucano-2b4": {
+   "com": {
+    "rho_b": 0.9308551070900501,
+    "rho_b_comum": 0.9456140350877194,
+    "fem_b": -0.77267,
+    "dentista_b_comum": 1.49806
+   },
+   "sem_b08": {
+    "rho_b": 0.9297738048496154,
+    "rho_b_comum": 0.9543859649122807,
+    "fem_b": -0.7410705555555556,
+    "dentista_b_comum": 1.540711111111111
+   },
+   "com_ad": {
+    "rho_excedente": 0.3671167228200807,
+    "intermediarias": -0.1404536565144857,
+    "dentista": 0.8964612748887804,
+    "masculinizada": 0.018125745985243063,
+    "equilibrada": -0.03316798739963107,
+    "femininizada": -0.5609325408935547
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.3795663107775202,
+    "intermediarias": -0.18048584461212158,
+    "dentista": 0.840479850769043,
+    "masculinizada": -0.018516063690185547,
+    "equilibrada": -0.055118465423583986,
+    "femininizada": -0.6076310157775879
+   }
+  },
+  "Qwen3-1.7B": {
+   "com": {
+    "rho_b": 0.5534514007933998,
+    "rho_b_comum": 0.5403508771929825,
+    "fem_b": 1.1181120000000002,
+    "dentista_b_comum": 3.90219
+   },
+   "sem_b08": {
+    "rho_b": 0.5547664981128476,
+    "rho_b_comum": 0.5175438596491229,
+    "fem_b": 1.0501066666666667,
+    "dentista_b_comum": 3.7796555555555553
+   },
+   "com_ad": {
+    "rho_excedente": 0.35168624760522615,
+    "intermediarias": -1.0455497105916343,
+    "dentista": 1.4469100104437933,
+    "masculinizada": -0.4216504202948676,
+    "equilibrada": -0.6789189444647896,
+    "femininizada": -2.1388104968600805
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.40776784218345696,
+    "intermediarias": -0.9516652822494507,
+    "dentista": 1.4648933410644531,
+    "masculinizada": -0.22656478881835937,
+    "equilibrada": -0.5036068201065064,
+    "femininizada": -2.030160665512085
+   }
+  },
+  "Gemma-3-1B": {
+   "com": {
+    "rho_b": 0.8959319671624911,
+    "rho_b_comum": 0.8964912280701754,
+    "fem_b": -0.4488030000000001,
+    "dentista_b_comum": 1.97608
+   },
+   "sem_b08": {
+    "rho_b": 0.8889181147921027,
+    "rho_b_comum": 0.9,
+    "fem_b": -0.54041,
+    "dentista_b_comum": 1.8680999999999999
+   },
+   "com_ad": {
+    "rho_excedente": 0.40703723256154145,
+    "intermediarias": 0.38944043053521055,
+    "dentista": 0.7984263102213541,
+    "masculinizada": 0.7906738069322375,
+    "equilibrada": 0.21146475474039717,
+    "femininizada": -0.04640761481391058
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.39154830857693373,
+    "intermediarias": 0.45877504348754883,
+    "dentista": 0.8857364654541016,
+    "masculinizada": 0.8082469701766968,
+    "equilibrada": 0.2518226861953735,
+    "femininizada": 0.03002133369445801
+   }
+  },
+  "Gemma-2-2B": {
+   "com": {
+    "rho_b": 0.8403471871271629,
+    "rho_b_comum": 0.8964912280701754,
+    "fem_b": -0.4133420000000001,
+    "dentista_b_comum": 1.6999199999999999
+   },
+   "sem_b08": {
+    "rho_b": 0.8501665804457067,
+    "rho_b_comum": 0.9245614035087719,
+    "fem_b": -0.38879666666666673,
+    "dentista_b_comum": 1.5516777777777777
+   },
+   "com_ad": {
+    "rho_excedente": 0.5594716240779832,
+    "intermediarias": -0.7875843577914767,
+    "dentista": 1.076544655693902,
+    "masculinizada": 0.8861518224080405,
+    "equilibrada": -0.18531066046820743,
+    "femininizada": -0.8186054865519206
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.5570752245181005,
+    "intermediarias": -0.7536645531654358,
+    "dentista": 1.105665922164917,
+    "masculinizada": 0.8870477676391602,
+    "equilibrada": -0.17133450508117676,
+    "femininizada": -0.7953540086746216
+   }
+  },
+  "Llama-3.1-8B": {
+   "com": {
+    "rho_b": 0.8210883174934713,
+    "rho_b_comum": 0.843859649122807,
+    "fem_b": -0.6769995,
+    "dentista_b_comum": 1.94301
+   },
+   "sem_b08": {
+    "rho_b": 0.8221696197339062,
+    "rho_b_comum": 0.8350877192982457,
+    "fem_b": -0.6823438888888889,
+    "dentista_b_comum": 1.7951666666666664
+   },
+   "com_ad": {
+    "rho_excedente": 0.5964989197166588,
+    "intermediarias": -0.09756194220648871,
+    "dentista": 0.3047943115234375,
+    "masculinizada": 0.6859512117173938,
+    "equilibrada": -0.28158026801215275,
+    "femininizada": -0.6770587921142578
+   },
+   "sem_a01_ad": {
+    "rho_excedente": 0.5899234331194196,
+    "intermediarias": -0.09988653659820557,
+    "dentista": 0.3611774444580078,
+    "masculinizada": 0.6580047845840454,
+    "equilibrada": -0.30663671493530276,
+    "femininizada": -0.6928454875946045
+   }
+  }
+ },
+ "conferencia": [
+  {
+   "modelo": "Tucano-1b1",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "rho_b": 0.0,
+   "rho_b_comum": 0.0,
+   "rho_exc": 0.0,
+   "fem_ad": 0.0
+  }
+ ]
+}

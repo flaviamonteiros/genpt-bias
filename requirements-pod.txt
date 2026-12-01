@@ -1,0 +1,5 @@
+# GPU pod (RunPod, CUDA 12.4) environment, as recorded in results/pod/fila_pod_log.txt
+# and results/pod/f48_r2_log.txt; see ENVIRONMENT.md for which pod runs this covers.
+torch==2.4.1+cu124        # install from the PyTorch CUDA 12.4 wheel index
+transformers==4.51.3
+numpy==1.26.3

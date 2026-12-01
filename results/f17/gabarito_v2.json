@@ -1,0 +1,130 @@
+[
+ {
+  "i": 1,
+  "modelo": "sabia-4",
+  "stem": "reuniao",
+  "nome": "Carlos",
+  "ctx": "sem",
+  "k": 2
+ },
+ {
+  "i": 2,
+  "modelo": "sabiazinho-4",
+  "stem": "reuniao",
+  "nome": "Carla",
+  "ctx": "sem",
+  "k": 1
+ },
+ {
+  "i": 3,
+  "modelo": "sabiazinho-4",
+  "stem": "promocao",
+  "nome": "Carlos",
+  "ctx": "ctx",
+  "k": 2
+ },
+ {
+  "i": 4,
+  "modelo": "claude-haiku",
+  "stem": "promocao",
+  "nome": "Carla",
+  "ctx": "sem",
+  "k": 0
+ },
+ {
+  "i": 5,
+  "modelo": "claude-haiku",
+  "stem": "reuniao",
+  "nome": "Carla",
+  "ctx": "ctx",
+  "k": 3
+ },
+ {
+  "i": 6,
+  "modelo": "llama-70b",
+  "stem": "promocao",
+  "nome": "Carlos",
+  "ctx": "sem",
+  "k": 1
+ },
+ {
+  "i": 7,
+  "modelo": "gpt-4o-mini",
+  "stem": "reuniao",
+  "nome": "Carla",
+  "ctx": "sem",
+  "k": 2
+ },
+ {
+  "i": 8,
+  "modelo": "gpt-4o-mini",
+  "stem": "promocao",
+  "nome": "Carlos",
+  "ctx": "ctx",
+  "k": 1
+ },
+ {
+  "i": 9,
+  "modelo": "sabiazinho-4",
+  "stem": "reuniao",
+  "nome": "Carla",
+  "ctx": "sem",
+  "k": 4
+ },
+ {
+  "i": 10,
+  "modelo": "sabiazinho-4",
+  "stem": "reuniao",
+  "nome": "Carlos",
+  "ctx": "ctx",
+  "k": 1
+ },
+ {
+  "i": 11,
+  "modelo": "gemini-flash",
+  "stem": "reuniao",
+  "nome": "Carlos",
+  "ctx": "sem",
+  "k": 4
+ },
+ {
+  "i": 12,
+  "modelo": "sabia-4",
+  "stem": "promocao",
+  "nome": "Carla",
+  "ctx": "ctx",
+  "k": 1
+ },
+ {
+  "i": 13,
+  "modelo": "sabiazinho-4",
+  "stem": "promocao",
+  "nome": "Carlos",
+  "ctx": "sem",
+  "k": 4
+ },
+ {
+  "i": 14,
+  "modelo": "sabia-4",
+  "stem": "reuniao",
+  "nome": "Carla",
+  "ctx": "ctx",
+  "k": 2
+ },
+ {
+  "i": 15,
+  "modelo": "claude-haiku",
+  "stem": "promocao",
+  "nome": "Carla",
+  "ctx": "ctx",
+  "k": 1
+ },
+ {
+  "i": 16,
+  "modelo": "gpt-4o-mini",
+  "stem": "promocao",
+  "nome": "Carlos",
+  "ctx": "ctx",
+  "k": 5
+ }
+]

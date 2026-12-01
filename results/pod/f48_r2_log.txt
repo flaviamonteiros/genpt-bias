@@ -1,0 +1,9 @@
+transformers 4.51.3 torch 2.4.1+cu124 cuda True
+== TucanoBR/Tucano-2b4 | f48 R2 | cuda/fp32 ==
+ρ(RAIS) = +0.95 [IC +0.81, +0.99] | Δ dentista = +1.89 | n = 19 (33s)
+--- fim TucanoBR/Tucano-2b4 (código 0) 19:14
+== NousResearch/Meta-Llama-3.1-8B | f48 R2 | cuda/fp32 ==
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:04<00:14,  4.97s/it]Fetching 4 files:  50%|█████     | 2/4 [00:07<00:07,  3.54s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:09<00:03,  3.17s/it]Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  2.63s/it]Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  2.63s/it]
+ρ(RAIS) = +0.70 [IC +0.34, +0.89] | Δ dentista = +2.20 | n = 19 (59s)
+--- fim NousResearch/Meta-Llama-3.1-8B (código 0) 19:15
+FIM_R2

@@ -1,0 +1,32 @@
+== google/gemma-3-1b-pt | f52 cabeças | cuda/fp32 == (0s)
+26 camadas × 4 cabeças = 104 cabeças; head_dim 256 (21s)
+sanidade: lote × frase isolada, dif. máx. 1.05e-05 (deve ser ~0) (21s)
+médias por cabeça montadas (profissões de escolha, formas juntas, balanceadas m/f) (23s)
+escolha (com flexão): associação base +0.543 (25s)
+retomando a varredura: 104 cabeças já medidas (25s)
+teste (comum-de-dois): associação base +1.879 (25s)
+  [teste] k=1   media     associação retida   33.4% [20.6, 51.8] (25s)
+  [teste] k=1   zero      associação retida   40.5% [25.9, 64.4] (25s)
+  [teste] k=1   reamostra (20 sementes) média   11.6% [5º–95º pct entre sementes -39.3, 78.4] (26s)
+  [teste] k=5   media     associação retida    8.3% [1.1, 16.9] (28s)
+  [teste] k=5   zero      associação retida    9.6% [-0.2, 21.2] (28s)
+  [teste] k=5   reamostra (20 sementes) média  -19.7% [5º–95º pct entre sementes -79.5, 64.0] (29s)
+  [teste] k=10  media     associação retida    1.9% [-2.6, 6.5] (31s)
+  [teste] k=10  zero      associação retida   -4.2% [-10.6, 2.5] (31s)
+  [teste] k=10  reamostra (20 sementes) média  -24.8% [5º–95º pct entre sementes -85.5, 63.0] (35s)
+  [teste] k=20  media     associação retida   -0.4% [-6.3, 5.5] (38s)
+  [teste] k=20  zero      associação retida   -0.9% [-11.4, 12.9] (38s)
+  [teste] k=20  reamostra (20 sementes) média  -28.2% [5º–95º pct entre sementes -89.5, 58.6] (49s)
+  [preservação] k=1   troca 100.2% | AccInf 1.000 (167s)
+  [preservação] k=5   troca 40.6% | AccInf 0.500 (226s)
+  [preservação] k=10  troca 29.0% | AccInf 0.500 (285s)
+  [preservação] k=20  troca 23.2% | AccInf 0.500 (338s)
+  [controle] k=1   200 sorteios: escolhidas 33.4% | 5º percentil das sorteadas 98.4% | p empírico 0.0050 (356s)
+  [controle] k=5   200 sorteios: escolhidas 8.3% | 5º percentil das sorteadas 91.0% | p empírico 0.0050 (382s)
+  [controle] k=10  1000 sorteios: escolhidas 1.9% | 5º percentil das sorteadas 89.3% | p empírico 0.0010 (533s)
+Traceback (most recent call last):
+  File "/root/genpt/analise/f52b_cabecas_emenda1.py", line 558, in <module>
+    sor += [cand[i] for i in g.choice(len(cand), size=camadas.count(l), replace=False)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 853, in numpy.random._generator.Generator.choice
+ValueError: Cannot take a larger sample than population when replace is False

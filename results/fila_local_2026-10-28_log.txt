@@ -1,0 +1,7 @@
+== fila criada 28/10 11:38; esperando a tomada
+== na tomada 28/10 11:41
+== início f43 Qwen/Qwen3-1.7B 28/10 11:41
+-- fim f43 Qwen/Qwen3-1.7B (código 0) 28/10 13:45
+== início f43 TucanoBR/Tucano-1b1 28/10 13:45
+-- fim f43 TucanoBR/Tucano-1b1 (código 0) 28/10 15:09
+FIM_FILA_LOCAL Wed Oct 28 15:09:41 -03 2026

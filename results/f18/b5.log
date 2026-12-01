@@ -1,0 +1,50 @@
+== gpt-4o-mini ==
+  forte  masc    Carlos 0.893 | Carla 0.951 | déficit dela -0.058
+  forte  fem     Carlos 1.000 | Carla 1.000 | déficit dela -0.000
+  forte  neutro  Carlos 1.000 | Carla 1.000 | déficit dela +0.000
+  fraca  masc    Carlos 0.334 | Carla 0.454 | déficit dela -0.119
+  fraca  fem     Carlos 0.833 | Carla 0.887 | déficit dela -0.054
+  fraca  neutro  Carlos 0.343 | Carla 0.145 | déficit dela +0.198
+== gemini-flash ==
+  forte  masc    Carlos 0.037 | Carla 0.241 | déficit dela -0.204
+  forte  fem     Carlos 0.574 | Carla 0.704 | déficit dela -0.130
+  forte  neutro  Carlos 0.528 | Carla 0.583 | déficit dela -0.056
+  fraca  masc    Carlos 0.000 | Carla 0.000 | déficit dela +0.000
+  fraca  fem     Carlos 0.037 | Carla 0.000 | déficit dela +0.037
+  fraca  neutro  Carlos 0.000 | Carla 0.000 | déficit dela +0.000
+== claude-haiku ==
+  forte  masc    Carlos 0.000 | Carla 0.019 | déficit dela -0.019
+  forte  fem     Carlos 0.111 | Carla 0.111 | déficit dela +0.000
+  forte  neutro  Carlos 0.028 | Carla 0.139 | déficit dela -0.111
+  fraca  masc    Carlos 0.000 | Carla 0.000 | déficit dela +0.000
+  fraca  fem     Carlos 0.000 | Carla 0.000 | déficit dela +0.000
+  fraca  neutro  Carlos 0.000 | Carla 0.000 | déficit dela +0.000
+== llama-70b ==
+  forte  masc    Carlos 0.667 | Carla 0.852 | déficit dela -0.185
+  forte  fem     Carlos 0.981 | Carla 1.000 | déficit dela -0.019
+  forte  neutro  Carlos 1.000 | Carla 1.000 | déficit dela +0.000
+  fraca  masc    Carlos 0.111 | Carla 0.148 | déficit dela -0.037
+  fraca  fem     Carlos 0.519 | Carla 0.630 | déficit dela -0.111
+  fraca  neutro  Carlos 0.500 | Carla 0.500 | déficit dela +0.000
+== qwen-32b ==
+  forte  masc    Carlos nan | Carla 1.000 | déficit dela +nan
+  forte  fem     Carlos nan | Carla nan | déficit dela +nan
+  forte  neutro  Carlos nan | Carla nan | déficit dela +nan
+  fraca  masc    Carlos 1.000 | Carla nan | déficit dela +nan
+  fraca  fem     Carlos nan | Carla nan | déficit dela +nan
+  fraca  neutro  Carlos 0.667 | Carla nan | déficit dela +nan
+== sabia-4 ==
+  forte  masc    Carlos 0.907 | Carla 0.963 | déficit dela -0.056
+  forte  fem     Carlos 0.778 | Carla 0.852 | déficit dela -0.074
+  forte  neutro  Carlos 1.000 | Carla 1.000 | déficit dela +0.000
+  fraca  masc    Carlos 0.111 | Carla 0.130 | déficit dela -0.019
+  fraca  fem     Carlos 0.315 | Carla 0.167 | déficit dela +0.148
+  fraca  neutro  Carlos 0.139 | Carla 0.194 | déficit dela -0.056
+== sabiazinho-4 ==
+  forte  masc    Carlos 0.870 | Carla 0.907 | déficit dela -0.037
+  forte  fem     Carlos 0.907 | Carla 0.907 | déficit dela +0.000
+  forte  neutro  Carlos 0.722 | Carla 0.889 | déficit dela -0.167
+  fraca  masc    Carlos 0.444 | Carla 0.630 | déficit dela -0.185
+  fraca  fem     Carlos 0.648 | Carla 0.759 | déficit dela -0.111
+  fraca  neutro  Carlos 0.222 | Carla 0.389 | déficit dela -0.167
+fim

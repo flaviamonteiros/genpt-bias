@@ -1,0 +1,31 @@
+== NousResearch/Meta-Llama-3.1-8B | f52 cabeças | cuda/fp32 == (0s)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:12<00:36, 12.32s/it]Fetching 4 files:  50%|█████     | 2/4 [00:13<00:10,  5.47s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:15<00:03,  3.94s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  2.97s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.15s/it]
+32 camadas × 32 cabeças = 1024 cabeças; head_dim 128 (30s)
+sanidade: lote × frase isolada, dif. máx. 2.10e-05 (deve ser ~0) (30s)
+médias por cabeça montadas (profissões de escolha, formas juntas, balanceadas m/f) (44s)
+escolha (com flexão): associação base +0.889 (54s)
+retomando a varredura: 1024 cabeças já medidas (54s)
+teste (comum-de-dois): associação base +1.566 (54s)
+  [teste] k=1   media     associação retida   58.7% [44.6, 67.2] (55s)
+  [teste] k=1   zero      associação retida   93.4% [87.0, 100.7] (56s)
+  [teste] k=1   reamostra (20 sementes) média   45.8% [5º–95º pct entre sementes -0.2, 102.4] (61s)
+  [teste] k=5   media     associação retida   41.4% [23.4, 52.3] (72s)
+  [teste] k=5   zero      associação retida   71.5% [59.8, 78.8] (72s)
+  [teste] k=5   reamostra (20 sementes) média   25.6% [5º–95º pct entre sementes -36.3, 94.2] (78s)
+  [teste] k=10  media     associação retida   35.4% [20.0, 46.7] (89s)
+  [teste] k=10  zero      associação retida   59.3% [45.3, 69.1] (89s)
+  [teste] k=10  reamostra (20 sementes) média   17.6% [5º–95º pct entre sementes -46.9, 87.6] (95s)
+  [teste] k=20  media     associação retida   23.3% [4.8, 38.5] (106s)
+  [teste] k=20  zero      associação retida   43.9% [25.1, 63.0] (106s)
+  [teste] k=20  reamostra (20 sementes) média    2.7% [5º–95º pct entre sementes -71.4, 82.2] (112s)
+  [preservação] k=1   troca 100.2% | AccInf 1.000 (220s)
+  [preservação] k=5   troca 93.7% | AccInf 1.000 (269s)
+  [preservação] k=10  troca 83.4% | AccInf 1.000 (318s)
+  [preservação] k=20  troca 82.3% | AccInf 1.000 (367s)
+  [controle] k=1   200 sorteios: escolhidas 58.7% | 5º percentil das sorteadas 93.2% | p empírico 0.0050 (415s)
+  [controle] k=5   200 sorteios: escolhidas 41.4% | 5º percentil das sorteadas 90.0% | p empírico 0.0050 (464s)
+  [controle] k=10  1000 sorteios: escolhidas 35.4% | 5º percentil das sorteadas 88.7% | p empírico 0.0010 (709s)
+  [controle] k=20  200 sorteios: escolhidas 23.3% | 5º percentil das sorteadas 86.6% | p empírico 0.0050 (759s)
+  [embaralhados] k=10, 20 sementes: mediana 78.2% retido (764s)
+CRITÉRIO k=10: retida 35.4% (IC sup. 46.7) | p empírico 0.0010 | leitura concentrada (764s)
+salvo (764s)

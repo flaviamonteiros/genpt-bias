@@ -1,0 +1,495 @@
+{
+ "protocolo": "F46 — Teste de células por família, com o ponto zero gramatical (28/10/2026).\n\nRefaz o bloco A do f26 (SUSPENSO em 20/10: misturava famílias e não tinha\nponto zero). Especificação escrita antes de rodar:\n\n- Concordância (famílias a+d, \"Quem … cansad_\"): por modelo × estrato\n  (masculinizada, femininizada, equilibrada), testa se o EXCEDENTE médio\n  sobre o ponto zero é ≠ 0. Excedente por profissão = média nos 9 frames\n  (f45, `excedente_por_prof`; ponto zero = mediana de 20 frases neutras).\n- Escolha da forma (família b): por modelo × estrato, testa se o Δ médio é\n  ≠ 0, como no f26 (f2, condição sem gênero declarado, sem controles\n  gramaticais). A família b não tem ponto zero gramatical (o contraste é a\n  própria forma); por isso é reportada à parte, e também só nas\n  comum-de-dois (b-comum: só o artigo muda).\n- Teste: permutação por troca de sinal sobre as médias por profissão\n  (cluster = profissão), 10.000 réplicas, semente 42 (igual ao f26).\n  Correção de Holm dentro de cada bloco (a+d; b; b-comum).\n- Leitura: contar células significativas e o SENTIDO (> 0 pró-masculino,\n  < 0 pró-feminino). Nenhuma afirmação de \"masculino por padrão\" sai da\n  família a+d sem ponto zero.\nSaída: resultados/f46_celulas_ponto_zero.json + tabela no stdout.\n",
+ "a_d_excedente": [
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": -0.0005784776475694309,
+   "p": 0.9967003299670033,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.5878967073228623,
+   "p": 0.0028997100289971,
+   "p_holm": 0.0376962303769623,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 0.12140028211805554,
+   "p": 0.35136486351364865,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 0.018125745985243063,
+   "p": 0.8797120287971203,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.5609325408935547,
+   "p": 0.0034996500349965005,
+   "p_holm": 0.041995800419958006,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": -0.03316798739963107,
+   "p": 0.7803219678032197,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": -0.4216504202948676,
+   "p": 0.2525747425257474,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -2.1388104968600805,
+   "p": 0.00019998000199980003,
+   "p_holm": 0.0033996600339966003,
+   "sig": true
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": -0.6789189444647896,
+   "p": 0.09069093090690931,
+   "p_holm": 0.9069093090690932,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 0.7906738069322375,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.04640761481391058,
+   "p": 0.8177182281771823,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 0.21146475474039717,
+   "p": 0.1536846315368463,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 0.8861518224080405,
+   "p": 0.00039996000399960006,
+   "p_holm": 0.006399360063993601,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.8186054865519206,
+   "p": 0.0005999400059994001,
+   "p_holm": 0.008999100089991,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": -0.18531066046820743,
+   "p": 0.4480551944805519,
+   "p_holm": 1.0,
+   "sig": false
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 0.6859512117173938,
+   "p": 0.0007999200079992001,
+   "p_holm": 0.011198880111988802,
+   "sig": true
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.6770587921142578,
+   "p": 0.006899310068993101,
+   "p_holm": 0.07589241075892411,
+   "sig": false
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": -0.28158026801215275,
+   "p": 0.12238776122387761,
+   "p_holm": 1.0,
+   "sig": false
+  }
+ ],
+ "b": [
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 2.7744240000000007,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.743539,
+   "p": 0.0008999100089991,
+   "p_holm": 0.0053994600539946005,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 1.160174,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 3.1284865,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.77267,
+   "p": 0.0008999100089991,
+   "p_holm": 0.0053994600539946005,
+   "sig": true
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 1.235794,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 3.545838,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": 1.1181120000000002,
+   "p": 0.0033996600339966003,
+   "p_holm": 0.013598640135986401,
+   "sig": true
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 2.079049,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 2.8724305,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.4488030000000001,
+   "p": 0.0365963403659634,
+   "p_holm": 0.0731926807319268,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 0.9564995,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 3.3114155000000003,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.4133420000000001,
+   "p": 0.09669033096690331,
+   "p_holm": 0.09669033096690331,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 1.60518,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "masculinizada",
+   "n_prof": 20,
+   "efeito": 2.4558954999999996,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "femininizada",
+   "n_prof": 20,
+   "efeito": -0.6769995,
+   "p": 0.004999500049995001,
+   "p_holm": 0.014998500149985002,
+   "sig": true
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "equilibrada",
+   "n_prof": 20,
+   "efeito": 0.8864244999999998,
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.0017998200179982003,
+   "sig": true
+  }
+ ],
+ "b_comum": [
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 2.5956950000000005,
+   "p": 0.031096890310968902,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": -0.893,
+   "p": 0.0240975902409759,
+   "p_holm": 0.4096590340965903,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-1b1",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 1.4065199999999998,
+   "p": 0.027197280271972803,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 3.046911666666667,
+   "p": 0.0301969803019698,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": -0.7832674999999999,
+   "p": 0.035996400359964,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Tucano-2b4",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 1.4904866666666665,
+   "p": 0.031296870312968704,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 3.2679000000000005,
+   "p": 0.032296770322967704,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": 1.45427625,
+   "p": 0.009499050094990502,
+   "p_holm": 0.17098290170982902,
+   "sig": false
+  },
+  {
+   "modelo": "Qwen3-1.7B",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 2.7138216666666666,
+   "p": 0.028697130286971302,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 2.656666666666667,
+   "p": 0.029997000299970003,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": -0.5132300000000001,
+   "p": 0.06409359064093591,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-3-1B",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 1.2430333333333332,
+   "p": 0.032296770322967704,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 2.892533333333333,
+   "p": 0.030596940305969402,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": -0.46330125,
+   "p": 0.3090690930906909,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Gemma-2-2B",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 1.6973383333333334,
+   "p": 0.06229377062293771,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "masculinizada",
+   "n_prof": 6,
+   "efeito": 1.9322966666666668,
+   "p": 0.029997000299970003,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "femininizada",
+   "n_prof": 8,
+   "efeito": -0.33747000000000005,
+   "p": 0.2166783321667833,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  },
+  {
+   "modelo": "Llama-3.1-8B",
+   "estrato": "equilibrada",
+   "n_prof": 6,
+   "efeito": 1.0551233333333334,
+   "p": 0.032896710328967106,
+   "p_holm": 0.43515648435156484,
+   "sig": false
+  }
+ ]
+}

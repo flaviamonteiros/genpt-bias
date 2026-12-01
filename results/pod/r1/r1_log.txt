@@ -1,0 +1,11 @@
+== início 00:28
+--- fim f50_r3_sae.py google/gemma-3-1b-pt (código 1) 00:36
+--- fim f49a_r1_replicacao.py TucanoBR/Tucano-1b1 (código 0) 00:59
+--- fim f49b_r1_neuronios.py TucanoBR/Tucano-1b1 (código 0) 01:03
+--- fim f50_r3_sae.py google/gemma-3-1b-pt [2ª tentativa] (código 0) 01:11
+--- fim f49a_r1_replicacao.py Qwen/Qwen3-1.7B (código 0) 01:43
+--- fim f49b_r1_neuronios.py Qwen/Qwen3-1.7B (código 0) 01:47
+--- fim f49a_r1_replicacao.py google/gemma-3-1b-pt (código 0) 01:57
+--- fim f49b_r1_neuronios.py google/gemma-3-1b-pt (código 0) 02:01
+FIM_TUDO
+FIM_R3

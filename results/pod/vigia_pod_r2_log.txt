@@ -1,0 +1,5 @@
+stop HTTP 200 16:16
+pod EXITED
+resultados/pod/f48_meta-llama-3_1-8b.json
+resultados/pod/f48_tucano-2b4.json
+FIM_VIGIA

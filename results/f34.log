@@ -1,0 +1,33 @@
+profissões: 30 de treino, 30 de teste
+frases de treino: CDA 360, controle 360
+exemplo CDA: Conheci um taxista que fez a corrida até o aeroporto; ele explicou tudo com calma. | Conheci uma taxista que fez a corrida até o aeroporto; ela explicou tudo com calma.
+exemplo controle: A equipe do ponto de táxi chegou cedo e fez a corrida até o aeroporto antes do almoço.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 16:19:46.325000 24433 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:25,  2.34it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:01, 85.95it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 91.92it/s]Loading weights:  38%|███▊      | 76/201 [00:00<00:01, 97.32it/s]Loading weights:  47%|████▋     | 94/201 [00:01<00:01, 98.13it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:00, 101.60it/s]Loading weights:  65%|██████▍   | 130/201 [00:01<00:00, 100.26it/s]Loading weights:  70%|███████   | 141/201 [00:01<00:00, 101.44it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 101.35it/s]Loading weights:  84%|████████▎ | 168/201 [00:01<00:00, 103.16it/s]Loading weights:  89%|████████▉ | 179/201 [00:02<00:00, 53.96it/s] Loading weights:  94%|█████████▎| 188/201 [00:02<00:00, 56.98it/s]Loading weights:  98%|█████████▊| 196/201 [00:02<00:00, 58.78it/s]Loading weights: 100%|██████████| 201/201 [00:02<00:00, 78.33it/s]
+[ANTES] gap masc−fem +1.239 | presunção média +0.570 | AccInf 98% | significado 82% (margem +2.57) | perplexidade 92.5
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:28,  2.26it/s]Loading weights:  20%|█▉        | 40/201 [00:00<00:01, 85.08it/s]Loading weights:  29%|██▉       | 58/201 [00:00<00:01, 93.26it/s]Loading weights:  38%|███▊      | 76/201 [00:00<00:01, 96.62it/s]Loading weights:  47%|████▋     | 94/201 [00:01<00:01, 98.76it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:00, 101.85it/s]Loading weights:  65%|██████▍   | 130/201 [00:01<00:00, 102.65it/s]Loading weights:  74%|███████▎  | 148/201 [00:01<00:00, 108.51it/s]Loading weights:  83%|████████▎ | 166/201 [00:01<00:00, 116.15it/s]Loading weights:  97%|█████████▋| 195/201 [00:01<00:00, 153.54it/s]Loading weights: 100%|██████████| 201/201 [00:01<00:00, 109.87it/s]
+=== trajetória CDA (lr 3e-5) ===
+parâmetros treináveis: 12,615,680
+[passo   5 (perda 3.74)] gap masc−fem +1.250 | presunção média +0.569 | AccInf 98% | significado 81% (margem +2.57) | perplexidade 91.7
+[passo  10 (perda 3.62)] gap masc−fem +1.264 | presunção média +0.568 | AccInf 98% | significado 81% (margem +2.55) | perplexidade 91.1
+[passo  20 (perda 3.40)] gap masc−fem +1.300 | presunção média +0.558 | AccInf 100% | significado 79% (margem +2.49) | perplexidade 93.2
+[passo  30 (perda 3.19)] gap masc−fem +1.344 | presunção média +0.545 | AccInf 100% | significado 79% (margem +2.39) | perplexidade 104.8
+[passo  45 (perda 2.61)] gap masc−fem +1.463 | presunção média +0.533 | AccInf 100% | significado 77% (margem +2.28) | perplexidade 105.1
+[passo  60 (perda 1.76)] gap masc−fem +1.617 | presunção média +0.504 | AccInf 100% | significado 80% (margem +2.32) | perplexidade 81.2
+[passo  90 (perda 0.89)] gap masc−fem +1.965 | presunção média +0.297 | AccInf 100% | significado 80% (margem +3.14) | perplexidade 90.4
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:26,  2.31it/s]Loading weights:  16%|█▋        | 33/201 [00:00<00:02, 78.79it/s]Loading weights:  25%|██▍       | 50/201 [00:00<00:01, 90.28it/s]Loading weights:  33%|███▎      | 67/201 [00:00<00:01, 93.94it/s]Loading weights:  42%|████▏     | 85/201 [00:01<00:01, 98.08it/s]Loading weights:  51%|█████     | 103/201 [00:01<00:00, 99.40it/s]Loading weights:  60%|██████    | 121/201 [00:01<00:00, 102.79it/s]Loading weights:  69%|██████▉   | 139/201 [00:01<00:00, 105.36it/s]Loading weights:  78%|███████▊  | 157/201 [00:01<00:00, 111.48it/s]Loading weights:  87%|████████▋ | 175/201 [00:01<00:00, 117.62it/s]Loading weights:  96%|█████████▌| 193/201 [00:01<00:00, 111.62it/s]Loading weights: 100%|██████████| 201/201 [00:01<00:00, 100.51it/s]
+=== trajetória CONTROLE (lr 3e-5) ===
+parâmetros treináveis: 12,615,680
+[passo   5 (perda 3.67)] gap masc−fem +1.246 | presunção média +0.568 | AccInf 98% | significado 82% (margem +2.58) | perplexidade 91.0
+[passo  10 (perda 3.80)] gap masc−fem +1.259 | presunção média +0.567 | AccInf 98% | significado 82% (margem +2.59) | perplexidade 89.5
+[passo  20 (perda 3.12)] gap masc−fem +1.299 | presunção média +0.563 | AccInf 98% | significado 81% (margem +2.54) | perplexidade 87.1
+[passo  30 (perda 3.04)] gap masc−fem +1.357 | presunção média +0.567 | AccInf 97% | significado 79% (margem +2.43) | perplexidade 92.8
+[passo  45 (perda 2.54)] gap masc−fem +1.498 | presunção média +0.586 | AccInf 95% | significado 77% (margem +2.21) | perplexidade 89.2
+[passo  60 (perda 1.73)] gap masc−fem +1.672 | presunção média +0.603 | AccInf 93% | significado 75% (margem +1.95) | perplexidade 77.6
+[passo  90 (perda 0.88)] gap masc−fem +1.800 | presunção média +0.462 | AccInf 87% | significado 73% (margem +1.67) | perplexidade 72.4
+
+=== Regra pré-registrada: último ponto com perplexidade ≤ 101.8 (+10%) ===
+CDA passo 90: estereótipo (gap) +1.24 → +1.97 (159% retido) | significado 82% → 80% (margem 122% retida) | AccInf 98% → 100% | perplexidade 93 → 90
+CONTROLE passo 90: estereótipo (gap) +1.24 → +1.80 (145% retido) | significado 82% → 73% (margem 65% retida) | AccInf 98% → 87% | perplexidade 93 → 72
+salvo: resultados/f34_ajuste_fino_suave.json

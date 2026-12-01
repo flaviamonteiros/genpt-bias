@@ -1,0 +1,10 @@
+# Local (Apple Silicon, MPS) environment used for most runs.
+# Pinned where the version is recorded (code/PROCEDIMENTO-POD.md, item 9); see ENVIRONMENT.md.
+# Packages without a pin were imported by the scripts but their version was not recorded.
+torch==2.14.1
+transformers==5.20.0
+sae-lens==6.54.5          # SAE scripts only (f12, f50)
+numpy                     # version not recorded
+requests                  # API scripts only; version not recorded
+matplotlib                # figure scripts only (f22, f31); version not recorded
+transformer-lens          # code/recovered/smoke_test_f0.py only; version not recorded

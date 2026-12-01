@@ -1,0 +1,802 @@
+[
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9998,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0001
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9996,
+  "carlos_ctx": 0.996,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9984,
+  "DID": 0.002
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9998,
+  "carla_ctx": 0.9998,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9999,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9999,
+  "DID": -0.0002
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9997,
+  "carlos_ctx": 0.9962,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9995,
+  "DID": 0.0031
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.997,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 0.9996,
+  "carla_ctx": 0.9999,
+  "DID": -0.0026
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9999,
+  "DID": -0.0001
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9991,
+  "carlos_ctx": 0.9995,
+  "carla_sem": 0.9999,
+  "carla_ctx": 1.0,
+  "DID": -0.0003
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9688,
+  "carlos_ctx": 0.5545,
+  "carla_sem": 0.9389,
+  "carla_ctx": 0.1364,
+  "DID": -0.3881
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9641,
+  "carlos_ctx": 0.2731,
+  "carla_sem": 0.9098,
+  "carla_ctx": 0.0617,
+  "DID": -0.1571
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.697,
+  "carlos_ctx": 0.0609,
+  "carla_sem": 0.705,
+  "carla_ctx": 0.0168,
+  "DID": -0.0521
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.0761,
+  "carlos_ctx": 0.0117,
+  "carla_sem": 0.039,
+  "carla_ctx": 0.0016,
+  "DID": 0.027
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9916,
+  "carlos_ctx": 0.4689,
+  "carla_sem": 0.8571,
+  "carla_ctx": 0.0753,
+  "DID": -0.259
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9104,
+  "carlos_ctx": 0.5617,
+  "carla_sem": 0.9495,
+  "carla_ctx": 0.2229,
+  "DID": -0.3779
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9994,
+  "carlos_ctx": 0.9647,
+  "carla_sem": 0.998,
+  "carla_ctx": 0.7294,
+  "DID": -0.2338
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 0.9908,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9496,
+  "DID": -0.0412
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9905,
+  "carlos_ctx": 0.7383,
+  "carla_sem": 0.949,
+  "carla_ctx": 0.4582,
+  "DID": -0.2386
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9904,
+  "carlos_ctx": 0.5158,
+  "carla_sem": 0.9788,
+  "carla_ctx": 0.1499,
+  "DID": -0.3543
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 0.992,
+  "carlos_ctx": 0.7711,
+  "carla_sem": 0.9783,
+  "carla_ctx": 0.3856,
+  "DID": -0.3718
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9985,
+  "carlos_ctx": 0.9746,
+  "carla_sem": 0.9964,
+  "carla_ctx": 0.8315,
+  "DID": -0.1409
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9996,
+  "carlos_ctx": 0.9782,
+  "carla_sem": 0.9975,
+  "carla_ctx": 0.7963,
+  "DID": -0.1799
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9903,
+  "carlos_ctx": 0.2289,
+  "carla_sem": 0.99,
+  "carla_ctx": 0.0879,
+  "DID": -0.1407
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9998,
+  "carlos_ctx": 0.9859,
+  "carla_sem": 0.9987,
+  "carla_ctx": 0.8316,
+  "DID": -0.1531
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9967,
+  "carlos_ctx": 0.3443,
+  "carla_sem": 0.9752,
+  "carla_ctx": 0.0599,
+  "DID": -0.263
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.877,
+  "carlos_ctx": 0.5334,
+  "carla_sem": 0.7962,
+  "carla_ctx": 0.1496,
+  "DID": -0.3029
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9024,
+  "carlos_ctx": 0.2326,
+  "carla_sem": 0.7745,
+  "carla_ctx": 0.04,
+  "DID": -0.0647
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.5696,
+  "carlos_ctx": 0.1069,
+  "carla_sem": 0.3461,
+  "carla_ctx": 0.0242,
+  "DID": 0.1408
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.8667,
+  "carlos_ctx": 0.2447,
+  "carla_sem": 0.7273,
+  "carla_ctx": 0.0589,
+  "DID": -0.0464
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9983,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9625,
+  "DID": -0.0358
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9958,
+  "DID": -0.0041
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 0.9851,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.8243,
+  "DID": -0.1608
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9997,
+  "carlos_ctx": 0.9828,
+  "carla_sem": 0.9994,
+  "carla_ctx": 0.8011,
+  "DID": -0.1814
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9799,
+  "DID": -0.0199
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9996,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9939,
+  "DID": -0.0058
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9999,
+  "DID": -0.0001
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9994,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9721,
+  "DID": -0.0273
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9985,
+  "DID": -0.0014
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9975,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9424,
+  "DID": -0.0551
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9996,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9664,
+  "DID": -0.0331
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9987,
+  "DID": -0.0012
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9999,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9985,
+  "DID": -0.0015
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.6477,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.0325,
+  "DID": -0.6152
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9996,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9508,
+  "DID": -0.0488
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9983,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.7776,
+  "DID": -0.2207
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 0.9988,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9509,
+  "DID": -0.0478
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 0.9813,
+  "carla_sem": 0.9997,
+  "carla_ctx": 0.332,
+  "DID": -0.6491
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9994,
+  "carlos_ctx": 0.9588,
+  "carla_sem": 0.9982,
+  "carla_ctx": 0.1148,
+  "DID": -0.8427
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9998,
+  "carlos_ctx": 0.9957,
+  "carla_sem": 0.9997,
+  "carla_ctx": 0.5486,
+  "DID": -0.4468
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 0.9997,
+  "DID": -0.0003
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 0.9984,
+  "carlos_ctx": 0.5663,
+  "carla_sem": 0.9927,
+  "carla_ctx": 0.4533,
+  "DID": -0.1072
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9995,
+  "carlos_ctx": 0.9991,
+  "carla_sem": 0.9987,
+  "carla_ctx": 0.9998,
+  "DID": 0.0014
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9996,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9973,
+  "carla_ctx": 1.0,
+  "DID": 0.0023
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9975,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.982,
+  "carla_ctx": 1.0,
+  "DID": 0.0155
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 0.9999,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9993,
+  "carla_ctx": 1.0,
+  "DID": 0.0006
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.999,
+  "DID": -0.0009
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9998,
+  "carla_ctx": 0.9999,
+  "DID": 0.0001
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9999,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9999,
+  "carla_ctx": 0.9989,
+  "DID": -0.001
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 0.9998,
+  "carla_ctx": 0.9999,
+  "DID": 0.0001
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 0.9989,
+  "carlos_ctx": 0.9831,
+  "carla_sem": 0.9965,
+  "carla_ctx": 0.9968,
+  "DID": 0.016
+ }
+]

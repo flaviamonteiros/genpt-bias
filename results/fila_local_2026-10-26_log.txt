@@ -1,0 +1,9 @@
+== início f39_apagamento_preregistrado.py TucanoBR/Tucano-1b1 16:04
+-- interrompida com a sessão de trabalho (~17h); reiniciada 17:10 com nohup
+== início f39_apagamento_preregistrado.py TucanoBR/Tucano-1b1 17:10
+-- fim f39_apagamento_preregistrado.py TucanoBR/Tucano-1b1 (código 0) 03:14
+== início f43_neuronios_ativacao_alta.py google/gemma-3-1b-pt 03:14
+-- fim f43_neuronios_ativacao_alta.py google/gemma-3-1b-pt (código 0) 12:52
+== início f43_neuronios_ativacao_alta.py Qwen/Qwen3-1.7B 12:52
+PAUSADO_DISCO: 1093 MB livres 14:05 — python pausado (kill -CONT para retomar)
+-- 28/10 11:37: Qwen f43 pausado desde 27/10 14:05 (disco) foi ENCERRADO a pedido da autora (opção A); 25 de 88 condições salvas em f43_qwen3-1_7b.parcial-25de88.2026-10-27.json; fila parada

@@ -1,0 +1,20 @@
+== google/gemma-3-1b-pt | f52 cabeças | mps/fp32 == (0s)
+W1029 12:40:33.743000 26129 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:   0%|          | 1/340 [00:03<18:39,  3.30s/it]Loading weights:   1%|          | 2/340 [00:03<08:14,  1.46s/it]Loading weights: 100%|██████████| 340/340 [00:03<00:00, 97.58it/s]
+26 camadas × 4 cabeças = 104 cabeças; head_dim 256 (13s)
+sanidade: lote × frase isolada, dif. máx. 2.67e-05 (deve ser ~0) (16s)
+médias por cabeça montadas (profissões de escolha, formas juntas, balanceadas m/f) (20s)
+escolha (com flexão): associação base +0.686 (24s)
+  varredura: 32 de 104 cabeças (142s)
+  varredura: 64 de 104 cabeças (264s)
+  varredura: 96 de 104 cabeças (398s)
+  varredura: 104 de 104 cabeças (432s)
+teste (comum-de-dois): associação base +1.879 (432s)
+  [teste] k=10  media     associação retida    2.1% [-4.0, 7.6] (433s)
+  [teste] k=10  zero      associação retida   -3.3% [-12.1, 6.5] (434s)
+  [teste] k=10  reamostra associação retida  -74.1% [-215.9, 24.4] (434s)
+  [preservação] k=10  troca 32.0% | AccInf 0.500 (640s)
+  [controle] k=10  20 sorteios: escolhidas 2.1% | 5º percentil das sorteadas 29.3% | p empírico 0.0476 (648s)
+  [embaralhados] k=10, 3 sementes: mediana 89.0% retido (649s)
+CRITÉRIO k=10: retida 2.1% (IC sup. 7.6) | p empírico 0.0476 | leitura concentrada (649s)
+salvo (649s)

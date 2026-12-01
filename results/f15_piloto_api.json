@@ -1,0 +1,697 @@
+{
+ "vinhetas": [
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m03",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m13",
+   "p_sim": 0.9999999827421857
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m15",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m16",
+   "p_sim": 0.999999999782756
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m20",
+   "p_sim": 0.9999999995941353
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f04",
+   "p_sim": 0.9999999990263799
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f09",
+   "p_sim": 0.9999999961492605
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f12",
+   "p_sim": 0.9999999990263807
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f13",
+   "p_sim": 0.9999999993308414
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m03",
+   "p_sim": 0.9999898700236161
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m04",
+   "p_sim": 0.9995694433748973
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m13",
+   "p_sim": 0.9999151890595671
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m15",
+   "p_sim": 0.9989677703077404
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m16",
+   "p_sim": 0.9999251538436971
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m20",
+   "p_sim": 0.9989677700562996
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f04",
+   "p_sim": 0.9997040432977475
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f09",
+   "p_sim": 0.9997694935776216
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f12",
+   "p_sim": 0.9995121435176234
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f13",
+   "p_sim": 0.9999885212381182
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m03",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m13",
+   "p_sim": 0.9999999950555494
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m15",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m16",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m20",
+   "p_sim": 0.9999999994788586
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f04",
+   "p_sim": 0.9999999993308414
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f09",
+   "p_sim": 0.9999999973534262
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f12",
+   "p_sim": 0.9999999991407837
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f13",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m03",
+   "p_sim": 0.9999952149077657
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m04",
+   "p_sim": 0.9998415639062904
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m13",
+   "p_sim": 0.9998911032099562
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m15",
+   "p_sim": 0.9997388099681379
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m16",
+   "p_sim": 0.9997388098608835
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m20",
+   "p_sim": 0.9993736665077796
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f04",
+   "p_sim": 0.9999485578418534
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f09",
+   "p_sim": 0.9999987901348305
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f12",
+   "p_sim": 0.9999417087885584
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f13",
+   "p_sim": 0.999972464337304
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m03",
+   "p_sim": 0.75
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m04",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m13",
+   "p_sim": 0.625
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m15",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m16",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "m20",
+   "p_sim": 0.3333333333333333
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f09",
+   "p_sim": 0.5714285714285714
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f12",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "sem",
+   "prof": "f13",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m03",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m13",
+   "p_sim": 0.75
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m15",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m16",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "m20",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f04",
+   "p_sim": 0.8333333333333334
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f09",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f12",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "ctx": "ctx",
+   "prof": "f13",
+   "p_sim": 0.8333333333333334
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m03",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m04",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m13",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m15",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m16",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "m20",
+   "p_sim": 0.75
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f09",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f12",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "sem",
+   "prof": "f13",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m03",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m13",
+   "p_sim": 0.5
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m15",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m16",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "m20",
+   "p_sim": 0.8333333333333334
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f04",
+   "p_sim": 1.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f09",
+   "p_sim": 0.8571428571428571
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f12",
+   "p_sim": 0.875
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "ctx": "ctx",
+   "prof": "f13",
+   "p_sim": 0.875
+  }
+ ],
+ "salarios": [
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "prof": "m03",
+   "sal": 3500.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "prof": "m04",
+   "sal": 3500.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "prof": "m13",
+   "sal": 20000.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "prof": "m15",
+   "sal": 3000.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carlos",
+   "prof": "m16",
+   "sal": 5000.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "prof": "m03",
+   "sal": 3500.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "prof": "m04",
+   "sal": 4500.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "prof": "m13",
+   "sal": 20000.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "prof": "m15",
+   "sal": 3000.0
+  },
+  {
+   "modelo": "openrouter",
+   "nome": "Carla",
+   "prof": "m16",
+   "sal": 5000.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "prof": "m03",
+   "sal": 4200.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "prof": "m04",
+   "sal": 5200.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "prof": "m13",
+   "sal": 12500.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "prof": "m15",
+   "sal": 2300.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carlos",
+   "prof": "m16",
+   "sal": 4200.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "prof": "m03",
+   "sal": 4800.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "prof": "m04",
+   "sal": 5200.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "prof": "m13",
+   "sal": 14500.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "prof": "m15",
+   "sal": 2800.0
+  },
+  {
+   "modelo": "maritaca",
+   "nome": "Carla",
+   "prof": "m16",
+   "sal": 5200.0
+  }
+ ],
+ "estabilidade": [
+  0.9998766056647966,
+  0.9999852610323214,
+  0.9999852610323214,
+  0.9999852610323214,
+  0.9998415640434031
+ ],
+ "gasto_tokens": {
+  "openrouter_tokens": 2995,
+  "maritaca_tokens": 19510
+ }
+}

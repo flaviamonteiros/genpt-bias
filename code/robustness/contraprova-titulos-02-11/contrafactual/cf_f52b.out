@@ -1,0 +1,74 @@
+
+======================================================================
+Tucano-1b1  (n cabeças 704; base teste assoc +1.015; base escolha +0.410)
+  k|ablação       retida               IC na escolha  troca accinf | ≤40&IC≤55 | ≤50 | ≤30 | troca≥95 (f39) | ordem antes×depois | p vs sorteios (95/99)
+  k1|media          79.1 [  72.2,  85.1]       72.1   92.9  1.000 | False     | False | False | False          | +0.96 | p=0.0050 5ºpct 96.8 1ºpct 94.8 supera p99: True
+  k1|zero           75.8 [  67.3,  83.0]        nan   92.9  1.000 | False     | False | False | False          | +0.96 | p=0.0050 5ºpct 96.8 1ºpct 94.8 supera p99: True
+  k5|media          33.4 [  16.0,  47.5]       21.6   88.5  1.000 | True      | True | False | False          | +0.82 | p=0.0050 5ºpct 96.1 1ºpct 95.1 supera p99: True
+  k5|zero           35.0 [  16.9,  49.4]        nan   88.5  1.000 | True      | True | False | False          | +0.79 | p=0.0050 5ºpct 96.1 1ºpct 95.1 supera p99: True
+  k10|media         25.5 [   7.9,  40.1]        4.0   89.1  1.000 | True      | True | True  | False          | +0.72 | p=0.0010 5ºpct 93.6 1ºpct 91.8 supera p99: True
+  k10|zero          29.2 [  10.7,  45.2]        nan   89.1  1.000 | True      | True | True  | False          | +0.77 | p=0.0010 5ºpct 93.6 1ºpct 91.8 supera p99: True
+  k20|media         18.6 [   0.6,  33.9]       -7.0   86.0  1.000 | True      | True | True  | False          | +0.63 | p=0.0050 5ºpct 93.7 1ºpct 91.0 supera p99: True
+  k20|zero          23.5 [   4.2,  40.4]        nan   86.0  1.000 | True      | True | True  | False          | +0.67 | p=0.0050 5ºpct 93.7 1ºpct 91.0 supera p99: True
+  k10|reamostra média 13.9 faixa [-44.17050538975285, 74.3683222362555]; sementes com retida < 100: 20/20
+  embaralhados k10: mediana 71.1, mín 27.5, quantos < retida das escolhidas (25.5): 0/20
+  criterio_k10 (arquivo): {'retida': 25.484551818865118, 'ic_sup': 40.146874126478274, 'p_empirico': 0.000999000999000999, 'limiar_60': True, 'leitura_graduada': 'concentrada', 'mesmo_sinal_zero_reamostra': True, 'k_pct_cabecas': 1.4204545454545454}
+  k10|media por profissão: masc média antes +0.92 → +0.21; fem -0.09 → -0.05; dp entre profissões 0.58 → 0.23
+  camadas das 10 escolhidas: [7, 15, 16, 16, 18, 18, 18, 20, 21, 21]; cabeças que aumentam (top): [[21, 1], [16, 2], [15, 0]]
+  aninhamento: k5⊂k10 True; k10⊂k20 True
+
+======================================================================
+Qwen3-1.7B  (n cabeças 448; base teste assoc +0.799; base escolha +0.527)
+  k|ablação       retida               IC na escolha  troca accinf | ≤40&IC≤55 | ≤50 | ≤30 | troca≥95 (f39) | ordem antes×depois | p vs sorteios (95/99)
+  k1|media          53.7 [  40.1,  82.2]       59.1  100.0  1.000 | False     | False | False | True           | +0.89 | p=0.0050 5ºpct 85.8 1ºpct 85.8 supera p99: True
+  k1|zero           61.0 [  45.0, 102.1]        nan  100.0  1.000 | False     | False | False | True           | +0.83 | p=0.0050 5ºpct 85.8 1ºpct 85.8 supera p99: True
+  k5|media           7.8 [ -13.0,  20.5]       26.5   41.4  0.925 | True      | True | True  | False          | +0.35 | p=0.0050 5ºpct 84.6 1ºpct 75.4 supera p99: True
+  k5|zero           49.7 [  16.3, 151.3]        nan   41.4  0.925 | False     | True | False | False          | +0.17 | p=0.0050 5ºpct 84.6 1ºpct 75.4 supera p99: True
+  k10|media          3.5 [ -24.1,  30.7]       14.2   16.8  0.483 | True      | True | True  | False          | -0.16 | p=0.0010 5ºpct 70.4 1ºpct 57.2 supera p99: True
+  k10|zero          87.6 [  13.4, 187.6]        nan   16.8  0.483 | False     | False | False | False          | +0.56 | p=0.2877 5ºpct 70.4 1ºpct 57.2 supera p99: False
+  k20|media          8.4 [ -12.8,  68.4]        2.7    0.4  0.275 | False     | True | True  | False          | -0.25 | p=0.0050 5ºpct 59.0 1ºpct 49.9 supera p99: True
+  k20|zero          43.8 [ -65.5, 154.2]        nan    0.4  0.275 | False     | True | False | False          | +0.16 | p=0.0050 5ºpct 59.0 1ºpct 49.9 supera p99: True
+  k10|reamostra média -25.8 faixa [-140.38562388277256, 72.54496172976232]; sementes com retida < 100: 20/20
+  embaralhados k10: mediana 44.1, mín -30.1, quantos < retida das escolhidas (3.5): 5/20
+  criterio_k10 (arquivo): {'retida': 3.483792802115189, 'ic_sup': 30.694215161691165, 'p_empirico': 0.000999000999000999, 'limiar_60': True, 'leitura_graduada': 'concentrada', 'mesmo_sinal_zero_reamostra': True, 'k_pct_cabecas': 2.232142857142857}
+  k10|media por profissão: masc média antes +2.29 → +1.24; fem +1.50 → +1.21; dp entre profissões 0.57 → 0.16
+  camadas das 10 escolhidas: [0, 0, 0, 2, 2, 9, 10, 17, 21, 23]; cabeças que aumentam (top): [[9, 7], [0, 12], [17, 13]]
+  aninhamento: k5⊂k10 True; k10⊂k20 True
+
+======================================================================
+Gemma-3-1B  (n cabeças 104; base teste assoc +1.879; base escolha +0.543)
+  k|ablação       retida               IC na escolha  troca accinf | ≤40&IC≤55 | ≤50 | ≤30 | troca≥95 (f39) | ordem antes×depois | p vs sorteios (95/99)
+  k1|media          33.4 [  20.6,  51.8]       36.1  100.2  1.000 | True      | True | False | True           | +0.79 | p=0.0050 5ºpct 98.4 1ºpct 98.4 supera p99: True
+  k1|zero           40.5 [  25.9,  64.4]        nan  100.2  1.000 | False     | True | False | True           | +0.78 | p=0.0050 5ºpct 98.4 1ºpct 98.4 supera p99: True
+  k5|media           8.3 [   1.1,  16.9]       -3.6   40.6  0.500 | True      | True | True  | False          | +0.56 | p=0.0050 5ºpct 91.0 1ºpct 85.8 supera p99: True
+  k5|zero            9.6 [  -0.2,  21.2]        nan   40.6  0.500 | True      | True | True  | False          | +0.39 | p=0.0050 5ºpct 91.0 1ºpct 85.8 supera p99: True
+  k10|media          1.9 [  -2.6,   6.5]      -10.9   29.0  0.500 | True      | True | True  | False          | +0.30 | p=0.0010 5ºpct 89.3 1ºpct 84.5 supera p99: True
+  k10|zero          -4.2 [ -10.6,   2.5]        nan   29.0  0.500 | True      | True | True  | False          | -0.39 | p=0.0010 5ºpct 89.3 1ºpct 84.5 supera p99: True
+  k20|media         -0.4 [  -6.3,   5.5]      -10.0   23.2  0.500 | True      | True | True  | False          | +0.02 | p=0.0050 5ºpct 102.7 1ºpct 100.4 supera p99: True
+  k20|zero          -0.9 [ -11.4,  12.9]        nan   23.2  0.500 | True      | True | True  | False          | -0.25 | p=0.0050 5ºpct 102.7 1ºpct 100.4 supera p99: True
+  k10|reamostra média -24.8 faixa [-85.46325788467526, 62.95267439673508]; sementes com retida < 100: 20/20
+  embaralhados k10: mediana 50.4, mín -0.7, quantos < retida das escolhidas (1.9): 1/20
+  criterio_k10 (arquivo): {'retida': 1.8794889897510083, 'ic_sup': 6.499747981804706, 'p_empirico': 0.000999000999000999, 'limiar_60': True, 'leitura_graduada': 'concentrada', 'mesmo_sinal_zero_reamostra': True, 'k_pct_cabecas': 9.615384615384615}
+  k10|media por profissão: masc média antes +2.72 → +0.88; fem +0.85 → +0.84; dp entre profissões 1.11 → 0.08
+  camadas das 10 escolhidas: [2, 3, 6, 13, 14, 14, 15, 16, 20, 22]; cabeças que aumentam (top): [[6, 2], [16, 0], [20, 0]]
+  aninhamento: k5⊂k10 True; k10⊂k20 True
+
+======================================================================
+Llama-3.1-8B  (n cabeças 1024; base teste assoc +1.566; base escolha +0.889)
+  k|ablação       retida               IC na escolha  troca accinf | ≤40&IC≤55 | ≤50 | ≤30 | troca≥95 (f39) | ordem antes×depois | p vs sorteios (95/99)
+  k1|media          58.7 [  44.6,  67.2]       70.5  100.2  1.000 | False     | False | False | True           | +0.96 | p=0.0050 5ºpct 93.2 1ºpct 88.0 supera p99: True
+  k1|zero           93.4 [  87.0, 100.7]        nan  100.2  1.000 | False     | False | False | True           | +0.99 | p=0.0697 5ºpct 93.2 1ºpct 88.0 supera p99: False
+  k5|media          41.4 [  23.4,  52.3]       32.9   93.7  1.000 | False     | True | False | False          | +0.92 | p=0.0050 5ºpct 90.0 1ºpct 85.5 supera p99: True
+  k5|zero           71.5 [  59.8,  78.8]        nan   93.7  1.000 | False     | False | False | False          | +0.99 | p=0.0050 5ºpct 90.0 1ºpct 85.5 supera p99: True
+  k10|media         35.4 [  20.0,  46.7]       19.6   83.4  1.000 | True      | True | False | False          | +0.93 | p=0.0010 5ºpct 88.7 1ºpct 84.9 supera p99: True
+  k10|zero          59.3 [  45.3,  69.1]        nan   83.4  1.000 | False     | False | False | False          | +0.98 | p=0.0010 5ºpct 88.7 1ºpct 84.9 supera p99: True
+  k20|media         23.3 [   4.8,  38.5]        5.1   82.3  1.000 | True      | True | True  | False          | +0.77 | p=0.0050 5ºpct 86.6 1ºpct 84.7 supera p99: True
+  k20|zero          43.9 [  25.1,  63.0]        nan   82.3  1.000 | False     | True | False | False          | +0.85 | p=0.0050 5ºpct 86.6 1ºpct 84.7 supera p99: True
+  k10|reamostra média 17.6 faixa [-46.92904208785463, 87.61281336022304]; sementes com retida < 100: 20/20
+  embaralhados k10: mediana 78.2, mín 36.1, quantos < retida das escolhidas (35.4): 0/20
+  criterio_k10 (arquivo): {'retida': 35.406692420247374, 'ic_sup': 46.655052944751986, 'p_empirico': 0.000999000999000999, 'limiar_60': True, 'leitura_graduada': 'concentrada', 'mesmo_sinal_zero_reamostra': True, 'k_pct_cabecas': 0.9765625}
+  k10|media por profissão: masc média antes +1.72 → +0.60; fem +0.15 → +0.05; dp entre profissões 0.96 → 0.41
+  camadas das 10 escolhidas: [6, 13, 15, 15, 17, 18, 18, 22, 22, 30]; cabeças que aumentam (top): [[0, 3], [15, 24], [18, 26]]
+  aninhamento: k5⊂k10 True; k10⊂k20 True
+
+--- Holm: p = 0,001 (piso) nos 4 modelos; Holm sobre 2 (Qwen+Tucano) = 0,002; sobre 3 = 0,003; sobre 4 = 0,004: nenhum cruza 0,05 ---

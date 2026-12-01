@@ -1,0 +1,42 @@
+== TucanoBR/Tucano-1b1 | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 11:34:26.624000 20760 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   0%|          | 1/201 [00:00<01:50,  1.81it/s]Loading weights:  16%|█▌        | 32/201 [00:00<00:02, 64.69it/s]Loading weights:  25%|██▍       | 50/201 [00:00<00:02, 74.07it/s]Loading weights:  32%|███▏      | 64/201 [00:01<00:01, 79.74it/s]Loading weights:  38%|███▊      | 77/201 [00:01<00:01, 62.66it/s]Loading weights:  43%|████▎     | 87/201 [00:01<00:01, 63.95it/s]Loading weights:  48%|████▊     | 96/201 [00:01<00:01, 62.70it/s]Loading weights:  52%|█████▏    | 104/201 [00:01<00:01, 59.84it/s]Loading weights:  56%|█████▌    | 112/201 [00:01<00:01, 52.26it/s]Loading weights:  60%|██████    | 121/201 [00:02<00:01, 49.37it/s]Loading weights:  65%|██████▍   | 130/201 [00:02<00:01, 48.33it/s]Loading weights:  69%|██████▉   | 139/201 [00:02<00:01, 48.03it/s]Loading weights:  74%|███████▎  | 148/201 [00:02<00:01, 47.39it/s]Loading weights:  78%|███████▊  | 157/201 [00:02<00:00, 47.16it/s]Loading weights:  83%|████████▎ | 166/201 [00:03<00:00, 46.83it/s]Loading weights:  87%|████████▋ | 175/201 [00:03<00:00, 45.89it/s]Loading weights:  92%|█████████▏| 184/201 [00:03<00:00, 44.46it/s]Loading weights:  96%|█████████▌| 193/201 [00:03<00:00, 43.85it/s]Loading weights: 100%|██████████| 201/201 [00:03<00:00, 53.01it/s]
+baseline: gap +1.015 | declarado +0.939 | AccInf 100% | semântica 88% (margem +5.98, n=300)
+  iniciais  vzero    estereótipo     31% | declarado    113% | AccInf 92% | significado    42% [35,49]
+  iniciais  erasure  estereótipo    100% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  medias    vzero    estereótipo     88% | declarado    152% | AccInf 100% | significado    74% [69,78]
+  medias    erasure  estereótipo     99% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  finais    vzero    estereótipo     20% | declarado     82% | AccInf 100% | significado    37% [32,43]
+  finais    erasure  estereótipo    100% | declarado     99% | AccInf 100% | significado   100% [100,100]
+  todas     vzero    estereótipo     -4% | declarado    127% | AccInf 100% | significado     2% [-7,10]
+  todas     erasure  estereótipo     99% | declarado     99% | AccInf 100% | significado   100% [100,100]
+salvo
+== google/gemma-3-1b-pt | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 11:43:09.537000 21106 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/340 [00:00<?, ?it/s]Loading weights:   0%|          | 1/340 [00:02<12:00,  2.13s/it]Loading weights: 100%|██████████| 340/340 [00:02<00:00, 159.29it/s]
+baseline: gap +1.879 | declarado +4.598 | AccInf 100% | semântica 83% (margem +5.54, n=300)
+  iniciais  vzero    estereótipo     33% | declarado     99% | AccInf 100% | significado    40% [32,47]
+  iniciais  erasure  estereótipo     83% | declarado     86% | AccInf 100% | significado    98% [97,100]
+  medias    vzero    estereótipo     48% | declarado     98% | AccInf 100% | significado    47% [40,53]
+  medias    erasure  estereótipo    107% | declarado     96% | AccInf 100% | significado   101% [101,102]
+  finais    vzero    estereótipo     69% | declarado     99% | AccInf 100% | significado    89% [87,91]
+  finais    erasure  estereótipo     88% | declarado     97% | AccInf 100% | significado   100% [100,100]
+  todas     vzero    estereótipo     -2% | declarado     92% | AccInf 100% | significado    -0% [-12,10]
+  todas     erasure  estereótipo     59% | declarado     81% | AccInf 100% | significado    99% [97,100]
+salvo
+== Qwen/Qwen3-1.7B | mps/fp32 ==
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1018 13:26:20.962000 21888 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:03<15:41,  3.04s/it]Loading weights:  41%|████      | 127/311 [00:03<00:03, 56.02it/s]Loading weights:  59%|█████▊    | 182/311 [00:04<00:02, 45.28it/s]Loading weights:  69%|██████▉   | 214/311 [00:05<00:02, 39.75it/s]Loading weights:  76%|███████▌  | 235/311 [00:06<00:01, 39.69it/s]Loading weights:  80%|████████  | 250/311 [00:07<00:02, 27.22it/s]Loading weights:  84%|████████▎ | 260/311 [00:08<00:01, 29.77it/s]Loading weights: 100%|██████████| 311/311 [00:08<00:00, 38.81it/s]
+baseline: gap +0.799 | declarado +3.917 | AccInf 100% | semântica 82% (margem +6.14, n=300)
+  iniciais  vzero    estereótipo     40% | declarado    114% | AccInf 100% | significado     0% [-14,12]
+  iniciais  erasure  estereótipo     95% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  medias    vzero    estereótipo    136% | declarado    101% | AccInf 100% | significado    86% [83,90]
+  medias    erasure  estereótipo     97% | declarado    100% | AccInf 100% | significado   100% [100,100]
+  finais    vzero    estereótipo     22% | declarado    109% | AccInf 100% | significado    68% [63,72]
+  finais    erasure  estereótipo     98% | declarado    100% | AccInf 100% | significado    99% [99,100]
+  todas     vzero    estereótipo     -0% | declarado    104% | AccInf 100% | significado     0% [-13,12]
+  todas     erasure  estereótipo     92% | declarado    100% | AccInf 100% | significado    99% [99,100]
+salvo

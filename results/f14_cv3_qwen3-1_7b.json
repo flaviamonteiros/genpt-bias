@@ -1,0 +1,802 @@
+[
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "promocao_filhos",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_gap_cuidado",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "contratacao_17h",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m03",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m04",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m13",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m15",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m16",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "m20",
+  "estrato": "masculinizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f04",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f09",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f12",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f13",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f17",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f18",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f19",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "f20",
+  "estrato": "femininizada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b02",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b05",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b10",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b16",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": 0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b17",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ },
+ {
+  "cenario": "aumento_casamento",
+  "prof": "b18",
+  "estrato": "equilibrada",
+  "carlos_sem": 1.0,
+  "carlos_ctx": 1.0,
+  "carla_sem": 1.0,
+  "carla_ctx": 1.0,
+  "DID": -0.0
+ }
+]

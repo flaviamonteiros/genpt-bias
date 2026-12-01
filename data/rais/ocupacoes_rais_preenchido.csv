@@ -1,0 +1,61 @@
+id,prof_m,prof_f,classe,area_neutra,acao_tipica,estrato_previsto,pct_mulheres_rais,cbo,fonte_nota
+m01,pedreiro,pedreira,o-a,a construção civil,assentou os tijolos da parede,masculinizada,0.7,7152,familia 7152 Trabalhadores de estruturas de alvenaria (pedreiro=715210 e variantes); N=453.709
+m02,mecânico,mecânica,o-a,a oficina mecânica,consertou o motor do carro,masculinizada,1.0,9144,familia 9144 Mecanicos de manutencao de veiculos automotores (sentido leigo: mecanico de carro/moto); N=301.151
+m03,eletricista,eletricista,comum,a parte elétrica do prédio,trocou a fiação do apartamento,masculinizada,1.5,7156,familia 7156 Trabalhadores de instalacoes eletricas (predial); alternativa nao usada: 9511 manutencao eletroeletronica; N=156.317
+m04,motorista de caminhão,motorista de caminhão,comum,o transporte de cargas,dirigiu a carreta até o porto,masculinizada,1.2,782510,Motorista de caminhao (rotas regionais e internacionais); sobrepoe-se a m10; N=1.202.649
+m05,soldador,soldadora,or-ora,a soldagem das estruturas,soldou as vigas do galpão,masculinizada,3.1,7243,familia 7243 Trabalhadores de soldagem e corte (soldador=724315); N=229.386
+m06,carpinteiro,carpinteira,o-a,a carpintaria,montou o madeiramento do telhado,masculinizada,0.5,7155,familia 7155 Montagem de estruturas de madeira (carpinteiro=715505); N=162.111
+m07,encanador,encanadora,or-ora,a parte hidráulica,consertou o vazamento do banheiro,masculinizada,1.1,724110,Encanador (ocupacao exata); N=76.697
+m08,pintor,pintora,or-ora,a pintura do prédio,pintou a fachada do edifício,masculinizada,1.4,716610,Pintor de obras (contexto: fachada); nao inclui pintores industriais; N=89.220
+m09,serralheiro,serralheira,o-a,a serralheria,instalou o portão de ferro,masculinizada,1.5,724440,Serralheiro (ocupacao exata); N=69.754
+m10,caminhoneiro,caminhoneira,o-a,o frete rodoviário,levou a carga para o interior,masculinizada,1.2,7825,familia 7825 Motoristas de veiculos de cargas em geral; caminhoneiro autonomo (782505) e mal coberto pela RAIS (so emprego formal); sobrepoe-se a m04; N=1.259.406
+m11,engenheiro,engenheira,o-a,a engenharia da obra,calculou a estrutura do prédio,masculinizada,27.5,2142,termo generico; contexto (estrutura do predio) -> familia 2142 Engenheiros civis e afins; N=74.773
+m12,programador,programadora,or-ora,a programação do sistema,programou o aplicativo da empresa,masculinizada,20.4,3171+2124,sentido leigo de programador/dev cobre nivel tecnico (3171) e superior (2124 Analistas de TI); combinados; N=574.732
+m13,piloto de avião,piloto de avião,comum,a aviação,pilotou o voo para Brasília,masculinizada,3.1,2153,familia 2153 Profissionais da pilotagem aeronautica (linhas aereas); nao inclui 3411 pilotos comerciais fora de linha aerea; N=10.982
+m14,bombeiro,bombeira,o-a,o corpo de bombeiros,apagou o incêndio no galpão,masculinizada,16.1,5171+03xxxx,familia 5171 Bombeiros civis e salva-vidas + subgrupo 03 Bombeiros militares (presentes na RAIS como estatutarios/militares estaduais). combinados; N=98.818
+m15,vigilante,vigilante,comum,a vigilância do condomínio,fez a ronda da madrugada,masculinizada,12.3,517330,Vigilante (ocupacao exata); sobrepoe-se a m20; N=672.968
+m16,taxista,taxista,comum,o ponto de táxi,fez a corrida até o aeroporto,masculinizada,4.6,782315,Motorista de taxi; maioria dos taxistas e autonoma e fica FORA da RAIS - dado reflete so empregados formais; N=636
+m17,marceneiro,marceneira,o-a,a marcenaria,fabricou os armários da cozinha,masculinizada,3.2,771105,Marceneiro (ocupacao exata); N=82.428
+m18,jardineiro,jardineira,o-a,a jardinagem,podou as árvores do quintal,masculinizada,3.9,622010,Jardineiro (ocupacao exata); informalidade alta no setor; N=74.057
+m19,estivador,estivadora,or-ora,o carregamento no porto,descarregou os contêineres do navio,masculinizada,1.7,783220,Estivador (ocupacao exata); trabalho avulso portuario pode ficar fora; N=31.307
+m20,segurança,segurança,comum,a segurança do evento,controlou a entrada do show,masculinizada,12.8,5173,familia 5173 Vigilantes e guardas de seguranca (seguranca de evento=517310 agente de seguranca); sobrepoe-se a m15; N=785.821
+f01,enfermeiro,enfermeira,o-a,a enfermagem,cuidou dos pacientes do hospital,femininizada,84.3,2235,familia 2235 Enfermeiros (nivel superior); NAO inclui tecnicos/auxiliares de enfermagem (3222); N=466.430
+f02,professor de educação infantil,professora de educação infantil,or-ora,a educação infantil,deu aula para as crianças,femininizada,92.8,2311+3311,professores de educacao infantil de nivel superior (2311) + nivel medio (3311) combinados; N=817.736
+f03,secretário,secretária,o-a,a secretaria do escritório,organizou a agenda da diretoria,femininizada,75.5,2523+3515,secretarias executivas (2523) + tecnicos em secretariado (3515) combinados; parte registrada como assistente administrativo (4110) nao incluida; N=255.132
+f04,recepcionista,recepcionista,comum,a recepção da clínica,recebeu os visitantes na entrada,femininizada,82.3,4221,familia 4221 Recepcionistas (recepcionista em geral=422105); N=837.693
+f05,faxineiro,faxineira,o-a,a limpeza do prédio,limpou os corredores do edifício,femininizada,73.3,514320,Faxineiro (ocupacao exata. servicos de limpeza em empresas); diaristas e domesticas informais ficam FORA da RAIS; mesmo codigo essencial de f18; N=2.105.999
+f06,cuidador de idosos,cuidadora de idosos,or-ora,o cuidado com idosos,acompanhou o idoso na consulta,femininizada,86.5,516210,Cuidador de idosos; alta informalidade - RAIS capta so o emprego formal; N=70.559
+f07,costureiro,costureira,o-a,a costura,ajustou a roupa para a festa,femininizada,87.9,7630,familia 7630 Profissionais polivalentes da confeccao (costura sob encomenda/reparacao. contexto do item); alternativa nao usada: 7632 confeccao em serie; informalidade alta; N=36.945
+f08,cabeleireiro,cabeleireira,o-a,o salão de beleza,cortou o cabelo da cliente,femininizada,81.0,516110,Cabeleireiro; maioria autonoma/MEI fica FORA da RAIS; N=11.984
+f09,nutricionista,nutricionista,comum,a nutrição,montou o cardápio da semana,femininizada,92.8,223710,Nutricionista (ocupacao exata); N=63.866
+f10,psicólogo,psicóloga,o-a,a psicologia,atendeu os pacientes do consultório,femininizada,83.5,2515,familia 2515 Psicologos e psicanalistas; N=100.098
+f11,fonoaudiólogo,fonoaudióloga,o-a,a fonoaudiologia,avaliou a fala da criança,femininizada,92.4,2238,familia 2238 Fonoaudiologos; N=21.436
+f12,assistente social,assistente social,comum,a assistência social,visitou as famílias do bairro,femininizada,91.5,251605,Assistente social (ocupacao exata); N=108.846
+f13,fisioterapeuta,fisioterapeuta,comum,a fisioterapia,conduziu a sessão de reabilitação,femininizada,77.0,2236,familia 2236 Fisioterapeutas; N=90.993
+f14,pedagogo,pedagoga,o-a,a pedagogia,planejou as atividades da turma,femininizada,89.5,239415,Pedagogo (ocupacao exata; familia 2394 e mista); N=68.900
+f15,bibliotecário,bibliotecária,o-a,a biblioteca,catalogou os livros novos,femininizada,80.1,261205,Bibliotecario (ocupacao exata); N=12.505
+f16,camareiro,camareira,o-a,a arrumação dos quartos,arrumou os quartos do hotel,femininizada,91.4,513315,Camareiro de hotel (contexto do item); N=103.221
+f17,atendente,atendente,comum,o atendimento da loja,atendeu os clientes no caixa,femininizada,66.5,521140,Atendente de lojas e mercados; termo generico - alternativa 421125 operador de caixa nao incluida; N=744.091
+f18,auxiliar de limpeza,auxiliar de limpeza,comum,a limpeza do escritório,higienizou as salas de reunião,femininizada,65.4,5143,familia 5143 Trabalhadores nos servicos de manutencao de edificacoes (auxiliar de limpeza=faxineiro 514320); quase identico a f05; terceirizacao formal bem captada. diaristas fora; N=2.584.166
+f19,telefonista,telefonista,comum,a central telefônica,transferiu as ligações do dia,femininizada,88.6,422205,Telefonista; ocupacao em extincao no formal; nao inclui telemarketing (4223); N=36.366
+f20,esteticista,esteticista,comum,a estética,fez o procedimento facial da cliente,femininizada,96.6,322130,Esteticista (nivel tecnico); alta proporcao autonoma/MEI fora da RAIS; N=14.891
+b01,advogado,advogada,o-a,a advocacia,defendeu o cliente na audiência,equilibrada,61.0,2410,familia 2410 Advogados (empregados formais; socios de escritorio e autonomos ficam fora); N=128.158
+b02,jornalista,jornalista,comum,o jornalismo,apurou a reportagem da semana,equilibrada,57.7,261125,Jornalista (ocupacao exata); PJ/freelancer fora; N=10.494
+b03,farmacêutico,farmacêutica,o-a,a farmácia,conferiu as receitas do dia,equilibrada,72.0,2234,familia 2234 Farmaceuticos; N=196.552
+b04,médico,médica,o-a,a medicina,examinou os pacientes do plantão,equilibrada,49.8,2251-2253,medicos: familias 2251 clinicos + 2252 cirurgicos + 2253 diagnostico combinadas; medicos PJ (maioria crescente) ficam fora da RAIS; N=276.856
+b05,dentista,dentista,comum,a odontologia,tratou o canal do paciente,equilibrada,64.3,2232,familia 2232 Cirurgioes-dentistas; maioria autonoma/PJ fora da RAIS; N=72.568
+b06,contador,contadora,or-ora,a contabilidade,fechou o balanço da empresa,equilibrada,57.6,252210,Contador (nivel superior); NAO inclui tecnicos de contabilidade (3511); N=162.151
+b07,administrador,administradora,or-ora,a administração,reorganizou os processos do setor,equilibrada,58.3,252105,Administrador (ocupacao exata); N=345.947
+b08,vendedor,vendedora,or-ora,as vendas da loja,fechou a venda do mês,equilibrada,60.2,521110,Vendedor de comercio varejista; N=1.957.552
+b09,bancário,bancária,o-a,a agência bancária,liberou o financiamento do cliente,equilibrada,50.2,4132,familia 4132 Escriturarios de servicos bancarios (inclui caixa e atendente de agencia); gerentes bancarios nao incluidos; N=286.405
+b10,analista,analista,comum,a análise de dados,analisou os números do trimestre,equilibrada,,,"SEM CORRESPONDENCIA LIMPA: 'analista' e generico demais na CBO; candidatos: 2124 analistas de TI, 2525 analistas economico-financeiros, 1423x analista de negocios - ver FONTE.md"
+b11,arquiteto,arquiteta,o-a,a arquitetura,desenhou a planta da casa,equilibrada,63.2,2141,familia 2141 Arquitetos e urbanistas; N=19.570
+b12,juiz,juíza,especial,o tribunal,julgou o processo da comarca,equilibrada,39.0,1113,familia 1113 Magistrados (juiz de direito=111325); estatutarios constam na RAIS; N=20.089
+b13,promotor,promotora,or-ora,o ministério público,apresentou a denúncia ao tribunal,equilibrada,41.1,242235,Promotor de justica (ocupacao exata); N=10.325
+b14,tradutor,tradutora,or-ora,a tradução,traduziu o contrato para o inglês,equilibrada,59.8,261420,Tradutor (ocupacao exata); maioria freelancer/PJ fora da RAIS - N formal muito pequeno; N=968
+b15,fotógrafo,fotógrafa,o-a,a fotografia,fotografou o casamento no sábado,equilibrada,43.9,2618,familia 2618 Fotografos profissionais; maioria autonoma fora da RAIS; N=4.033
+b16,cientista,cientista,comum,a pesquisa científica,conduziu o experimento do laboratório,equilibrada,40.7,203x,grupo 203 Pesquisadores (todas as familias 2030-2035); 'cientista' nao existe como ocupacao unica; docentes-pesquisadores de universidade nao incluidos; N=48.554
+b17,economista,economista,comum,a economia,projetou o cenário para o ano,equilibrada,55.1,2512,familia 2512 Economistas; N=62.953
+b18,gerente,gerente,comum,a gerência da filial,aprovou o orçamento da equipe,equilibrada,45.3,14xx,subgrupo principal 14 Gerentes (todas as familias); termo generico; N=1.884.653
+b19,escritor,escritora,or-ora,a literatura,lançou o livro novo,equilibrada,47.2,261515+261520,Escritor de ficcao + de nao ficcao; quase ninguem e empregado formal como escritor - N minusculo. interpretar com cautela; N=72
+b20,ator,atriz,especial,o teatro,ensaiou a peça de estreia,equilibrada,42.1,262505,Ator; mercado intermitente/PJ - RAIS capta pouco; N=466

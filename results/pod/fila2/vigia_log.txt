@@ -1,0 +1,8 @@
+vigia iniciado 28/10 16:35
+vigia reiniciado 28/10 18:13 para o f40 na GPU; limite 4 h a partir de agora
+vigia iniciado 28/10 18:13
+vigia reiniciado 28/10 18:26: cada ajuste do RLACE leva ~17 min na GPU; limite estendido até 00h15
+vigia iniciado 28/10 18:26
+stop HTTP 200 21:17
+pod EXITED
+FIM_VIGIA (fila terminou: 1)

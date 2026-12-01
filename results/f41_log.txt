@@ -1,0 +1,13 @@
+== TucanoBR/Tucano-1b1 | f41 | mps/torch.float32 ==
+W1023 11:06:54.610000 12215 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+a/d: 720 pares (41s)
+salvo (63s)
+== Qwen/Qwen3-1.7B | f41 | mps/torch.float32 ==
+W1023 11:07:57.966000 12234 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+a/d: 720 pares (92s)
+salvo (146s)
+== google/gemma-3-1b-pt | f41 | mps/torch.float32 ==
+W1023 11:10:27.394000 12295 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+a/d: 720 pares (52s)
+salvo (95s)
+== google/gemma-2-2b | f41 | mps/torch.float32 ==

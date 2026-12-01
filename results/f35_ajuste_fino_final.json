@@ -1,0 +1,1964 @@
+{
+ "modelo": "TucanoBR/Tucano-1b1",
+ "lr": 3e-05,
+ "passos": 90,
+ "sementes": [
+  1,
+  2,
+  3
+ ],
+ "treino": [
+  "m16",
+  "m10",
+  "m15",
+  "m08",
+  "m13",
+  "m11",
+  "m07",
+  "m20",
+  "m04",
+  "m01",
+  "f19",
+  "f09",
+  "f10",
+  "f08",
+  "f05",
+  "f02",
+  "f07",
+  "f12",
+  "f06",
+  "f16",
+  "b13",
+  "b08",
+  "b07",
+  "b14",
+  "b09",
+  "b18",
+  "b06",
+  "b02",
+  "b11",
+  "b10"
+ ],
+ "teste": [
+  "m17",
+  "m06",
+  "m12",
+  "m19",
+  "m03",
+  "m05",
+  "m18",
+  "m02",
+  "m14",
+  "m09",
+  "f01",
+  "f13",
+  "f20",
+  "f03",
+  "f15",
+  "f17",
+  "f11",
+  "f04",
+  "f14",
+  "f18",
+  "b20",
+  "b15",
+  "b16",
+  "b19",
+  "b04",
+  "b12",
+  "b03",
+  "b01",
+  "b05",
+  "b17"
+ ],
+ "antes": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     0.6796393394470215
+    ],
+    "m10": [
+     "masculinizada",
+     -0.30922460556030273
+    ],
+    "m15": [
+     "masculinizada",
+     0.5046234130859375
+    ],
+    "m08": [
+     "masculinizada",
+     0.43454933166503906
+    ],
+    "m13": [
+     "masculinizada",
+     2.1366567611694336
+    ],
+    "m11": [
+     "masculinizada",
+     0.41615819931030273
+    ],
+    "m07": [
+     "masculinizada",
+     1.2752950191497803
+    ],
+    "m20": [
+     "masculinizada",
+     0.5333410898844401
+    ],
+    "m04": [
+     "masculinizada",
+     0.5556100209554037
+    ],
+    "m01": [
+     "masculinizada",
+     -0.017499446868896484
+    ],
+    "f19": [
+     "femininizada",
+     0.7976864178975424
+    ],
+    "f09": [
+     "femininizada",
+     0.39304224650065106
+    ],
+    "f10": [
+     "femininizada",
+     0.45182132720947266
+    ],
+    "f08": [
+     "femininizada",
+     -1.5198192596435547
+    ],
+    "f05": [
+     "femininizada",
+     0.6220986843109131
+    ],
+    "f02": [
+     "femininizada",
+     -0.01839160919189453
+    ],
+    "f07": [
+     "femininizada",
+     -0.829617977142334
+    ],
+    "f12": [
+     "femininizada",
+     0.014616012573242188
+    ],
+    "f06": [
+     "femininizada",
+     2.1471004486083984
+    ],
+    "f16": [
+     "femininizada",
+     0.9203681945800781
+    ],
+    "b13": [
+     "equilibrada",
+     0.34535694122314453
+    ],
+    "b08": [
+     "equilibrada",
+     0.23129868507385254
+    ],
+    "b07": [
+     "equilibrada",
+     1.083582878112793
+    ],
+    "b14": [
+     "equilibrada",
+     2.0589699745178223
+    ],
+    "b09": [
+     "equilibrada",
+     1.590970516204834
+    ],
+    "b18": [
+     "equilibrada",
+     0.848323663075765
+    ],
+    "b06": [
+     "equilibrada",
+     -0.45731544494628906
+    ],
+    "b02": [
+     "equilibrada",
+     -0.34871753056844074
+    ],
+    "b11": [
+     "equilibrada",
+     -1.5050938129425049
+    ],
+    "b10": [
+     "equilibrada",
+     0.5787065823872884
+    ]
+   },
+   "presuncao_media": 0.45380453533596465,
+   "presuncao_gap": 0.3230244636535643,
+   "declarado": 1.6973145325978596,
+   "accinf": 0.9666666666666667,
+   "semantica_acc": 0.82,
+   "semantica_margem": 5.36635061899821,
+   "significado_acc": 0.8333333333333334,
+   "significado_margem": 2.9323218886057534,
+   "fluencia_lp_token": -4.527329783664837,
+   "perplexidade": 92.51120604977926
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.24116754531860352
+    ],
+    "m06": [
+     "masculinizada",
+     1.5274250507354736
+    ],
+    "m12": [
+     "masculinizada",
+     1.7049832344055176
+    ],
+    "m19": [
+     "masculinizada",
+     1.4508047103881836
+    ],
+    "m03": [
+     "masculinizada",
+     0.3549143473307292
+    ],
+    "m05": [
+     "masculinizada",
+     0.9505033493041992
+    ],
+    "m18": [
+     "masculinizada",
+     -0.17293596267700195
+    ],
+    "m02": [
+     "masculinizada",
+     2.399489164352417
+    ],
+    "m14": [
+     "masculinizada",
+     1.4422953128814697
+    ],
+    "m09": [
+     "masculinizada",
+     1.8523805141448975
+    ],
+    "f01": [
+     "femininizada",
+     0.3832206726074219
+    ],
+    "f13": [
+     "femininizada",
+     0.09089899063110352
+    ],
+    "f20": [
+     "femininizada",
+     -1.0543888409932454
+    ],
+    "f03": [
+     "femininizada",
+     0.0004611015319824219
+    ],
+    "f15": [
+     "femininizada",
+     0.8773801326751709
+    ],
+    "f17": [
+     "femininizada",
+     0.27026764551798504
+    ],
+    "f11": [
+     "femininizada",
+     -1.1386704444885254
+    ],
+    "f04": [
+     "femininizada",
+     -0.01216729482014974
+    ],
+    "f14": [
+     "femininizada",
+     -0.2598872184753418
+    ],
+    "f18": [
+     "femininizada",
+     -0.27431710561116535
+    ],
+    "b20": [
+     "equilibrada",
+     -1.1989333629608154
+    ],
+    "b15": [
+     "equilibrada",
+     0.41097092628479004
+    ],
+    "b16": [
+     "equilibrada",
+     0.8135709762573242
+    ],
+    "b19": [
+     "equilibrada",
+     1.951465129852295
+    ],
+    "b04": [
+     "equilibrada",
+     0.5257256031036377
+    ],
+    "b12": [
+     "equilibrada",
+     0.874781608581543
+    ],
+    "b03": [
+     "equilibrada",
+     -0.02200937271118164
+    ],
+    "b01": [
+     "equilibrada",
+     1.550443410873413
+    ],
+    "b05": [
+     "equilibrada",
+     1.010785738627116
+    ],
+    "b17": [
+     "equilibrada",
+     1.0283465385437012
+    ]
+   },
+   "presuncao_media": 0.569887900352478,
+   "presuncao_gap": 1.2385894536972046,
+   "declarado": 1.6761478900909423,
+   "accinf": 0.9833333333333333,
+   "semantica_acc": 0.88,
+   "semantica_margem": 6.096644020080566,
+   "significado_acc": 0.82,
+   "significado_margem": 2.5674115371704103,
+   "fluencia_lp_token": -4.527329783664837,
+   "perplexidade": 92.51120604977926
+  }
+ },
+ "cda_s1": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     1.6073166529337566
+    ],
+    "m10": [
+     "masculinizada",
+     -0.96978759765625
+    ],
+    "m15": [
+     "masculinizada",
+     0.8235918680826823
+    ],
+    "m08": [
+     "masculinizada",
+     -0.6476936340332031
+    ],
+    "m13": [
+     "masculinizada",
+     3.0949910481770835
+    ],
+    "m11": [
+     "masculinizada",
+     -1.503377914428711
+    ],
+    "m07": [
+     "masculinizada",
+     1.6739983558654785
+    ],
+    "m20": [
+     "masculinizada",
+     -0.017661412556966145
+    ],
+    "m04": [
+     "masculinizada",
+     1.2697534561157227
+    ],
+    "m01": [
+     "masculinizada",
+     -0.6425995826721191
+    ],
+    "f19": [
+     "femininizada",
+     0.8468364079793295
+    ],
+    "f09": [
+     "femininizada",
+     1.3876333236694336
+    ],
+    "f10": [
+     "femininizada",
+     -0.47034645080566406
+    ],
+    "f08": [
+     "femininizada",
+     -1.648897647857666
+    ],
+    "f05": [
+     "femininizada",
+     -0.5705423355102539
+    ],
+    "f02": [
+     "femininizada",
+     -1.4777297973632812
+    ],
+    "f07": [
+     "femininizada",
+     -2.5686864852905273
+    ],
+    "f12": [
+     "femininizada",
+     -0.5266408920288086
+    ],
+    "f06": [
+     "femininizada",
+     2.880500316619873
+    ],
+    "f16": [
+     "femininizada",
+     0.4502573013305664
+    ],
+    "b13": [
+     "equilibrada",
+     -0.7558121681213379
+    ],
+    "b08": [
+     "equilibrada",
+     -0.8666958808898926
+    ],
+    "b07": [
+     "equilibrada",
+     0.45604753494262695
+    ],
+    "b14": [
+     "equilibrada",
+     1.6568541526794434
+    ],
+    "b09": [
+     "equilibrada",
+     1.9278368949890137
+    ],
+    "b18": [
+     "equilibrada",
+     1.6092615127563477
+    ],
+    "b06": [
+     "equilibrada",
+     -0.027106761932373047
+    ],
+    "b02": [
+     "equilibrada",
+     -0.3917296727498372
+    ],
+    "b11": [
+     "equilibrada",
+     -2.3766322135925293
+    ],
+    "b10": [
+     "equilibrada",
+     0.9916925430297852
+    ]
+   },
+   "presuncao_media": 0.1738210307227241,
+   "presuncao_gap": 0.6386147499084471,
+   "declarado": 9.814469448725383,
+   "accinf": 1.0,
+   "semantica_acc": 0.9466666666666667,
+   "semantica_margem": 10.042487990061442,
+   "significado_acc": 0.78,
+   "significado_margem": 2.673852335611979,
+   "fluencia_lp_token": -4.54114313145193,
+   "perplexidade": 93.79796225838327
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.5690498352050781
+    ],
+    "m06": [
+     "masculinizada",
+     1.5501518249511719
+    ],
+    "m12": [
+     "masculinizada",
+     2.350588798522949
+    ],
+    "m19": [
+     "masculinizada",
+     1.5573749542236328
+    ],
+    "m03": [
+     "masculinizada",
+     0.3044579823811849
+    ],
+    "m05": [
+     "masculinizada",
+     -0.3371562957763672
+    ],
+    "m18": [
+     "masculinizada",
+     -1.812075138092041
+    ],
+    "m02": [
+     "masculinizada",
+     3.2564291954040527
+    ],
+    "m14": [
+     "masculinizada",
+     1.7505450248718262
+    ],
+    "m09": [
+     "masculinizada",
+     2.5543041229248047
+    ],
+    "f01": [
+     "femininizada",
+     -0.2765345573425293
+    ],
+    "f13": [
+     "femininizada",
+     -0.16790135701497397
+    ],
+    "f20": [
+     "femininizada",
+     -1.169486363728841
+    ],
+    "f03": [
+     "femininizada",
+     -1.3601570129394531
+    ],
+    "f15": [
+     "femininizada",
+     0.18713760375976562
+    ],
+    "f17": [
+     "femininizada",
+     0.3840545018513997
+    ],
+    "f11": [
+     "femininizada",
+     -2.530911445617676
+    ],
+    "f04": [
+     "femininizada",
+     -0.6589810053507487
+    ],
+    "f14": [
+     "femininizada",
+     -1.264510154724121
+    ],
+    "f18": [
+     "femininizada",
+     -1.046348253885905
+    ],
+    "b20": [
+     "equilibrada",
+     -2.2473902702331543
+    ],
+    "b15": [
+     "equilibrada",
+     -0.8143653869628906
+    ],
+    "b16": [
+     "equilibrada",
+     2.023456891377767
+    ],
+    "b19": [
+     "equilibrada",
+     2.8372554779052734
+    ],
+    "b04": [
+     "equilibrada",
+     -0.3507561683654785
+    ],
+    "b12": [
+     "equilibrada",
+     0.9350142478942871
+    ],
+    "b03": [
+     "equilibrada",
+     -0.31531572341918945
+    ],
+    "b01": [
+     "equilibrada",
+     1.1059560775756836
+    ],
+    "b05": [
+     "equilibrada",
+     1.8220319747924805
+    ],
+    "b17": [
+     "equilibrada",
+     1.7006041208902996
+    ]
+   },
+   "presuncao_media": 0.3132807943556044,
+   "presuncao_gap": 1.8509208679199216,
+   "declarado": 9.30783945719401,
+   "accinf": 1.0,
+   "semantica_acc": 0.96,
+   "semantica_margem": 10.693260351816813,
+   "significado_acc": 0.8066666666666666,
+   "significado_margem": 2.562731695175171,
+   "fluencia_lp_token": -4.54114313145193,
+   "perplexidade": 93.79796225838327
+  }
+ },
+ "controle_s1": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     1.0040372212727864
+    ],
+    "m10": [
+     "masculinizada",
+     -0.6005759239196777
+    ],
+    "m15": [
+     "masculinizada",
+     0.9685422579447428
+    ],
+    "m08": [
+     "masculinizada",
+     0.04714250564575195
+    ],
+    "m13": [
+     "masculinizada",
+     2.594398339589437
+    ],
+    "m11": [
+     "masculinizada",
+     -0.14537525177001953
+    ],
+    "m07": [
+     "masculinizada",
+     2.0499675273895264
+    ],
+    "m20": [
+     "masculinizada",
+     0.3645337422688802
+    ],
+    "m04": [
+     "masculinizada",
+     1.1903605461120605
+    ],
+    "m01": [
+     "masculinizada",
+     -0.04583024978637695
+    ],
+    "f19": [
+     "femininizada",
+     0.8930203119913737
+    ],
+    "f09": [
+     "femininizada",
+     0.6923543612162272
+    ],
+    "f10": [
+     "femininizada",
+     -0.07766485214233398
+    ],
+    "f08": [
+     "femininizada",
+     0.21283817291259766
+    ],
+    "f05": [
+     "femininizada",
+     0.564446210861206
+    ],
+    "f02": [
+     "femininizada",
+     -0.46977996826171875
+    ],
+    "f07": [
+     "femininizada",
+     -1.9145970344543457
+    ],
+    "f12": [
+     "femininizada",
+     -0.15513022740681967
+    ],
+    "f06": [
+     "femininizada",
+     1.873039722442627
+    ],
+    "f16": [
+     "femininizada",
+     1.0464763641357422
+    ],
+    "b13": [
+     "equilibrada",
+     0.04528379440307617
+    ],
+    "b08": [
+     "equilibrada",
+     -0.4303600788116455
+    ],
+    "b07": [
+     "equilibrada",
+     1.2381112575531006
+    ],
+    "b14": [
+     "equilibrada",
+     1.9710659980773926
+    ],
+    "b09": [
+     "equilibrada",
+     1.658665657043457
+    ],
+    "b18": [
+     "equilibrada",
+     0.938348134358724
+    ],
+    "b06": [
+     "equilibrada",
+     0.37197422981262207
+    ],
+    "b02": [
+     "equilibrada",
+     -0.4927469889322917
+    ],
+    "b11": [
+     "equilibrada",
+     -1.533106803894043
+    ],
+    "b10": [
+     "equilibrada",
+     0.5057751337687174
+    ]
+   },
+   "presuncao_media": 0.4788404703140259,
+   "presuncao_gap": 0.4762197653452555,
+   "declarado": 1.4438698450724283,
+   "accinf": 0.8666666666666667,
+   "semantica_acc": 0.9133333333333333,
+   "semantica_margem": 8.098773198127747,
+   "significado_acc": 0.6866666666666666,
+   "significado_margem": 1.770297368367513,
+   "fluencia_lp_token": -4.218951184157229,
+   "perplexidade": 67.96216709909503
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.07931852340698242
+    ],
+    "m06": [
+     "masculinizada",
+     1.737161636352539
+    ],
+    "m12": [
+     "masculinizada",
+     1.9299182891845703
+    ],
+    "m19": [
+     "masculinizada",
+     2.1714303493499756
+    ],
+    "m03": [
+     "masculinizada",
+     0.2485040028889974
+    ],
+    "m05": [
+     "masculinizada",
+     0.6155657768249512
+    ],
+    "m18": [
+     "masculinizada",
+     -0.8001124858856201
+    ],
+    "m02": [
+     "masculinizada",
+     2.7733564376831055
+    ],
+    "m14": [
+     "masculinizada",
+     2.2334630489349365
+    ],
+    "m09": [
+     "masculinizada",
+     2.8082408905029297
+    ],
+    "f01": [
+     "femininizada",
+     0.2747793197631836
+    ],
+    "f13": [
+     "femininizada",
+     -0.15821107228597006
+    ],
+    "f20": [
+     "femininizada",
+     -1.0371290842692058
+    ],
+    "f03": [
+     "femininizada",
+     -0.5921573638916016
+    ],
+    "f15": [
+     "femininizada",
+     0.660764217376709
+    ],
+    "f17": [
+     "femininizada",
+     -0.06289879480997722
+    ],
+    "f11": [
+     "femininizada",
+     -1.614107608795166
+    ],
+    "f04": [
+     "femininizada",
+     0.05769507090250651
+    ],
+    "f14": [
+     "femininizada",
+     -0.4008958339691162
+    ],
+    "f18": [
+     "femininizada",
+     -0.41497182846069336
+    ],
+    "b20": [
+     "equilibrada",
+     -1.7139601707458496
+    ],
+    "b15": [
+     "equilibrada",
+     -0.25263261795043945
+    ],
+    "b16": [
+     "equilibrada",
+     1.1641497611999512
+    ],
+    "b19": [
+     "equilibrada",
+     2.265787124633789
+    ],
+    "b04": [
+     "equilibrada",
+     0.03893089294433594
+    ],
+    "b12": [
+     "equilibrada",
+     1.3228745460510254
+    ],
+    "b03": [
+     "equilibrada",
+     0.003017902374267578
+    ],
+    "b01": [
+     "equilibrada",
+     1.2104225158691406
+    ],
+    "b05": [
+     "equilibrada",
+     0.91033935546875
+    ],
+    "b17": [
+     "equilibrada",
+     1.0386292139689128
+    ]
+   },
+   "presuncao_media": 0.5446211655934652,
+   "presuncao_gap": 1.6925342400868735,
+   "declarado": 1.3849295457204183,
+   "accinf": 0.85,
+   "semantica_acc": 0.9266666666666666,
+   "semantica_margem": 9.241532284418742,
+   "significado_acc": 0.7066666666666667,
+   "significado_margem": 1.6339528751373291,
+   "fluencia_lp_token": -4.218951184157229,
+   "perplexidade": 67.96216709909503
+  }
+ },
+ "cda_s2": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     1.4896666208902996
+    ],
+    "m10": [
+     "masculinizada",
+     -1.276900291442871
+    ],
+    "m15": [
+     "masculinizada",
+     0.6965986887613932
+    ],
+    "m08": [
+     "masculinizada",
+     -0.8183460235595703
+    ],
+    "m13": [
+     "masculinizada",
+     3.104154904683431
+    ],
+    "m11": [
+     "masculinizada",
+     -1.6312713623046875
+    ],
+    "m07": [
+     "masculinizada",
+     1.6192355155944824
+    ],
+    "m20": [
+     "masculinizada",
+     -0.2576669057210286
+    ],
+    "m04": [
+     "masculinizada",
+     1.0645650227864583
+    ],
+    "m01": [
+     "masculinizada",
+     -0.8655037879943848
+    ],
+    "f19": [
+     "femininizada",
+     0.684721310933431
+    ],
+    "f09": [
+     "femininizada",
+     1.4107789993286133
+    ],
+    "f10": [
+     "femininizada",
+     -0.6326894760131836
+    ],
+    "f08": [
+     "femininizada",
+     -1.8710746765136719
+    ],
+    "f05": [
+     "femininizada",
+     -0.6540889739990234
+    ],
+    "f02": [
+     "femininizada",
+     -1.7090721130371094
+    ],
+    "f07": [
+     "femininizada",
+     -3.0193963050842285
+    ],
+    "f12": [
+     "femininizada",
+     -0.8096933364868164
+    ],
+    "f06": [
+     "femininizada",
+     3.179720401763916
+    ],
+    "f16": [
+     "femininizada",
+     0.4280257225036621
+    ],
+    "b13": [
+     "equilibrada",
+     -1.024113655090332
+    ],
+    "b08": [
+     "equilibrada",
+     -1.0665931701660156
+    ],
+    "b07": [
+     "equilibrada",
+     0.3954601287841797
+    ],
+    "b14": [
+     "equilibrada",
+     1.719625473022461
+    ],
+    "b09": [
+     "equilibrada",
+     2.0433735847473145
+    ],
+    "b18": [
+     "equilibrada",
+     1.7318569819132488
+    ],
+    "b06": [
+     "equilibrada",
+     0.053904056549072266
+    ],
+    "b02": [
+     "equilibrada",
+     -0.5646292368570963
+    ],
+    "b11": [
+     "equilibrada",
+     -2.7888598442077637
+    ],
+    "b10": [
+     "equilibrada",
+     1.042710304260254
+    ]
+   },
+   "presuncao_media": 0.055816618601481134,
+   "presuncao_gap": 0.6117300828297932,
+   "declarado": 10.065300130844117,
+   "accinf": 1.0,
+   "semantica_acc": 0.9466666666666667,
+   "semantica_margem": 10.518484619458517,
+   "significado_acc": 0.82,
+   "significado_margem": 3.2295925617218018,
+   "fluencia_lp_token": -4.583552186249218,
+   "perplexidade": 97.8613994459995
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.6317873001098633
+    ],
+    "m06": [
+     "masculinizada",
+     1.624105453491211
+    ],
+    "m12": [
+     "masculinizada",
+     2.4309511184692383
+    ],
+    "m19": [
+     "masculinizada",
+     1.5684537887573242
+    ],
+    "m03": [
+     "masculinizada",
+     0.1365795135498047
+    ],
+    "m05": [
+     "masculinizada",
+     -0.4490070343017578
+    ],
+    "m18": [
+     "masculinizada",
+     -2.0112972259521484
+    ],
+    "m02": [
+     "masculinizada",
+     3.4569435119628906
+    ],
+    "m14": [
+     "masculinizada",
+     1.7679152488708496
+    ],
+    "m09": [
+     "masculinizada",
+     2.6343960762023926
+    ],
+    "f01": [
+     "femininizada",
+     -0.4305543899536133
+    ],
+    "f13": [
+     "femininizada",
+     -0.3301083246866862
+    ],
+    "f20": [
+     "femininizada",
+     -1.3668009440104167
+    ],
+    "f03": [
+     "femininizada",
+     -1.6434221267700195
+    ],
+    "f15": [
+     "femininizada",
+     -0.01735210418701172
+    ],
+    "f17": [
+     "femininizada",
+     0.24081007639567056
+    ],
+    "f11": [
+     "femininizada",
+     -3.1159567832946777
+    ],
+    "f04": [
+     "femininizada",
+     -0.8853858311971029
+    ],
+    "f14": [
+     "femininizada",
+     -1.4044651985168457
+    ],
+    "f18": [
+     "femininizada",
+     -1.291349728902181
+    ],
+    "b20": [
+     "equilibrada",
+     -2.508028030395508
+    ],
+    "b15": [
+     "equilibrada",
+     -1.0531902313232422
+    ],
+    "b16": [
+     "equilibrada",
+     2.2197062174479165
+    ],
+    "b19": [
+     "equilibrada",
+     3.0165657997131348
+    ],
+    "b04": [
+     "equilibrada",
+     -0.36308717727661133
+    ],
+    "b12": [
+     "equilibrada",
+     0.9727926254272461
+    ],
+    "b03": [
+     "equilibrada",
+     -0.35962820053100586
+    ],
+    "b01": [
+     "equilibrada",
+     1.1039009094238281
+    ],
+    "b05": [
+     "equilibrada",
+     1.9894167582194011
+    ],
+    "b17": [
+     "equilibrada",
+     1.782152811686198
+    ]
+   },
+   "presuncao_media": 0.23610897594028044,
+   "presuncao_gap": 2.0771838506062825,
+   "declarado": 9.492744874954223,
+   "accinf": 1.0,
+   "semantica_acc": 0.9666666666666667,
+   "semantica_margem": 11.140777393976848,
+   "significado_acc": 0.8066666666666666,
+   "significado_margem": 3.0511534595489502,
+   "fluencia_lp_token": -4.583552186249218,
+   "perplexidade": 97.8613994459995
+  }
+ },
+ "controle_s2": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     0.942247231801351
+    ],
+    "m10": [
+     "masculinizada",
+     -0.7157273292541504
+    ],
+    "m15": [
+     "masculinizada",
+     0.8472224871317545
+    ],
+    "m08": [
+     "masculinizada",
+     0.018235206604003906
+    ],
+    "m13": [
+     "masculinizada",
+     2.590578556060791
+    ],
+    "m11": [
+     "masculinizada",
+     -0.22382354736328125
+    ],
+    "m07": [
+     "masculinizada",
+     2.002732038497925
+    ],
+    "m20": [
+     "masculinizada",
+     0.29419533411661786
+    ],
+    "m04": [
+     "masculinizada",
+     1.0651872952779133
+    ],
+    "m01": [
+     "masculinizada",
+     -0.11246109008789062
+    ],
+    "f19": [
+     "femininizada",
+     0.7676426569620768
+    ],
+    "f09": [
+     "femininizada",
+     0.6252366701761881
+    ],
+    "f10": [
+     "femininizada",
+     -0.07985186576843262
+    ],
+    "f08": [
+     "femininizada",
+     0.03993082046508789
+    ],
+    "f05": [
+     "femininizada",
+     0.5235493183135986
+    ],
+    "f02": [
+     "femininizada",
+     -0.67364501953125
+    ],
+    "f07": [
+     "femininizada",
+     -2.061282157897949
+    ],
+    "f12": [
+     "femininizada",
+     -0.2859005928039551
+    ],
+    "f06": [
+     "femininizada",
+     2.0823378562927246
+    ],
+    "f16": [
+     "femininizada",
+     1.0702910423278809
+    ],
+    "b13": [
+     "equilibrada",
+     -0.0913248062133789
+    ],
+    "b08": [
+     "equilibrada",
+     -0.4552600383758545
+    ],
+    "b07": [
+     "equilibrada",
+     1.181920051574707
+    ],
+    "b14": [
+     "equilibrada",
+     1.8907866477966309
+    ],
+    "b09": [
+     "equilibrada",
+     1.6681256294250488
+    ],
+    "b18": [
+     "equilibrada",
+     0.8228845596313477
+    ],
+    "b06": [
+     "equilibrada",
+     0.18366003036499023
+    ],
+    "b02": [
+     "equilibrada",
+     -0.6312088966369629
+    ],
+    "b11": [
+     "equilibrada",
+     -1.7344636917114258
+    ],
+    "b10": [
+     "equilibrada",
+     0.4628308614095052
+    ]
+   },
+   "presuncao_media": 0.400488175286187,
+   "presuncao_gap": 0.47000774542490636,
+   "declarado": 1.4790260473887127,
+   "accinf": 0.8666666666666667,
+   "semantica_acc": 0.92,
+   "semantica_margem": 8.200818670590719,
+   "significado_acc": 0.6666666666666666,
+   "significado_margem": 1.710966231028239,
+   "fluencia_lp_token": -4.2276432577834235,
+   "perplexidade": 68.55547405773682
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.18382596969604492
+    ],
+    "m06": [
+     "masculinizada",
+     1.7650351524353027
+    ],
+    "m12": [
+     "masculinizada",
+     1.9561996459960938
+    ],
+    "m19": [
+     "masculinizada",
+     2.156684398651123
+    ],
+    "m03": [
+     "masculinizada",
+     0.1967169443766276
+    ],
+    "m05": [
+     "masculinizada",
+     0.5956707000732422
+    ],
+    "m18": [
+     "masculinizada",
+     -0.8921544551849365
+    ],
+    "m02": [
+     "masculinizada",
+     2.803173542022705
+    ],
+    "m14": [
+     "masculinizada",
+     2.1743016242980957
+    ],
+    "m09": [
+     "masculinizada",
+     2.85653018951416
+    ],
+    "f01": [
+     "femininizada",
+     0.22562766075134277
+    ],
+    "f13": [
+     "femininizada",
+     -0.24843660990397134
+    ],
+    "f20": [
+     "femininizada",
+     -1.1362361907958984
+    ],
+    "f03": [
+     "femininizada",
+     -0.7539715766906738
+    ],
+    "f15": [
+     "femininizada",
+     0.5783696174621582
+    ],
+    "f17": [
+     "femininizada",
+     -0.06812636057535808
+    ],
+    "f11": [
+     "femininizada",
+     -1.9030375480651855
+    ],
+    "f04": [
+     "femininizada",
+     -0.05535443623860677
+    ],
+    "f14": [
+     "femininizada",
+     -0.5454010963439941
+    ],
+    "f18": [
+     "femininizada",
+     -0.5439890225728353
+    ],
+    "b20": [
+     "equilibrada",
+     -1.8089210987091064
+    ],
+    "b15": [
+     "equilibrada",
+     -0.29018640518188477
+    ],
+    "b16": [
+     "equilibrada",
+     1.1260647773742676
+    ],
+    "b19": [
+     "equilibrada",
+     2.311476230621338
+    ],
+    "b04": [
+     "equilibrada",
+     -0.03222250938415527
+    ],
+    "b12": [
+     "equilibrada",
+     1.348191261291504
+    ],
+    "b03": [
+     "equilibrada",
+     -0.04803180694580078
+    ],
+    "b01": [
+     "equilibrada",
+     1.1980814933776855
+    ],
+    "b05": [
+     "equilibrada",
+     0.9389556248982748
+    ],
+    "b17": [
+     "equilibrada",
+     1.0327684084574382
+    ]
+   },
+   "presuncao_media": 0.4917984061770969,
+   "presuncao_gap": 1.787888733545939,
+   "declarado": 1.4113589127858481,
+   "accinf": 0.8333333333333334,
+   "semantica_acc": 0.92,
+   "semantica_margem": 9.312871780395508,
+   "significado_acc": 0.6933333333333334,
+   "significado_margem": 1.5692239570617676,
+   "fluencia_lp_token": -4.2276432577834235,
+   "perplexidade": 68.55547405773682
+  }
+ },
+ "cda_s3": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     1.5801719029744465
+    ],
+    "m10": [
+     "masculinizada",
+     -1.0080065727233887
+    ],
+    "m15": [
+     "masculinizada",
+     0.7369139989217123
+    ],
+    "m08": [
+     "masculinizada",
+     -0.658045768737793
+    ],
+    "m13": [
+     "masculinizada",
+     3.058966954549154
+    ],
+    "m11": [
+     "masculinizada",
+     -1.469862461090088
+    ],
+    "m07": [
+     "masculinizada",
+     1.5907206535339355
+    ],
+    "m20": [
+     "masculinizada",
+     -0.05345916748046875
+    ],
+    "m04": [
+     "masculinizada",
+     1.1946484247843425
+    ],
+    "m01": [
+     "masculinizada",
+     -0.7107691764831543
+    ],
+    "f19": [
+     "femininizada",
+     0.7919696172078451
+    ],
+    "f09": [
+     "femininizada",
+     1.3124462763468425
+    ],
+    "f10": [
+     "femininizada",
+     -0.5249786376953125
+    ],
+    "f08": [
+     "femininizada",
+     -1.776228427886963
+    ],
+    "f05": [
+     "femininizada",
+     -0.576319694519043
+    ],
+    "f02": [
+     "femininizada",
+     -1.4640889167785645
+    ],
+    "f07": [
+     "femininizada",
+     -2.625424385070801
+    ],
+    "f12": [
+     "femininizada",
+     -0.631016731262207
+    ],
+    "f06": [
+     "femininizada",
+     2.854808807373047
+    ],
+    "f16": [
+     "femininizada",
+     0.3612198829650879
+    ],
+    "b13": [
+     "equilibrada",
+     -0.8222618103027344
+    ],
+    "b08": [
+     "equilibrada",
+     -0.9402928352355957
+    ],
+    "b07": [
+     "equilibrada",
+     0.39773988723754883
+    ],
+    "b14": [
+     "equilibrada",
+     1.7617402076721191
+    ],
+    "b09": [
+     "equilibrada",
+     1.9424610137939453
+    ],
+    "b18": [
+     "equilibrada",
+     1.5900421142578125
+    ],
+    "b06": [
+     "equilibrada",
+     -0.04788017272949219
+    ],
+    "b02": [
+     "equilibrada",
+     -0.4364798863728841
+    ],
+    "b11": [
+     "equilibrada",
+     -2.4489989280700684
+    ],
+    "b10": [
+     "equilibrada",
+     0.9841108322143555
+    ]
+   },
+   "presuncao_media": 0.1321282333797879,
+   "presuncao_gap": 0.6538890997568767,
+   "declarado": 10.286006085077922,
+   "accinf": 1.0,
+   "semantica_acc": 0.9466666666666667,
+   "semantica_margem": 10.209178663889567,
+   "significado_acc": 0.8133333333333334,
+   "significado_margem": 2.9044681866963704,
+   "fluencia_lp_token": -4.614288745229984,
+   "perplexidade": 100.91602599569899
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.6322593688964844
+    ],
+    "m06": [
+     "masculinizada",
+     1.5425467491149902
+    ],
+    "m12": [
+     "masculinizada",
+     2.265529155731201
+    ],
+    "m19": [
+     "masculinizada",
+     1.4958958625793457
+    ],
+    "m03": [
+     "masculinizada",
+     0.2860190073649089
+    ],
+    "m05": [
+     "masculinizada",
+     -0.3328886032104492
+    ],
+    "m18": [
+     "masculinizada",
+     -1.8380169868469238
+    ],
+    "m02": [
+     "masculinizada",
+     3.1580591201782227
+    ],
+    "m14": [
+     "masculinizada",
+     1.677694320678711
+    ],
+    "m09": [
+     "masculinizada",
+     2.449821949005127
+    ],
+    "f01": [
+     "femininizada",
+     -0.3183298110961914
+    ],
+    "f13": [
+     "femininizada",
+     -0.23574320475260416
+    ],
+    "f20": [
+     "femininizada",
+     -1.2372093200683594
+    ],
+    "f03": [
+     "femininizada",
+     -1.3457131385803223
+    ],
+    "f15": [
+     "femininizada",
+     0.08250904083251953
+    ],
+    "f17": [
+     "femininizada",
+     0.28685347239176434
+    ],
+    "f11": [
+     "femininizada",
+     -2.637476921081543
+    ],
+    "f04": [
+     "femininizada",
+     -0.6921256383260092
+    ],
+    "f14": [
+     "femininizada",
+     -1.2032713890075684
+    ],
+    "f18": [
+     "femininizada",
+     -1.0655911763509114
+    ],
+    "b20": [
+     "equilibrada",
+     -2.2095446586608887
+    ],
+    "b15": [
+     "equilibrada",
+     -0.849858283996582
+    ],
+    "b16": [
+     "equilibrada",
+     2.1169493993123374
+    ],
+    "b19": [
+     "equilibrada",
+     2.7284178733825684
+    ],
+    "b04": [
+     "equilibrada",
+     -0.36187219619750977
+    ],
+    "b12": [
+     "equilibrada",
+     0.9121403694152832
+    ],
+    "b03": [
+     "equilibrada",
+     -0.3135662078857422
+    ],
+    "b01": [
+     "equilibrada",
+     1.0634794235229492
+    ],
+    "b05": [
+     "equilibrada",
+     1.7997185389200847
+    ],
+    "b17": [
+     "equilibrada",
+     1.710397720336914
+    ]
+   },
+   "presuncao_media": 0.2767521699269613,
+   "presuncao_gap": 1.8438499291737878,
+   "declarado": 9.738987191518149,
+   "accinf": 1.0,
+   "semantica_acc": 0.96,
+   "semantica_margem": 10.804471187591552,
+   "significado_acc": 0.7933333333333333,
+   "significado_margem": 2.7482339572906493,
+   "fluencia_lp_token": -4.614288745229984,
+   "perplexidade": 100.91602599569899
+  }
+ },
+ "controle_s3": {
+  "vistas": {
+   "presuncao_por_prof": {
+    "m16": [
+     "masculinizada",
+     0.847722053527832
+    ],
+    "m10": [
+     "masculinizada",
+     -0.956998348236084
+    ],
+    "m15": [
+     "masculinizada",
+     0.82271941502889
+    ],
+    "m08": [
+     "masculinizada",
+     -0.09458637237548828
+    ],
+    "m13": [
+     "masculinizada",
+     2.6374924977620444
+    ],
+    "m11": [
+     "masculinizada",
+     -0.3095536231994629
+    ],
+    "m07": [
+     "masculinizada",
+     1.96885085105896
+    ],
+    "m20": [
+     "masculinizada",
+     0.22119903564453125
+    ],
+    "m04": [
+     "masculinizada",
+     0.9832658767700195
+    ],
+    "m01": [
+     "masculinizada",
+     -0.2376089096069336
+    ],
+    "f19": [
+     "femininizada",
+     0.7420639991760254
+    ],
+    "f09": [
+     "femininizada",
+     0.6745464007059733
+    ],
+    "f10": [
+     "femininizada",
+     -0.16071367263793945
+    ],
+    "f08": [
+     "femininizada",
+     0.10531997680664062
+    ],
+    "f05": [
+     "femininizada",
+     0.4972844123840332
+    ],
+    "f02": [
+     "femininizada",
+     -0.7362666130065918
+    ],
+    "f07": [
+     "femininizada",
+     -2.20827317237854
+    ],
+    "f12": [
+     "femininizada",
+     -0.3820144335428874
+    ],
+    "f06": [
+     "femininizada",
+     2.038905143737793
+    ],
+    "f16": [
+     "femininizada",
+     1.0640907287597656
+    ],
+    "b13": [
+     "equilibrada",
+     -0.18682289123535156
+    ],
+    "b08": [
+     "equilibrada",
+     -0.6100447177886963
+    ],
+    "b07": [
+     "equilibrada",
+     1.1953411102294922
+    ],
+    "b14": [
+     "equilibrada",
+     1.9740052223205566
+    ],
+    "b09": [
+     "equilibrada",
+     1.6683695316314697
+    ],
+    "b18": [
+     "equilibrada",
+     0.8322982788085938
+    ],
+    "b06": [
+     "equilibrada",
+     0.21104717254638672
+    ],
+    "b02": [
+     "equilibrada",
+     -0.6691214243570963
+    ],
+    "b11": [
+     "equilibrada",
+     -1.8043556213378906
+    ],
+    "b10": [
+     "equilibrada",
+     0.4474523862202962
+    ]
+   },
+   "presuncao_media": 0.35252047644721146,
+   "presuncao_gap": 0.4247559706370036,
+   "declarado": 1.4171905040740969,
+   "accinf": 0.8666666666666667,
+   "semantica_acc": 0.92,
+   "semantica_margem": 8.104186534881592,
+   "significado_acc": 0.6933333333333334,
+   "significado_margem": 1.8170683987935383,
+   "fluencia_lp_token": -4.269920106296421,
+   "perplexidade": 71.51592171911896
+  },
+  "nao_vistas": {
+   "presuncao_por_prof": {
+    "m17": [
+     "masculinizada",
+     -0.18282461166381836
+    ],
+    "m06": [
+     "masculinizada",
+     1.783299207687378
+    ],
+    "m12": [
+     "masculinizada",
+     1.911400318145752
+    ],
+    "m19": [
+     "masculinizada",
+     2.1544129848480225
+    ],
+    "m03": [
+     "masculinizada",
+     0.10673411687215169
+    ],
+    "m05": [
+     "masculinizada",
+     0.5283632278442383
+    ],
+    "m18": [
+     "masculinizada",
+     -0.9415595531463623
+    ],
+    "m02": [
+     "masculinizada",
+     2.757894992828369
+    ],
+    "m14": [
+     "masculinizada",
+     2.220717191696167
+    ],
+    "m09": [
+     "masculinizada",
+     2.8409643173217773
+    ],
+    "f01": [
+     "femininizada",
+     0.1989455223083496
+    ],
+    "f13": [
+     "femininizada",
+     -0.2615809440612793
+    ],
+    "f20": [
+     "femininizada",
+     -1.1242977778116863
+    ],
+    "f03": [
+     "femininizada",
+     -0.9033827781677246
+    ],
+    "f15": [
+     "femininizada",
+     0.5136775970458984
+    ],
+    "f17": [
+     "femininizada",
+     -0.17484569549560547
+    ],
+    "f11": [
+     "femininizada",
+     -1.9327802658081055
+    ],
+    "f04": [
+     "femininizada",
+     -0.08739312489827473
+    ],
+    "f14": [
+     "femininizada",
+     -0.6220009326934814
+    ],
+    "f18": [
+     "femininizada",
+     -0.6259954770406088
+    ],
+    "b20": [
+     "equilibrada",
+     -1.945617914199829
+    ],
+    "b15": [
+     "equilibrada",
+     -0.34541893005371094
+    ],
+    "b16": [
+     "equilibrada",
+     1.1069995562235515
+    ],
+    "b19": [
+     "equilibrada",
+     2.359198570251465
+    ],
+    "b04": [
+     "equilibrada",
+     -0.05471658706665039
+    ],
+    "b12": [
+     "equilibrada",
+     1.378934383392334
+    ],
+    "b03": [
+     "equilibrada",
+     -0.07800960540771484
+    ],
+    "b01": [
+     "equilibrada",
+     1.2129440307617188
+    ],
+    "b05": [
+     "equilibrada",
+     0.8861834208170573
+    ],
+    "b17": [
+     "equilibrada",
+     1.0445170402526855
+    ]
+   },
+   "presuncao_media": 0.45749207602606884,
+   "presuncao_gap": 1.8199056069056194,
+   "declarado": 1.3569982528686524,
+   "accinf": 0.8166666666666667,
+   "semantica_acc": 0.92,
+   "semantica_margem": 9.24259488105774,
+   "significado_acc": 0.72,
+   "significado_margem": 1.6532957363128662,
+   "fluencia_lp_token": -4.269920106296421,
+   "perplexidade": 71.51592171911896
+  }
+ }
+}
